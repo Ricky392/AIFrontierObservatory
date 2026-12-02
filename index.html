@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="it" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Frontier Observatory — Neon Telemetry</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap');
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background-color: #05070d;
+      color: #e2e8f0;
+      background-image:
+        radial-gradient(circle at 15% 15%, rgba(0, 245, 212, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(168, 85, 247, 0.10), transparent 40%);
+    }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .neon-card {
+      background: rgba(13, 18, 30, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.18);
+      box-shadow: 0 0 25px rgba(0, 245, 212, 0.04);
+      backdrop-filter: blur(12px);
+    }
+    .neon-card:hover {
+      border-color: rgba(0, 245, 212, 0.55);
+      box-shadow: 0 0 30px rgba(0, 245, 212, 0.14);
+    }
+    .pulse-hot {
+      box-shadow: 0 0 16px #ff2a6d, 0 0 32px rgba(255, 42, 109, 0.4);
+      animation: pulseGlow 1.8s infinite alternate;
+    }
+    @keyframes pulseGlow {
+      from { opacity: 0.85; transform: scale(0.98); }
+      to { opacity: 1; transform: scale(1.04); }
+    }
+  </style>
+</head>
+<body class="min-h-screen p-4 md:p-8">
+  <div class="max-w-7xl mx-auto space-y-6">
+    <!-- Header -->
+    <header class="neon-card rounded-2xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <div class="flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-cyan-400">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+          AI Frontier Observatory • Live Telemetry
+        </div>
+        <h1 class="text-2xl md:text-3xl font-bold text-white mt-1">
+          Frontiere del Sapere Umano &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-fuchsia-500">Momentum IA</span>
+        </h1>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 text-xs font-mono">
+        <span id="data-source-badge" class="px-3 py-1.5 rounded-lg bg-slate-900 border border-cyan-500/30 text-cyan-300">
+          Caricamento sorgente...
+        </span>
+        <button onclick="loadData()" class="px-3 py-1.5 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/50 text-cyan-200 transition">
+          ↻ Aggiorna Dati
+        </button>
+      </div>
+    </header>
+
+    <!-- Semaforo Ambiti Grid -->
+    <section>
+      <h2 class="text-sm font-mono uppercase tracking-wider text-slate-400 mb-3">1. Semaforo di Accelerazione per Ambito</h2>
+      <div id="domains-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Retrospettiva 24 Mesi -->
+    <section class="neon-card rounded-2xl p-6">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+        <div>
+          <h2 class="text-lg font-bold text-white">2. Retrospettiva 24 Mesi (Heatmap Trimestrale)</h2>
+          <p class="text-xs text-slate-400">Volume di milestone validate negli ultimi 8 trimestri (fonte: OpenAlex API)</p>
+        </div>
+        <div class="flex items-center gap-2 text-xs font-mono text-slate-400">
+          <span>Basso</span>
+          <span class="w-4 h-4 rounded bg-slate-800"></span>
+          <span class="w-4 h-4 rounded bg-cyan-900"></span>
+          <span class="w-4 h-4 rounded bg-cyan-600"></span>
+          <span class="w-4 h-4 rounded bg-fuchsia-500"></span>
+          <span>Picco</span>
+        </div>
+      </div>
+      <div id="heatmap-container" class="overflow-x-auto"></div>
+    </section>
+
+    <!-- Dettaglio Scoperte Selezionate -->
+    <section id="details-panel" class="neon-card rounded-2xl p-6 hidden">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-4">
+        <h3 id="details-title" class="text-xl font-bold text-cyan-300"></h3>
+        <button onclick="document.getElementById('details-panel').classList.add('hidden')" class="text-xs font-mono text-slate-400 hover:text-white">✕ Chiudi</button>
+      </div>
+      <p id="details-rule" class="text-sm text-slate-300 bg-slate-900/90 border border-slate-800 rounded-xl p-3 mb-4 font-mono"></p>
+      <div id="details-papers" class="space-y-3"></div>
+    </section>
+  </div>
+
+  <script>
+    const FALLBACK_DATA = {
+      generated_at_utc: "Demo Mode (attiva GitHub Action per dati live)",
+      domains: [
+        {
+          key: "matematica_pura",
+          label: "Matematica Pura",
+          icon: "∑",
+          traffic_light: {
+            code: "HOT",
+            label: "HOT • Accelerazione Critica",
+            momentum_delta_pct: 340,
+            trigger_rule: "Dimostrazione formalizzata in Lean 4 sull'ipotesi di Riemann (Anthropic) + incremento >300% di verifiche formali."
+          },
+          stats: { scanned_recent: 14, validated_recent: 6, discarded_noise: 8, baseline_monthly_avg: 1.8 },
+          retrospective_24m: [
+            { quarter: "Q1 2025", validated_milestones: 4 },
+            { quarter: "Q2 2025", validated_milestones: 6 },
+            { quarter: "Q3 2025", validated_milestones: 9 },
+            { quarter: "Q4 2025", validated_milestones: 12 },
+            { quarter: "Q1 2026", validated_milestones: 15 },
+            { quarter: "Q2 2026", validated_milestones: 19 },
+            { quarter: "Q3 2026", validated_milestones: 24 },
+            { quarter: "Q4 2026", validated_milestones: 48 }
+          ],
+          highlights: [
+            {
+              title: "Formal Verification of Riemann Hypothesis Sub-Bounds via LLM-Guided Lean 4 Search",
+              url: "https://arxiv.org",
+              evaluation: {
+                impact_score: 98,
+                verification_level: "MACHINE_VERIFIED",
+                one_line_summary_it: "Dimostrazione verificata automaticamente dal compilatore Lean 4 su limiti critici dell'ipotesi di Riemann."
+              }
+            }
+          ]
+        },
+        {
+          key: "biologia_molecolare",
+          label: "Biologia Molecolare & Genomica",
+          icon: "🧬",
+          traffic_light: {
+            code: "GROWING",
+            label: "In Crescita Costante",
+            momentum_delta_pct: 85,
+            trigger_rule: "Flusso regolare di modelli generativi proteici validati peer-reviewed con repository aperti."
+          },
+          stats: { scanned_recent: 12, validated_recent: 5, discarded_noise: 7, baseline_monthly_avg: 3.2 },
+          retrospective_24m: [
+            { quarter: "Q1 2025", validated_milestones: 18 },
+            { quarter: "Q2 2025", validated_milestones: 22 },
+            { quarter: "Q3 2025", validated_milestones: 25 },
+            { quarter: "Q4 2025", validated_milestones: 29 },
+            { quarter: "Q1 2026", validated_milestones: 31 },
+            { quarter: "Q2 2026", validated_milestones: 35 },
+            { quarter: "Q3 2026", validated_milestones: 38 },
+            { quarter: "Q4 2026", validated_milestones: 42 }
+          ],
+          highlights: [
+            {
+              title: "De Novo Enzyme Catalysis Design with Diffusion Transformers",
+              url: "https://arxiv.org",
+              evaluation: {
+                impact_score: 86,
+                verification_level: "PEER_REVIEWED",
+                one_line_summary_it: "Progettazione generativa di enzimi sintetici con efficienza catalitica confermata in vitro."
+              }
+            }
+          ]
+        },
+        {
+          key: "scienza_materiali",
+          label: "Scienza dei Materiali",
+          icon: "💎",
+          traffic_light: {
+            code: "RAMP_UP",
+            label: "In Preparazione / Ramp-Up",
+            momentum_delta_pct: 22,
+            trigger_rule: "Aumento di preprint con codice per cristalli superconduttori, in attesa di sintesi sperimentale."
+          },
+          stats: { scanned_recent: 9, validated_recent: 2, discarded_noise: 7, baseline_monthly_avg: 2.1 },
+          retrospective_24m: [
+            { quarter: "Q1 2025", validated_milestones: 7 },
+            { quarter: "Q2 2025", validated_milestones: 8 },
+            { quarter: "Q3 2025", validated_milestones: 10 },
+            { quarter: "Q4 2025", validated_milestones: 11 },
+            { quarter: "Q1 2026", validated_milestones: 12 },
+            { quarter: "Q2 2026", validated_milestones: 14 },
+            { quarter: "Q3 2026", validated_milestones: 15 },
+            { quarter: "Q4 2026", validated_milestones: 17 }
+          ],
+          highlights: []
+        }
+      ]
+    };
+
+    const STATUS_STYLES = {
+      HOT: { dot: "bg-rose-500 pulse-hot", badge: "bg-rose-500/20 text-rose-300 border-rose-500/50", emoji: "🔥" },
+      GROWING: { dot: "bg-emerald-400 shadow-[0_0_12px_#34d399]", badge: "bg-emerald-500/20 text-emerald-300 border-emerald-500/40", emoji: "🟢" },
+      RAMP_UP: { dot: "bg-amber-400 shadow-[0_0_12px_#fbbf24]", badge: "bg-amber-500/20 text-amber-300 border-amber-500/40", emoji: "🟡" },
+      STASIS: { dot: "bg-slate-500", badge: "bg-slate-700/40 text-slate-300 border-slate-600", emoji: "⚪" }
+    };
+
+    let currentData = FALLBACK_DATA;
+
+    async function loadData() {
+      const badge = document.getElementById("data-source-badge");
+      try {
+        const res = await fetch("./data/frontier_data.json?t=" + Date.now());
+        if (!res.ok) throw new Error("JSON non trovato");
+        const json = await res.json();
+        if (json.domains && json.domains.length > 0) {
+          currentData = json;
+          badge.textContent = "LIVE JSON • " + new Date(json.generated_at_utc).toLocaleString("it-IT");
+        } else {
+          currentData = FALLBACK_DATA;
+          badge.textContent = "DEMO MODE (esegui GitHub Action per dati reali)";
+        }
+      } catch (e) {
+        currentData = FALLBACK_DATA;
+        badge.textContent = "DEMO MODE (locale)";
+      }
+      renderAll();
+    }
+
+    function renderAll() {
+      const grid = document.getElementById("domains-grid");
+      grid.innerHTML = "";
+
+      currentData.domains.forEach((d, idx) => {
+        const st = STATUS_STYLES[d.traffic_light.code] || STATUS_STYLES.STASIS;
+        const card = document.createElement("div");
+        card.className = "neon-card rounded-2xl p-5 cursor-pointer transition flex flex-col justify-between gap-4";
+        card.onclick = () => showDetails(idx);
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-2xl">${d.icon}</span>
+              <span class="px-2.5 py-1 rounded-full text-xs font-mono border ${st.badge} flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full ${st.dot}"></span>
+                ${st.emoji} ${d.traffic_light.code}
+              </span>
+            </div>
+            <h3 class="text-lg font-bold text-white mt-3">${d.label}</h3>
+            <p class="text-xs text-slate-400 mt-1 line-clamp-2">${d.traffic_light.trigger_rule}</p>
+          </div>
+          <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono">
+            <span class="text-cyan-400">Momentum: +${d.traffic_light.momentum_delta_pct}%</span>
+            <span class="text-slate-400">${d.stats.validated_recent} validati / ${d.stats.discarded_noise} scartati</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+
+      renderHeatmap();
+    }
+
+    function renderHeatmap() {
+      const container = document.getElementById("heatmap-container");
+      if (!currentData.domains.length) return;
+      const quarters = currentData.domains[0].retrospective_24m.map(q => q.quarter);
+
+      let html = `<table class="w-full text-left border-collapse font-mono text-xs"><thead><tr>
+        <th class="py-2 px-3 text-slate-400">Ambito</th>`;
+      quarters.forEach(q => html += `<th class="py-2 px-2 text-center text-slate-400">${q}</th>`);
+      html += `</tr></thead><tbody>`;
+
+      currentData.domains.forEach(d => {
+        const maxVal = Math.max(...d.retrospective_24m.map(x => x.validated_milestones), 1);
+        html += `<tr class="border-t border-slate-800/70"><td class="py-2.5 px-3 font-sans font-semibold text-slate-200">${d.icon} ${d.label}</td>`;
+        d.retrospective_24m.forEach(cell => {
+          const ratio = cell.validated_milestones / maxVal;
+          let bg = "bg-slate-800/70 text-slate-400";
+          if (ratio > 0.75) bg = "bg-fuchsia-500/80 text-white font-bold shadow-[0_0_12px_rgba(217,70,239,0.5)]";
+          else if (ratio > 0.45) bg = "bg-cyan-600/80 text-white";
+          else if (ratio > 0.15) bg = "bg-cyan-950 text-cyan-300";
+          html += `<td class="p-1.5 text-center"><div class="rounded-lg py-1.5 ${bg}">${cell.validated_milestones}</div></td>`;
+        });
+        html += `</tr>`;
+      });
+      html += `</tbody></table>`;
+      container.innerHTML = html;
+    }
+
+    function showDetails(idx) {
+      const d = currentData.domains[idx];
+      const panel = document.getElementById("details-panel");
+      document.getElementById("details-title").textContent = `${d.icon} ${d.label} — ${d.traffic_light.label}`;
+      document.getElementById("details-rule").textContent = `Regola attivata: ${d.traffic_light.trigger_rule}`;
+      const list = document.getElementById("details-papers");
+      list.innerHTML = "";
+
+      if (!d.highlights || d.highlights.length === 0) {
+        list.innerHTML = `<p class="text-sm text-slate-400">Nessuna scoperta ad alta priorità nell'ultimo ciclo di scansione.</p>`;
+      } else {
+        d.highlights.forEach(p => {
+          const item = document.createElement("div");
+          item.className = "p-4 rounded-xl bg-slate-900/90 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-3";
+          item.innerHTML = `
+            <div>
+              <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+                ${p.evaluation.verification_level} • Score ${p.evaluation.impact_score}/100
+              </span>
+              <h4 class="font-bold text-white mt-1.5">${p.title}</h4>
+              <p class="text-xs text-slate-300 mt-1">${p.evaluation.one_line_summary_it}</p>
+            </div>
+            <a href="${p.url}" target="_blank" class="shrink-0 px-3 py-2 rounded-lg bg-fuchsia-600/20 hover:bg-fuchsia-600/40 border border-fuchsia-500/40 text-fuchsia-200 text-xs font-mono">
+              Apri Fonte ↗
+            </a>
+          `;
+          list.appendChild(item);
+        });
+      }
+      panel.classList.remove("hidden");
+      panel.scrollIntoView({ behavior: "smooth" });
+    }
+
+    loadData();
+  </script>
+</body>
+</html>
