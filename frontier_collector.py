@@ -230,16 +230,36 @@ Regole per verification_level:
 - "PREPRINT_WITH_CODE": include link o riferimento a repository codice/pesi (GitHub, HuggingFace, Zenodo).
 - "PREPRINT_ONLY": solo preprint senza codice né verifica formale.
 """
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config={
-            "response_mime_type": "application/json",
-            "response_schema": PaperEvaluation,
-            "temperature": 0.1
-        }
+    for attempt in range(4):
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config={
+                    "response_mime_type": "application/json",
+                    "response_schema": PaperEvaluation,
+                    "temperature": 0.1
+                }
+            )
+            return PaperEvaluation.model_validate_json(response.text)
+        except Exception as e:
+            if "503" in str(e) or "429" in str(e) or "UNAVAILABLE" in str(e):
+                wait_seconds = (attempt + 1) * 5
+                print(f"⚠️ Server occupato (tentativo {attempt + 1}/4), attendo {wait_seconds}s...")
+                time.sleep(wait_seconds)
+            else:
+                raise
+
+    # Fallback sicuro se il server resta occupato dopo 4 tentativi
+    return PaperEvaluation(
+        is_relevant_breakthrough=False,
+        impact_score=0,
+        verification_level="PREPRINT_ONLY",
+        one_line_summary_it="Valutazione rimandata per sovraccarico temporaneo API.",
+        has_formal_proof_or_repo=False,
+        rejection_reason="API temporaneamente non disponibile (503)"
     )
-    return PaperEvaluation.model_validate_json(response.text)
+
 
 
 def compute_traffic_light(validated_papers: List[Dict[str, Any]], baseline_monthly_avg: float) -> Dict[str, Any]:
