@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-04T06:41:31.636765+00:00",
+  "generated_at_utc": "2026-12-05T00:46:46.854149+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -19,18 +19,18 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
-        "baseline_monthly_avg": 28.88
+        "validated_recent": 4,
+        "discarded_noise": 2,
+        "baseline_monthly_avg": 29.25
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 123
+          "validated_milestones": 121
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 99
+          "validated_milestones": 100
         },
         {
           "quarter": "Q3 2025",
@@ -38,23 +38,23 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 87
+          "validated_milestones": 89
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 135
+          "validated_milestones": 137
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 133
+          "validated_milestones": 137
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 148
+          "validated_milestones": 155
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 67
+          "validated_milestones": 70
         }
       ],
       "highlights": [
@@ -79,9 +79,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 88,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione formale in Lean dei tassi ottimali per il testing sequenziale e l'identificazione multi-bandit tramite tassi bipolari.",
+            "one_line_summary_it": "Nuovi tassi ottimali per il testing sequenziale e l'identificazione di bandit tramite e-processi, interamente formalizzati in Lean.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -101,7 +101,7 @@
           "openalex": {
             "found": true,
             "openalex_id": "https://openalex.org/W4413242640",
-            "citations": 3,
+            "citations": 4,
             "institutions": [
               "Georgia Institute of Technology",
               "Leipzig University"
@@ -113,7 +113,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro risolve un problema aperto di lunga data calcolando esattamente i numeri di Pitagora delle forme ternarie reali tramite fattorizzazione matriciale.",
+            "one_line_summary_it": "Dimostrazione che il numero di Pitagora py(3,2d) per forme ternarie reali è pari a d+1 per ogni d >= 2.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -132,55 +132,22 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7124468679",
-            "citations": 75,
+            "openalex_id": "https://openalex.org/W7242485840",
+            "citations": 0,
             "institutions": [
-              "University of California, Riverside",
-              "University of California San Diego",
-              "University of Michigan",
-              "Yale University",
-              "Northwestern University"
+              "Technical University of Denmark",
+              "Imperial College London",
+              "University of Cambridge"
             ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio formalizza la divergenza tra i protocolli di predizione nell'operatore di Koopman, chiarendo il ruolo della chiusura nello spazio degli osservabili.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.06103v1",
-          "title": "Commuting Skew Products and Twisted Rational Maps",
-          "url": "https://arxiv.org/abs/2612.06103v1",
-          "published": "2026-12-03T17:21:18Z",
-          "authors": [
-            "Hongming Nie",
-            "Shengyuan Zhao"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4402913674",
-            "citations": 1,
-            "institutions": [
-              "Stony Brook University",
-              "Université Toulouse III - Paul Sabatier",
-              "Institut de recherche mathématique de Rennes",
-              "Institut de Mathématiques de Toulouse"
-            ],
-            "work_type": "article",
+            "work_type": "software",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Classificazione completa delle coppie di skew products razionali commutativi su C^2 riconducibili a quattro classi fondamentali mediante mappe razionali twistate.",
-            "has_formal_proof_or_repo": false,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Analisi formale dei metodi per l'operatore di Koopman, distinguendo tra predizione a matrice e riproiezione, con confronti sistematici su sistemi dinamici.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -210,8 +177,8 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Identificati i più piccoli delta-matroidi non rappresentabili sia per matrici simmetriche che asimmetriche tramite ricerca computazionale.",
-            "has_formal_proof_or_repo": false,
+            "one_line_summary_it": "Lo studio individua formalmente i più piccoli delta-matroidi non rappresentabili sia per matrici simmetriche che anti-simmetriche tramite esaustiva ricerca computazionale.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         }
@@ -231,20 +198,20 @@
         "scanned_recent": 6,
         "validated_recent": 5,
         "discarded_noise": 1,
-        "baseline_monthly_avg": 231.21
+        "baseline_monthly_avg": 232.08
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 887
+          "validated_milestones": 891
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 955
+          "validated_milestones": 956
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 1044
+          "validated_milestones": 1045
         },
         {
           "quarter": "Q4 2025",
@@ -252,19 +219,19 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 1208
+          "validated_milestones": 1212
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 849
+          "validated_milestones": 856
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 459
+          "validated_milestones": 468
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 55
+          "validated_milestones": 56
         }
       ],
       "highlights": [
@@ -296,7 +263,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrazione che i protocolli di sequenziamento del DNA generano numeri casuali reali sfruttabili come sottoprodotto sicuro ed efficiente.",
+            "one_line_summary_it": "Dimostriamo che il sequenziamento del DNA genera numeri casuali di alta qualità come sottoprodotto fisico sfruttabile per la crittografia.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -314,10 +281,11 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4415251194",
-            "citations": 2,
+            "openalex_id": "https://openalex.org/W7242454136",
+            "citations": 0,
             "institutions": [
-              "University of California, San Francisco"
+              "Columbia University Irving Medical Center",
+              "NYU Langone Health"
             ],
             "work_type": "preprint",
             "is_oa": true
@@ -326,7 +294,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo obiettivo di denoising sequenziale basato su sequenze omologhe permute migliora significativamente la previsione zero-shot degli effetti delle varianti proteiche.",
+            "one_line_summary_it": "Un nuovo obiettivo di denoising sequenziale per modelli di linguaggio proteico migliora significativamente la predizione degli effetti delle varianti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -355,7 +323,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il framework Prediction-to-Pathway Tracing valuta le spiegazioni basate sui geni nei classificatori trascrittomici pancancro, evidenziando i limiti dei controlli di arricchimento funzionale.",
+            "one_line_summary_it": "Il framework Prediction-to-Pathway Tracing valuta le spiegazioni dei classificatori di cancro trascrittomico combinando controlli di espressione e test di dipendenza del modello.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -371,17 +339,22 @@
             "Juan Cui"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7242543405",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Bellevue University",
+              "Creighton University",
+              "University of Nebraska–Lincoln"
+            ],
             "work_type": "preprint",
-            "is_oa": false
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "YMiRNet introduce un framework multimodale di transfer learning basato sull'attenzione per la predizione di interazioni tra miRNA e proteine in contesti con scarse risorse di dati.",
+            "one_line_summary_it": "Presentato YMiRNet, un framework di transfer learning multimodale basato su attenzione per la previsione delle interazioni miRNA-proteina in contesti con dati scarsi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -398,21 +371,19 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4416948196",
-            "citations": 30,
+            "openalex_id": "https://openalex.org/W7242543046",
+            "citations": 0,
             "institutions": [
-              "Karlsruhe Institute of Technology",
-              "Lawrence Berkeley National Laboratory",
-              "University of California, Berkeley"
+              "Cold Spring Harbor Laboratory"
             ],
-            "work_type": "review",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Generative Population Annealing (GPA) migliora la progettazione di sequenze biologiche in fase di test combinando modelli generativi congelati e sequential Monte Carlo.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Introduzione di Generative Population Annealing (GPA), un metodo di campionamento a tempo di test basato su Monte Carlo sequenziale per la progettazione di sequenze biologiche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -431,38 +402,38 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
-        "baseline_monthly_avg": 144.33
+        "validated_recent": 6,
+        "discarded_noise": 0,
+        "baseline_monthly_avg": 144.54
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 607
+          "validated_milestones": 601
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 529
+          "validated_milestones": 531
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 499
+          "validated_milestones": 503
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 625
+          "validated_milestones": 630
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 637
+          "validated_milestones": 643
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 501
+          "validated_milestones": 506
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 399
+          "validated_milestones": 403
         },
         {
           "quarter": "Q4 2026",
@@ -499,7 +470,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentato un algoritmo autoregressivo efficiente per il campionamento da rappresentazioni di Pauli di stati quantistici, scalabile fino a centinaia di migliaia di qubit.",
+            "one_line_summary_it": "Presentato un algoritmo autoregressivo per campionare stati quantistici da rappresentazioni di Pauli, simulando con successo circuiti QAOA fino a 100000 qubit.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -527,7 +498,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 90,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un nuovo metodo di simulazione basato sulla Markovianità spaziale consente di simulare circuiti quantistici complessi fino a 74 qubit su un normale computer portatile.",
+            "one_line_summary_it": "Un nuovo metodo di simulazione basato sulla Markovianità spaziale permette di simulare circuiti quantistici complessi fino a 74 qubit su un normale computer portatile.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -546,19 +517,19 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4365450638",
-            "citations": 18,
+            "openalex_id": "https://openalex.org/W7242455760",
+            "citations": 0,
             "institutions": [
-              "New York University"
+              "Massachusetts Institute of Technology"
             ],
-            "work_type": "article",
+            "work_type": "book",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentato uno schema di ottimizzazione tramite espansione di Magnus per ridurre l'infedeltà nei gate quantistici a ioni intrappolati oltre l'approssimazione di Lamb-Dicke.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Sviluppato uno schema di ottimizzazione del quinto ordine basato su espansione di Magnus per ridurre gli errori nei gate quantistici a ioni intrappolati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -586,8 +557,39 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di hydroff, un programma Python per il calcolo esatto dei form factor atomici idrogenoidi con aritmetica razionale e a palle.",
+            "one_line_summary_it": "Presentazione di hydroff, un programma Python basato su aritmetica razionale esatta per il calcolo dei fattori di forma atomici idrogenoidi.",
             "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.06054v1",
+          "title": "Momentum spectra of multiphoton electron-positron pair production in elliptically polarized weak fields",
+          "url": "https://arxiv.org/abs/2612.06054v1",
+          "published": "2026-12-03T16:49:25Z",
+          "authors": [
+            "Obulkasim Olugh"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2739923433",
+            "citations": 121,
+            "institutions": [
+              "Beijing Normal University",
+              "Beijing Radiation Center",
+              "China University of Mining and Technology - Beijing",
+              "China University of Mining and Technology",
+              "Max Planck Institute for Nuclear Physics"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Studio teorico-numerico dei fotoni e della produzione di coppie elettrone-positrone in campi deboli polarizzati ellitticamente mediante il formalismo di Dirac-Heisenberg-Wigner.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -612,7 +614,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppato un nuovo ansatz analitico per l'energia di correlazione del gas di elettroni omogeneo tramite regressione simbolica, migliorando la precisione dei funzionali di densità.",
+            "one_line_summary_it": "Sviluppato un nuovo ansatz analitico tramite regressione simbolica per il gas di elettroni omogeneo, migliorando la precisione nei funzionali di densità.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -633,12 +635,12 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 32.92
+        "baseline_monthly_avg": 33.12
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 133
+          "validated_milestones": 134
         },
         {
           "quarter": "Q2 2025",
@@ -654,15 +656,15 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 193
+          "validated_milestones": 194
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 121
+          "validated_milestones": 123
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 91
+          "validated_milestones": 94
         },
         {
           "quarter": "Q4 2026",
@@ -692,7 +694,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Utilizzo della geometria calibrata per derivare nuovi limiti geometrici quantistici in sistemi di materia topologica in tre e quattro dimensioni.",
+            "one_line_summary_it": "Utilizzo della geometria calibrata per derivare nuovi limiti geometrici quantistici in sistemi topologici a tre e quattro dimensioni.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -726,7 +728,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "La comprimibilità dei dati di misura quantistici randomizzati rivela l'entanglement e rileva transizioni di fase nei sistemi a molti corpi.",
+            "one_line_summary_it": "La comprimibilità dei record di misura quantistica randomizzata rivela transizioni di fase e entanglement nei sistemi a molti corpi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -756,7 +758,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Metodo in situ per misurare la densità dei difetti d'interfaccia nelle eterostrutture di qubit di spin Si/SiGe tramite raffreddamento a polarizzazione.",
+            "one_line_summary_it": "Metodo in situ basato su bias cooling per misurare la densità di difetti d'interfaccia nelle eterostrutture di qubit di spin Si/SiGe.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -784,37 +786,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio stabilisce i limiti di precisione e la teoria generale dei sensori quantistici quasi-Hermitiani, chiarendo le ambiguità nelle realizzazioni di laboratorio.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.06216v1",
-          "title": "Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids",
-          "url": "https://arxiv.org/abs/2612.06216v1",
-          "published": "2026-12-03T18:25:15Z",
-          "authors": [
-            "Hongrui Zhang",
-            "Emilio Artacho"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2057932562",
-            "citations": 6,
-            "institutions": [
-              "École Normale Supérieure - PSL"
-            ],
-            "work_type": "article",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Nuovo metodo ab-initio basato su DFT dipendente dal tempo per calcolare le fluttuazioni di perdita di energia ionica nei solidi.",
+            "one_line_summary_it": "Studio teorico e dimostrazione dei limiti di precisione nei sensori quantistici quasi-Hermitiani, stabilendo confini inferiori per l'informazione di Fisher.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -845,9 +819,37 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Misurazioni sperimentali risolte in modo fononico dell'accoppiamento elettrone-fonone nel WTe2 rivelano una forte anisotropia guidata da una transizione di Lifshitz.",
+            "one_line_summary_it": "Misurazioni sperimentali risolte in modo e dipendenti dalla temperatura dell'accoppiamento elettrone-fonone nel semimetallo di Weyl WTe2, collegate a una transizione di Lifshitz.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.06216v1",
+          "title": "Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids",
+          "url": "https://arxiv.org/abs/2612.06216v1",
+          "published": "2026-12-03T18:25:15Z",
+          "authors": [
+            "Hongrui Zhang",
+            "Emilio Artacho"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2057932562",
+            "citations": 6,
+            "institutions": [
+              "École Normale Supérieure - PSL"
+            ],
+            "work_type": "article",
+            "is_oa": false
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Sviluppato un metodo ab initio basato sulla DFT dipendente dal tempo per calcolare le fluttuazioni di perdita di energia ionica nei solidi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -868,7 +870,7 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 468.54
+        "baseline_monthly_avg": 470.04
       },
       "retrospective_24m": [
         {
@@ -881,27 +883,27 @@
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 2271
+          "validated_milestones": 2278
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 2412
+          "validated_milestones": 2419
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 2194
+          "validated_milestones": 2204
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1354
+          "validated_milestones": 1367
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 614
+          "validated_milestones": 622
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 113
+          "validated_milestones": 115
         }
       ],
       "highlights": [
@@ -928,7 +930,92 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "RoboLINE è un framework multimodale basato su video egocentrici per la navigazione robotica socialmente consapevole e la gestione degli sguardi.",
+            "one_line_summary_it": "RoboLINE è un framework multimodale per la navigazione robotica consapevole dell'interazione umana, che apprende da video egocentrici combinando percezione visiva 3D e audio spaziale.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.06177v1",
+          "title": "ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology",
+          "url": "https://arxiv.org/abs/2612.06177v1",
+          "published": "2026-12-03T18:03:56Z",
+          "authors": [
+            "Bangxu Tian",
+            "Vinaya Gunasri",
+            "Delmiro Fernandez-Reyes",
+            "Petru Manescu"
+          ],
+          "openalex": {
+            "found": false,
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": false
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "ExCellRep introduce rappresentazioni cellulari esplicite basate su grafi per predire biomarcatori molecolari da immagini istologiche con alte prestazioni e interpretabilità.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.05878v1",
+          "title": "CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation",
+          "url": "https://arxiv.org/abs/2612.05878v1",
+          "published": "2026-12-03T15:10:44Z",
+          "authors": [
+            "Jintao Zhu",
+            "Yi Gu",
+            "Jiaxin Ma"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7213936311",
+            "citations": 0,
+            "institutions": [
+              "Nara Institute of Science and Technology",
+              "Omron Sinic X Corporation (Japan)"
+            ],
+            "work_type": "conference-paper",
+            "is_oa": false
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "CARE è un framework multimodale RAG per la generazione di referti radiologici che risolve l'incoerenza di rappresentazione tramite supervisione temporale coerente.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.05874v1",
+          "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
+          "url": "https://arxiv.org/abs/2612.05874v1",
+          "published": "2026-12-03T15:09:29Z",
+          "authors": [
+            "Shuming Jiang",
+            "Hao Xie",
+            "Xiandong Li",
+            "Zheng Zhang",
+            "Yiyi Yao"
+          ],
+          "openalex": {
+            "found": false,
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": false
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Cutivis è un modello decisionale multimodale specializzato in dermatologia che ottiene un'elevata accuratezza e calibrazione per il supporto al triage clinico.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -957,67 +1044,10 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di Dr. SAM3, un modello per la segmentazione medica 3D guidata da testo che migliora significativamente la generalizzazione cross-modalità e la robustezza.",
+            "one_line_summary_it": "Dr. SAM3 adatta SAM3 alla segmentazione medica 3D tramite nuove strategie di addestramento e inferenza, dimostrando elevata generalizzabilità su dataset esterni.",
             "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.06177v1",
-          "title": "ExCellRep: Explicit Cellular Representations for Biologically Grounded Molecular Prediction from Histology",
-          "url": "https://arxiv.org/abs/2612.06177v1",
-          "published": "2026-12-03T18:03:56Z",
-          "authors": [
-            "Bangxu Tian",
-            "Vinaya Gunasri",
-            "Delmiro Fernandez-Reyes",
-            "Petru Manescu"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "ExCellRep introduce rappresentazioni cellulari esplicite basate su grafi per predire biomarcatori molecolari da immagini istologiche con elevata interpretabilità.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.05878v1",
-          "title": "CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation",
-          "url": "https://arxiv.org/abs/2612.05878v1",
-          "published": "2026-12-03T15:10:44Z",
-          "authors": [
-            "Jintao Zhu",
-            "Yi Gu",
-            "Jiaxin Ma"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7213936311",
-            "citations": 0,
-            "institutions": [
-              "Nara Institute of Science and Technology",
-              "Omron Sinic X Corporation (Japan)"
-            ],
-            "work_type": "conference-paper",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "CARE è un framework multimodale RAG che migliora la generazione di referti radiologici riducendo le incoerenze fattuali e la ripetitività.",
-            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -1043,37 +1073,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentazione di MedDM-Bench, un benchmark multimodale per valutare i modelli di decisione clinica su oltre 7.500 incontri ospedalieri.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.05874v1",
-          "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
-          "url": "https://arxiv.org/abs/2612.05874v1",
-          "published": "2026-12-03T15:09:29Z",
-          "authors": [
-            "Shuming Jiang",
-            "Hao Xie",
-            "Xiandong Li",
-            "Zheng Zhang",
-            "Yiyi Yao"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di Cutivis, un modello decisionale multimodale specializzato in dermatologia che ottiene un'elevata accuratezza e calibrazione nel supporto al triage medico.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Presentazione di MedDM-Bench, un benchmark multimodale per la valutazione dei modelli di decisione clinica basato su oltre settemila incontri ospedalieri.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
