@@ -1,4 +1,5 @@
 import os
+import sys
 import json
 import time
 import urllib.request
@@ -87,8 +88,27 @@ def fetch_arxiv_recent(query: str, max_results: int = 8) -> List[Dict[str, Any]]
     }
     url = base_url + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": f"AIFrontierObservatory/1.0 (mailto:{OPENALEX_MAILTO})"})
-    with urllib.request.urlopen(req, timeout=20) as response:
-        xml_data = response.read()
+
+    # arXiv sporadicamente risponde con errori temporanei (429/5xx) o va in
+    # timeout: senza retry un singolo intoppo faceva fallire l'intera run.
+    # Riproviamo con backoff e, se arXiv resta irraggiungibile, restituiamo
+    # una lista vuota per questo ambito invece di bloccare la pipeline.
+    xml_data = None
+    last_exc = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as response:
+                xml_data = response.read()
+            break
+        except Exception as exc:  # HTTPError, URLError, timeout, ecc.
+            last_exc = exc
+            if attempt < 3:
+                wait_seconds = 3 * (2 ** attempt)  # 3s, 6s, 12s
+                print(f"⚠️ arXiv non risponde (tentativo {attempt + 1}/4): {exc}. Riprovo tra {wait_seconds}s...")
+                time.sleep(wait_seconds)
+    if xml_data is None:
+        print(f"❌ arXiv irraggiungibile dopo 4 tentativi ({last_exc}): ambito saltato, la pipeline prosegue.")
+        return []
 
     root = ET.fromstring(xml_data)
     ns = {"atom": "http://www.w3.org/2005/Atom"}
@@ -243,12 +263,27 @@ Regole per verification_level:
             )
             return PaperEvaluation.model_validate_json(response.text)
         except Exception as e:
-            if "503" in str(e) or "429" in str(e) or "UNAVAILABLE" in str(e):
+            error_text = str(e)
+            transient_markers = ("503", "429", "500", "502", "504", "UNAVAILABLE",
+                                 "RESOURCE_EXHAUSTED", "DEADLINE", "timed out", "Timeout")
+            if any(marker in error_text for marker in transient_markers):
                 wait_seconds = (attempt + 1) * 5
                 print(f"⚠️ Server occupato (tentativo {attempt + 1}/4), attendo {wait_seconds}s...")
                 time.sleep(wait_seconds)
             else:
-                raise
+                # Errore non transitorio su questo singolo paper (es. risposta
+                # non valida, richiesta rifiutata): prima il raise interrompeva
+                # l'intera raccolta. Ora lo registriamo e scartiamo solo
+                # questo paper, proseguendo con gli altri.
+                print(f"❌ Errore Gemini non recuperabile per '{paper.get('title', '?')}': {e}. Paper saltato.")
+                return PaperEvaluation(
+                    is_relevant_breakthrough=False,
+                    impact_score=0,
+                    verification_level="PREPRINT_ONLY",
+                    one_line_summary_it="Valutazione non riuscita per errore API.",
+                    has_formal_proof_or_repo=False,
+                    rejection_reason=f"Errore Gemini: {error_text[:200]}"
+                )
 
     # Fallback sicuro se il server resta occupato dopo 4 tentativi
     return PaperEvaluation(
@@ -303,6 +338,16 @@ def compute_traffic_light(validated_papers: List[Dict[str, Any]], baseline_month
         }
 
 
+def existing_dataset_has_highlights() -> bool:
+    """True se il dataset già su disco contiene almeno un highlight."""
+    try:
+        with open(OUTPUT_PATH, encoding="utf-8") as f:
+            existing = json.load(f)
+    except (OSError, ValueError):
+        return False
+    return any(domain.get("highlights") for domain in existing.get("domains", []))
+
+
 def run_pipeline() -> None:
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     output_payload: Dict[str, Any] = {
@@ -311,6 +356,9 @@ def run_pipeline() -> None:
         "sources": ["arXiv API", "OpenAlex API", "Gemini Triage Engine"],
         "domains": []
     }
+    total_scanned = 0
+    total_validated = 0
+    total_gemini_failures = 0
 
     for domain_key, cfg in DOMAINS_CONFIG.items():
         print(f"🔎 Elaborazione ambito: {cfg['label']}...")
@@ -336,7 +384,12 @@ def run_pipeline() -> None:
                 })
             else:
                 discarded_count += 1
+                if evaluation.rejection_reason.startswith(("Errore Gemini", "API temporaneamente")):
+                    total_gemini_failures += 1
             time.sleep(0.3)
+
+        total_scanned += len(raw_papers)
+        total_validated += len(validated_papers)
 
         traffic_light = compute_traffic_light(validated_papers, retrospective["baseline_monthly_avg"])
 
@@ -358,6 +411,24 @@ def run_pipeline() -> None:
                 reverse=True
             )
         })
+
+    # Protezione anti-svuotamento: se non è stato raccolto nessun paper
+    # (arXiv irraggiungibile per tutti gli ambiti) oppure tutti i paper
+    # raccolti sono stati scartati per errori Gemini, il nuovo dataset
+    # sarebbe vuoto. Se quello esistente contiene highlight, meglio uscire
+    # con errore e conservare i dati buoni che sovrascriverli con il vuoto.
+    collection_failed = (
+        total_scanned == 0
+        or (total_validated == 0 and total_gemini_failures == total_scanned)
+    )
+    if collection_failed and existing_dataset_has_highlights():
+        print(
+            "❌ Raccolta vuota "
+            f"(paper scansionati: {total_scanned}, validati: {total_validated}, "
+            f"errori Gemini: {total_gemini_failures}): "
+            f"dataset esistente in {OUTPUT_PATH} conservato, nessuna scrittura."
+        )
+        sys.exit(1)
 
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(output_payload, f, indent=2, ensure_ascii=False)
