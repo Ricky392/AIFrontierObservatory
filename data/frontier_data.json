@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-15T01:05:04.934388+00:00",
+  "generated_at_utc": "2026-12-16T02:04:55.109966+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -12,21 +12,21 @@
       "label": "Matematica Pura",
       "icon": "∑",
       "traffic_light": {
-        "code": "STASIS",
-        "label": "Stasi / Bassa Trazione",
-        "momentum_delta_pct": 0,
-        "trigger_rule": "Nessun paper sopra soglia di qualità negli ultimi cicli di scansione."
+        "code": "RAMP_UP",
+        "label": "In Preparazione / Ramp-Up",
+        "momentum_delta_pct": 5,
+        "trigger_rule": "Segnali esplorativi e preprint con codice presenti, in attesa di validazione indipendente."
       },
       "stats": {
-        "scanned_recent": 0,
-        "validated_recent": 0,
+        "scanned_recent": 6,
+        "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 32.08
+        "baseline_monthly_avg": 32.46
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 144
+          "validated_milestones": 145
         },
         {
           "quarter": "Q2 2025",
@@ -38,7 +38,7 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 92
+          "validated_milestones": 93
         },
         {
           "quarter": "Q1 2026",
@@ -50,14 +50,190 @@
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 171
+          "validated_milestones": 172
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 85
+          "validated_milestones": 95
         }
       ],
-      "highlights": []
+      "highlights": [
+        {
+          "id": "2612.23456v1",
+          "title": "Sacks's Embedding Conjecture is independent of ZFC",
+          "url": "https://arxiv.org/abs/2612.23456v1",
+          "published": "2026-12-14T23:40:16Z",
+          "authors": [
+            "Keshav Srinivasan"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4386557287",
+            "citations": 1,
+            "institutions": [
+              "Nihon University",
+              "University of California, Los Angeles"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 95,
+            "verification_level": "MACHINE_VERIFIED",
+            "one_line_summary_it": "Dimostrazione dell'indipendenza della congettura di immersione di Sacks da ZFC tramite forzamento di Sacks e formalizzazione completa in Lean.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23626v1",
+          "title": "Uniqueness of complete sets of mutually unbiased bases in dimension seven",
+          "url": "https://arxiv.org/abs/2612.23626v1",
+          "published": "2026-12-15T02:56:49Z",
+          "authors": [
+            "Jinze Yang",
+            "Yile Liu",
+            "Yangyang Li",
+            "Xiu-Hao Deng"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2159530242",
+            "citations": 836,
+            "institutions": [
+              "Vrije Universiteit Brussel",
+              "Centre for Quantum Technologies",
+              "National University of Singapore",
+              "Stockholm University",
+              "AlbaNova"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 92,
+            "verification_level": "MACHINE_VERIFIED",
+            "one_line_summary_it": "Dimostrazione dell'unicità dei set completi di basi mutuamente non distorte in dimensione sette, formalizzata in Lean 4.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.22837v1",
+          "title": "An AI-generated proof of Virasoro conjecture for Gromov-Witten invariants",
+          "url": "https://arxiv.org/abs/2612.22837v1",
+          "published": "2026-12-14T18:13:50Z",
+          "authors": [
+            "Xiaobo Liu",
+            "Chongyu Wang"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2143124613",
+            "citations": 73,
+            "institutions": [
+              "Northwestern University"
+            ],
+            "work_type": "book-chapter",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 92,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Presentata una dimostrazione generale della congettura di Virasoro per gli invarianti di Gromov-Witten suggerita da un sistema di intelligenza artificiale.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23369v1",
+          "title": "The Herzog-Schönheim conjecture for almost simple groups",
+          "url": "https://arxiv.org/abs/2612.23369v1",
+          "published": "2026-12-14T22:01:54Z",
+          "authors": [
+            "C. Braxton Owens",
+            "Gus L. W. Hart"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252357698",
+            "citations": 0,
+            "institutions": [
+              "Université Paris Sciences et Lettres",
+              "École Normale Supérieure - PSL"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Dimostrazione della congettura di Herzog-Schönheim per tutti i gruppi quasi semplici finiti attraverso criteri di riduzione e calcoli computazionali.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23305v1",
+          "title": "Measure hyperfiniteness and lossless expansion",
+          "url": "https://arxiv.org/abs/2612.23305v1",
+          "published": "2026-12-14T20:49:05Z",
+          "authors": [
+            "Jan Grebík",
+            "Patrick Lutz"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7225194335",
+            "citations": 0,
+            "institutions": [
+              "Harvard University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Risolto un problema di Conley e Miller costruendo un successore di E0 per la riducibilità di misura tramite azioni di gruppo con espansione senza perdita.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23254v1",
+          "title": "The exact fixed point threshold for uniformly Lipschitzian mappings in Hilbert space",
+          "url": "https://arxiv.org/abs/2612.23254v1",
+          "published": "2026-12-14T19:49:35Z",
+          "authors": [
+            "Daryl Tingley",
+            "Martin Tingley"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7250408035",
+            "citations": 0,
+            "institutions": [
+              "University of New Brunswick"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Dimostrazione che la soglia esatta del punto fisso per le mappe uniformemente Lipschitziane in spazi di Hilbert è k<π/2.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        }
+      ]
     },
     {
       "key": "biologia_molecolare",
@@ -71,14 +247,14 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 6,
-        "discarded_noise": 0,
-        "baseline_monthly_avg": 248.58
+        "validated_recent": 4,
+        "discarded_noise": 2,
+        "baseline_monthly_avg": 249.79
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 941
+          "validated_milestones": 944
         },
         {
           "quarter": "Q2 2025",
@@ -86,23 +262,23 @@
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 1112
+          "validated_milestones": 1116
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 1136
+          "validated_milestones": 1148
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 1315
+          "validated_milestones": 1320
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 946
+          "validated_milestones": 949
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 550
+          "validated_milestones": 554
         },
         {
           "quarter": "Q4 2026",
@@ -111,183 +287,124 @@
       ],
       "highlights": [
         {
-          "id": "2612.17340v1",
-          "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-          "url": "https://arxiv.org/abs/2612.17340v1",
-          "published": "2026-12-10T18:59:51Z",
+          "id": "2612.23375v1",
+          "title": "Redefining Sequencing Data Representation Enables Efficient Storage and Scalable Computational Omics",
+          "url": "https://arxiv.org/abs/2612.23375v1",
+          "published": "2026-12-14T22:09:22Z",
           "authors": [
-            "Alejandro J. Garza",
-            "Duccio Malinverni",
-            "Nidhin Thomas",
-            "Franco Pellegrini",
-            "Debojyoti Das"
+            "Adrian Tkachenko",
+            "Sepehr Salem",
+            "Zulal Bingol",
+            "Mohammed Nayeem Uddin",
+            "Ayotomiwa Ezekiel Adeniyi"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7250374519",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 92,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di RhoVER, un framework di machine learning equivariante per la predizione rapida e accurata di densità elettroniche in sistemi biologici complessi.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18360v1",
-          "title": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
-          "url": "https://arxiv.org/abs/2612.18360v1",
-          "published": "2026-12-11T11:26:39Z",
-          "authors": [
-            "David Calhas",
-            "Sara Calhas",
-            "Petroula Proitsi",
-            "Aleksander Sadikov"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7251523670",
-            "citations": 0,
+            "openalex_id": "https://openalex.org/W4410432444",
+            "citations": 9,
             "institutions": [
-              "University of Ljubljana",
-              "Queen Mary University of London",
-              "King's College London"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Un modello basato su equazioni differenziali a grafo prevede il tempo di insorgenza della demenza nell'Alzheimer mappando la progressione spaziale di amiloide e tau.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18157v1",
-          "title": "Inferring cell-cell signaling interaction by integrating spatiotemporal dynamics of gene expression and cell morphology",
-          "url": "https://arxiv.org/abs/2612.18157v1",
-          "published": "2026-12-11T08:33:41Z",
-          "authors": [
-            "Yixuan Chen",
-            "Hongli Wang",
-            "Guoye Guan"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7250200269",
-            "citations": 0,
-            "institutions": [
-              "Peking University",
-              "Harvard University",
-              "Dana-Farber Cancer Institute"
-            ],
-            "work_type": "other",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppato un framework computazionale per inferire la segnalazione cellulare integrando espressione genica, vincoli spaziali e morfologia 3D.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.17687v1",
-          "title": "Circadian immune rhythms shape daily oscillations in human biological age",
-          "url": "https://arxiv.org/abs/2612.17687v1",
-          "published": "2026-12-10T21:22:21Z",
-          "authors": [
-            "Su Young Lim",
-            "Wei Qiu"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7251523092",
-            "citations": 0,
-            "institutions": [
-              "Rice University"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra che gli orologi biologici del sangue oscillano circadianamente a causa del traffico di cellule immunitarie, rendendo cruciale il controllo dell'ora nei test di longevità.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18528v1",
-          "title": "Drought-Responsive Gene Regulation Prediction in Multi-Variety Rice Using Promoter Motif Counts and Biological Context Embeddings",
-          "url": "https://arxiv.org/abs/2612.18528v1",
-          "published": "2026-12-11T13:58:15Z",
-          "authors": [
-            "Md Saiful Islam Sajol",
-            "Magesh Rajasekaran",
-            "Supratik Mukhopadhyay",
-            "Chris Alvin",
-            "Prasanta K. Subudhi"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2905111173",
-            "citations": 4,
-            "institutions": [
-              "Shiraz University"
+              "National Institute of Pharmaceutical Education and Research",
+              "National Institute of Nutrition"
             ],
             "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il modello GatedFusion prevede con successo la regolazione genica correlata alla siccità nel riso integrando sequenze promotrici e contesti biologici.",
-            "has_formal_proof_or_repo": true,
+            "one_line_summary_it": "FASTR è una rappresentazione lossless per il sequenziamento genomico che accoppia nucleotidi e punteggi di qualità, riducendo lo storage fino a 4.42x e accelerando il processing.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.16931v1",
-          "title": "Training Mask Design Influences Generalization More Than Training Accuracy in Neuron Segmentation",
-          "url": "https://arxiv.org/abs/2612.16931v1",
-          "published": "2026-12-10T15:31:16Z",
+          "id": "2612.23235v1",
+          "title": "VesiBlot: Label-free proteoform profiling of individual extracellular vesicles",
+          "url": "https://arxiv.org/abs/2612.23235v1",
+          "published": "2026-12-14T19:37:25Z",
           "authors": [
-            "Gerard Villarroya-Piqué",
-            "Víctor M. González",
-            "Esther Serrano-Pertierra",
-            "Antonello Novelli",
-            "M. Teresa Fernández-Sánchez"
+            "Yanjun Yang",
+            "Luyao Zhao",
+            "Yingchuan Zhang",
+            "Yaochao Zheng",
+            "Pouria Fattahi"
+          ],
+          "openalex": {
+            "found": false,
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": false
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "VesiBlot combina elettroforesi microscopica e spettroscopia Raman per profilare forme proteiche in singole vescicole extracellulari senza marcatura.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.20243v1",
+          "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
+          "url": "https://arxiv.org/abs/2612.20243v1",
+          "published": "2026-12-12T21:02:55Z",
+          "authors": [
+            "Greg Bisbjerg",
+            "Lauren Dominello",
+            "Patrick Li",
+            "Douglas McDonough",
+            "Steven Qian"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7250346868",
-            "citations": 0,
+            "openalex_id": "https://openalex.org/W4410876984",
+            "citations": 19,
             "institutions": [
-              "Universidad de Oviedo"
+              "Hospital Universitario Río Hortega",
+              "Universidad de Valladolid",
+              "Homi Bhabha National Institute",
+              "Tata Memorial Hospital",
+              "Université de Tours"
             ],
-            "work_type": "preprint",
+            "work_type": "article",
             "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Il concatenamento di YOLO26 e MedSAM2 o nnU-Net migliora significativamente la segmentazione automatica dei gliomi in ecografia intraoperatoria.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.21346v1",
+          "title": "Benchmarking large language models for antibody binding prediction with BaGround",
+          "url": "https://arxiv.org/abs/2612.21346v1",
+          "published": "2026-12-14T02:18:16Z",
+          "authors": [
+            "Yang Tan",
+            "Gangyu Sun",
+            "Fan Jiang",
+            "Dongxin Ye",
+            "Jiajun Yu"
+          ],
+          "openalex": {
+            "found": false,
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": false
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra che etichette di segmentazione generate algoritmicamente migliorano la generalizzazione cross-dominio nei neuroni rispetto alle annotazioni umane.",
+            "one_line_summary_it": "BaGround valuta 12 LLM nel binding di anticorpi, evidenziando che il riconoscimento di sequenze familiari non si traduce in un'affidabile localizzazione dell'interfaccia.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -308,96 +425,91 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 156.12
+        "baseline_monthly_avg": 156.67
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 676
+          "validated_milestones": 678
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 569
+          "validated_milestones": 572
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 540
+          "validated_milestones": 544
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 675
+          "validated_milestones": 679
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 723
+          "validated_milestones": 725
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 558
+          "validated_milestones": 560
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 440
+          "validated_milestones": 443
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 167
+          "validated_milestones": 174
         }
       ],
       "highlights": [
         {
-          "id": "2612.18880v1",
-          "title": "AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset",
-          "url": "https://arxiv.org/abs/2612.18880v1",
-          "published": "2026-12-11T17:27:59Z",
+          "id": "2612.23429v1",
+          "title": "Spectrally reconfigurable, deterministically separated, and high-purity integrated photon-pair source",
+          "url": "https://arxiv.org/abs/2612.23429v1",
+          "published": "2026-12-14T23:13:03Z",
           "authors": [
-            "Jannis Born",
-            "Patrick Ruch",
-            "Joris Schaller",
-            "Moshiko Raboh",
-            "Federico Zipoli"
+            "Tristan Kuttner",
+            "Matthieu Borello",
+            "Rachel Grange",
+            "Robert J. Chapman"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7234238565",
-            "citations": 0,
+            "openalex_id": "https://openalex.org/W2295331303",
+            "citations": 356,
             "institutions": [
-              "IBM (United States)",
-              "ETH Zurich",
-              "NCCR Catalysis"
+              "Yale University"
             ],
-            "work_type": "preprint",
+            "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 88,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Metodi di intelligenza artificiale per il recupero delle configurazioni migliorano l'efficienza di campionamento nella diagonalizzazione quantistica su larga scala.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Dimostrazione di una sorgente di coppie di fotoni integrata in niobato di litio con separazione deterministica, alta purezza spettrale e riconfigurabilità.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.18912v1",
-          "title": "Experimental Demonstration of Long-Distance Air-to-Ground Photon-Ion Interaction",
-          "url": "https://arxiv.org/abs/2612.18912v1",
-          "published": "2026-12-11T17:50:17Z",
+          "id": "2612.23576v1",
+          "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
+          "url": "https://arxiv.org/abs/2612.23576v1",
+          "published": "2026-12-15T02:09:17Z",
           "authors": [
-            "Sheng-Hsuan Huang",
-            "Hans Dang",
-            "Sebastian Luff",
-            "Thomas Dirmeier",
-            "Martin Fischer"
+            "Jingkai Song",
+            "Yichi Zhang",
+            "Qisheng Yang",
+            "Guochang Lin",
+            "Xiaoxuan Wu"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2921536026",
-            "citations": 10,
+            "openalex_id": "https://openalex.org/W7223820398",
+            "citations": 0,
             "institutions": [
-              "Centre National de la Recherche Scientifique",
-              "Aix-Marseille Université",
-              "Physique des interactions ioniques et moléculaires"
+              "Peking University"
             ],
             "work_type": "article",
             "is_oa": true
@@ -406,82 +518,116 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrazione sperimentale del primo accoppiamento ottico aria-terra a lunga distanza tra una sorgente a bordo di un aereo e uno Ione intrappolato.",
+            "one_line_summary_it": "Presentato IDEA, un framework geometrico basato sull'informazione per valutare e ridurre le reti neurali ottiche senza bisogno di training completo o retraining.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.18831v1",
-          "title": "A Size-precision Admissibility Criterion for Quantum Advantage in Quantum Linear Solvers",
-          "url": "https://arxiv.org/abs/2612.18831v1",
-          "published": "2026-12-11T17:01:25Z",
+          "id": "2612.23550v1",
+          "title": "Machine-learning-assisted inverse design of domain-wall trajectories in an ultracold gas",
+          "url": "https://arxiv.org/abs/2612.23550v1",
+          "published": "2026-12-15T01:39:12Z",
           "authors": [
-            "Julien Baglio"
+            "M. Pourzand",
+            "O. Farion",
+            "J. M. McGuirk"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7250366802",
-            "citations": 0,
+            "openalex_id": "https://openalex.org/W4415345609",
+            "citations": 12,
             "institutions": [
-              "University of Basel"
+              "Princeton University"
             ],
-            "work_type": "dataset",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposto un criterio di ammissibilità basato su dimensione e precisione per valutare rigorosamente il vantaggio quantistico nei solutori lineari.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18995v1",
-          "title": "Isotope-selective ultrafast vibrational excitation of the uranyl ion using quantum optimal control",
-          "url": "https://arxiv.org/abs/2612.18995v1",
-          "published": "2026-12-11T18:48:27Z",
-          "authors": [
-            "Juan E. Arias-Martinez",
-            "Mi'Kayla Word",
-            "Patrick J. Skrodzki",
-            "Pamela Bowlan",
-            "Mark W. Smith"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7223236764",
-            "citations": 0,
-            "institutions": [],
             "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un quadro teorico basato sul controllo quantistico ottimale permette l'eccitazione vibrazionale ultraveloce selettiva per isotopi dello ione uranile.",
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Dimostrato il controllo programmabile delle traiettorie dei domain-wall in un gas ultracreddo tramite un approccio ibrido di machine learning e ottimizzazione fisica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.18970v1",
-          "title": "Deep learning approach to the ground- and excited-state energies of particles in arbitrary one-dimensional confinement",
-          "url": "https://arxiv.org/abs/2612.18970v1",
-          "published": "2026-12-11T18:31:38Z",
+          "id": "2612.23518v1",
+          "title": "Bloch oscillations and correlation revivals of high-dimensionally entangled particles",
+          "url": "https://arxiv.org/abs/2612.23518v1",
+          "published": "2026-12-15T01:05:24Z",
           "authors": [
-            "Adrian Radu"
+            "Nazanin Dehghan",
+            "Alessio D'Errico",
+            "Maria Gorizia Ammendola",
+            "Daniel Deiros Hernández",
+            "Farzam Nosrati"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4386278639",
+            "openalex_id": "https://openalex.org/W2786414661",
+            "citations": 4,
+            "institutions": [
+              "Tel Aviv University"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Dimostrazione sperimentale tramite piattaforma fotonica delle oscillazioni di Bloch e dei rilasci di correlazione in particelle con entanglement spaziale ad alta dimensionalità.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23397v1",
+          "title": "Quantum Finite Element Method for the 3D Heterogeneous Poisson Equation Applied to Fracture Flow",
+          "url": "https://arxiv.org/abs/2612.23397v1",
+          "published": "2026-12-14T22:31:59Z",
+          "authors": [
+            "John Kath",
+            "Austin Pechan",
+            "Daniel O'Malley"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4416241172",
             "citations": 5,
             "institutions": [
-              "Universitatea Națională de Știință și Tehnologie Politehnica București",
-              "Universidad de Antioquia"
+              "Los Alamos National Laboratory"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Sviluppato un precondizionatore quantistico BPX per equazioni di Poisson in fratture 3D, riducendo la complessità di condizionamento da polinomiale a logaritmica.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23560v1",
+          "title": "Training PINNs to Model the Neutron Flux during a Reactor Transient over a 1-d Slab",
+          "url": "https://arxiv.org/abs/2612.23560v1",
+          "published": "2026-12-15T01:51:14Z",
+          "authors": [
+            "Jacob Whitehill",
+            "Xinyan Wang",
+            "Stephen Lam"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7161942671",
+            "citations": 8,
+            "institutions": [
+              "Rensselaer Polytechnic Institute"
             ],
             "work_type": "article",
             "is_oa": true
@@ -490,36 +636,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Utilizzo di reti neurali feed-forward per prevedere con alta precisione gli stati legati di particelle in potenziali monodimensionali arbitrari.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18968v1",
-          "title": "Laser Background Suppression in High-NA Resonant Dark-Field Microscopy through Controlled Pupil Underfilling",
-          "url": "https://arxiv.org/abs/2612.18968v1",
-          "published": "2026-12-11T18:30:46Z",
-          "authors": [
-            "Fabian Maier",
-            "Martin Kernbach",
-            "Andreas W. Schell"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2249413181",
-            "citations": 0,
-            "institutions": [
-              "Massachusetts Institute of Technology"
-            ],
-            "work_type": "dissertation",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di un modello vettoriale e di una tecnica di soppressione laser geometrica per migliorare il rapporto segnale-fondo nella microscopia a campo scuro risonante ad alta apertura.",
+            "one_line_summary_it": "Dimostriamo il successo dell'addestramento PINN per modellare il flusso di neutroni in transitori reattoristici usando un ansatz moltiplicativo e la quadratura di Gauss.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -538,182 +655,223 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
-        "baseline_monthly_avg": 38.42
+        "validated_recent": 6,
+        "discarded_noise": 0,
+        "baseline_monthly_avg": 38.83
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 154
+          "validated_milestones": 155
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 110
+          "validated_milestones": 111
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 132
+          "validated_milestones": 133
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 160
+          "validated_milestones": 162
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 229
+          "validated_milestones": 233
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 151
+          "validated_milestones": 152
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 112
+          "validated_milestones": 113
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 19
+          "validated_milestones": 21
         }
       ],
       "highlights": [
         {
-          "id": "2612.19028v1",
-          "title": "Nonlinear Relaxation Clocks and the Mpemba Effect",
-          "url": "https://arxiv.org/abs/2612.19028v1",
-          "published": "2026-12-11T18:59:03Z",
+          "id": "2612.23659v1",
+          "title": "A compact physical representation for learning the Kohn-Sham potential",
+          "url": "https://arxiv.org/abs/2612.23659v1",
+          "published": "2026-12-15T03:35:53Z",
           "authors": [
-            "Jonas Berx",
-            "Tan Van Vu",
-            "Carlos E. Fiore"
+            "Jialin Li",
+            "Zechen Tang",
+            "Yang Li",
+            "Yuxiang Wang",
+            "Boheng Zhao"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4417105962",
-            "citations": 174,
-            "institutions": [],
+            "openalex_id": "https://openalex.org/W4384818371",
+            "citations": 13,
+            "institutions": [
+              "Dartmouth College"
+            ],
             "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 88,
+            "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Derivato un criterio esatto necessario e sufficiente per l'effetto Mpemba non lineare in equazioni master, svelando una competizione tra orologi non lineari e costi geometrici.",
+            "one_line_summary_it": "Il framework DeepH-RI introduce una rappresentazione fisica compatta del potenziale di Kohn-Sham, riducendo i dati e garantendo un apprendimento elettronico accurato e trasferibile.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.19025v1",
-          "title": "Multifractality meets Quantum Designs",
-          "url": "https://arxiv.org/abs/2612.19025v1",
-          "published": "2026-12-11T18:58:08Z",
+          "id": "2612.23550v1",
+          "title": "Machine-learning-assisted inverse design of domain-wall trajectories in an ultracold gas",
+          "url": "https://arxiv.org/abs/2612.23550v1",
+          "published": "2026-12-15T01:39:12Z",
           "authors": [
-            "Giuseppe De Tomasi",
-            "Ivan M. Khaymovich"
+            "M. Pourzand",
+            "O. Farion",
+            "J. M. McGuirk"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4406975680",
-            "citations": 1,
+            "openalex_id": "https://openalex.org/W4415345609",
+            "citations": 12,
             "institutions": [
-              "Tampere University",
-              "University of Tampere",
-              "Helsinki Institute of Physics"
+              "Princeton University"
             ],
             "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostriamo che gli stati multifrattali possono formare approssimazioni di design quantistici quando le loro dimensioni frattali superano la soglia di un mezzo.",
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Dimostrazione sperimentale del controllo programmabile delle traiettorie di pareti di dominio in un gas ultrafreddo tramite un approccio ibrido di machine learning e ottimizzazione fisica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.18961v1",
-          "title": "Inverse design of graphen-based subwavelength photothermoelectric detectors",
-          "url": "https://arxiv.org/abs/2612.18961v1",
-          "published": "2026-12-11T18:25:51Z",
+          "id": "2612.23465v1",
+          "title": "Inertial reversal of Brownian transport driven by a single thermal wave",
+          "url": "https://arxiv.org/abs/2612.23465v1",
+          "published": "2026-12-14T23:52:14Z",
           "authors": [
-            "Mikhail Lukianov",
-            "Dmitry Svintsov",
-            "Kirill Kapralov"
+            "Mesfin Asfaw Taye"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W797830838",
-            "citations": 0,
+            "openalex_id": "https://openalex.org/W2069327268",
+            "citations": 1699,
             "institutions": [
-              "University of Maryland, College Park"
+              "National University of Singapore",
+              "University of Augsburg",
+              "Università di Camerino",
+              "Korea Institute for Advanced Study"
             ],
-            "work_type": "dissertation",
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Studio analitico del trasporto browniano guidato da un'onda termica viaggiante, che dimostra l'inversione d'inerzia del flusso tramite variazioni di viscosità dipendenti dalla temperatura.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23573v1",
+          "title": "Flow-induced crystallization and molecular-weight fractionation in elongational flow of an entangled polydisperse polyethylene melt",
+          "url": "https://arxiv.org/abs/2612.23573v1",
+          "published": "2026-12-15T02:05:45Z",
+          "authors": [
+            "Elyar Tourani",
+            "M. Hadi Nafar Sefiddashti",
+            "Brian J. Edwards",
+            "Bamin Khomami"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2096379884",
+            "citations": 543,
+            "institutions": [
+              "Stony Brook University",
+              "University of Connecticut"
+            ],
+            "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di una pipeline di inverse-design basata sul metodo aggiunto per ottimizzare la fototermoelettricità nei fotorilevatori in grafene sublunghezza d'onda.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Simulazioni di dinamica molecolare rivelano come l'orientamento della catena a ordine superiore migliori la selettività del peso molecolare nella cristallizzazione del polietilene indotta da flusso.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.18932v1",
-          "title": "Emergent trade-offs between expansion and separation phases for orientational order of proliferating disks",
-          "url": "https://arxiv.org/abs/2612.18932v1",
-          "published": "2026-12-11T18:02:07Z",
+          "id": "2612.23523v1",
+          "title": "Maraging of LPBF Ti-6242S investigated by tensile testing and correlative atom probe tomography and transmission electron microscopy",
+          "url": "https://arxiv.org/abs/2612.23523v1",
+          "published": "2026-12-15T01:08:53Z",
           "authors": [
-            "Tobias Büchner",
-            "Lukas Hupe",
-            "Jonas Isensee",
-            "Philip Bittihn"
+            "Joonhwan Kim",
+            "Shenglu Lu",
+            "Yoonhee Lee",
+            "Milan Brandt",
+            "Ma Qian"
           ],
           "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W3155889415",
-            "citations": 0,
-            "institutions": [
-              "University of Chicago"
-            ],
-            "work_type": "dissertation",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un modello computazionale dimostra che l'ordine orientazionale nei tessuti cellulari proliferanti dipende in modo critico da un compromesso temporale tra espansione isotropica e allungamento.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18913v1",
-          "title": "Quantum selection of classical attractors",
-          "url": "https://arxiv.org/abs/2612.18913v1",
-          "published": "2026-12-11T17:50:48Z",
-          "authors": [
-            "Kilian Seibold"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7147361970",
+            "found": false,
             "citations": 0,
             "institutions": [],
             "work_type": "preprint",
-            "is_oa": true
+            "is_oa": false
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra che i sistemi quantistici multistabili possono selezionare stati stazionari opposti anche nel limite semiclassico, rivelando una corrispondenza quantistico-classica gerarchica.",
+            "one_line_summary_it": "Studio sperimentale dettagliato sulla precipitazione e sul comportamento meccanico della lega Ti-6242S prodotta tramite LPBF e sottoposta a maraging.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23499v1",
+          "title": "Steep-Flat Interband Geometry for Resonant Nonlinear Photoresponse",
+          "url": "https://arxiv.org/abs/2612.23499v1",
+          "published": "2026-12-15T00:39:21Z",
+          "authors": [
+            "Huanhuan Yang",
+            "Xiao Jiang",
+            "Xilong Xu",
+            "Guoqing Chang",
+            "Feng Liu"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4409624723",
+            "citations": 20,
+            "institutions": [
+              "University of California San Diego",
+              "University of Ulsan",
+              "University of California, Berkeley"
+            ],
+            "work_type": "review",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Identificata una geometria interbanda ripida-piatta anisotropa che consente fotocorrisposte non lineari risonanti e polarizzate nello spin nei materiali altermagnetici.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -734,220 +892,188 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 502.54
+        "baseline_monthly_avg": 504.67
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 2380
+          "validated_milestones": 2391
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 2143
+          "validated_milestones": 2145
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 2419
+          "validated_milestones": 2425
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 2543
+          "validated_milestones": 2553
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 2395
+          "validated_milestones": 2406
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1520
+          "validated_milestones": 1537
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 719
+          "validated_milestones": 736
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 149
+          "validated_milestones": 157
         }
       ],
       "highlights": [
         {
-          "id": "2612.18892v1",
-          "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
-          "url": "https://arxiv.org/abs/2612.18892v1",
-          "published": "2026-12-11T17:35:45Z",
+          "id": "2612.23439v1",
+          "title": "MANTA: Medical Answers, Natively from Text And images",
+          "url": "https://arxiv.org/abs/2612.23439v1",
+          "published": "2026-12-14T23:20:02Z",
           "authors": [
-            "Maulik Chevli",
-            "Johannes Brandt",
-            "Rickmer Braren",
-            "Daniel Rueckert",
-            "Philip Müller"
+            "Max Van Puyvelde",
+            "Marija Pizurica",
+            "Ibrahim Gulluk",
+            "Wim Van Criekinge",
+            "Olivier Gevaert"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2739131315",
-            "citations": 31,
+            "openalex_id": "https://openalex.org/W4399597311",
+            "citations": 51,
             "institutions": [
-              "National Laboratory of the Rockies",
-              "Argonne National Laboratory",
-              "Idaho National Laboratory",
-              "National Energy Technology Laboratory"
+              "Microsoft (United States)",
+              "Massachusetts Institute of Technology",
+              "Johns Hopkins University"
             ],
-            "work_type": "report",
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 90,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "MANTA è una famiglia di modelli multimodali per decisioni mediche calibrate senza generazione di testo, con rilascio di pesi open-source.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23613v1",
+          "title": "Visual In-Context Learning for Ophthalmic Diagnosis",
+          "url": "https://arxiv.org/abs/2612.23613v1",
+          "published": "2026-12-15T02:45:53Z",
+          "authors": [
+            "Jiaxing Shi",
+            "Jianan Wei",
+            "Xinrong Zeng",
+            "Xiaoge Cao",
+            "Xin Zheng"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W3099733385",
+            "citations": 235,
+            "institutions": [
+              "University of Waterloo",
+              "Manipal Academy of Higher Education"
+            ],
+            "work_type": "review",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro introduce nuovi benchmark basati su localizzazione e dimensioni per la generazione di referti TC, dimostrando i limiti dei modelli attuali e rilasciando codice e valutazioni.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18876v1",
-          "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
-          "url": "https://arxiv.org/abs/2612.18876v1",
-          "published": "2026-12-11T17:26:45Z",
-          "authors": [
-            "Xin Tian",
-            "Jiuliu Lu",
-            "Ephraim Tsalik",
-            "Bart Wanders",
-            "Colleen Knoth"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7152448587",
-            "citations": 1,
-            "institutions": [
-              "Centre for Human Genetics",
-              "Beckman Coulter (United States)",
-              "Danaher (United States)"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di ROAM, un aggregatore Mixture-of-Experts basato su transport ottimale e grafi regionali per la classificazione efficiente di immagini istologiche gigapixel.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18862v1",
-          "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
-          "url": "https://arxiv.org/abs/2612.18862v1",
-          "published": "2026-12-11T17:15:46Z",
-          "authors": [
-            "Théo Danielou",
-            "Antoine Saporta",
-            "Pierre Manceron",
-            "Corentin Dancette"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentato LesionCompass e il benchmark LesionLoc-BodyCT per valutare la comprensione spaziale nei modelli medici 3D basati su prompt testuali, con codice e dati pubblici.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18696v1",
-          "title": "Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets",
-          "url": "https://arxiv.org/abs/2612.18696v1",
-          "published": "2026-12-11T15:33:20Z",
-          "authors": [
-            "Hallee E. Wong",
-            "Etienne Chollet",
-            "Neel Dey",
-            "Andrew Hoopes",
-            "John Guttag"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4414257420",
-            "citations": 0,
-            "institutions": [
-              "Universidade de São Paulo",
-              "Universidad Autónoma del Estado de México",
-              "Queen's University",
-              "Brigham and Women's Hospital",
-              "Harvard University"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di Segmento, un sistema di segmentazione 3D in-context per immagini biomediche basato su cross-attention, in grado di generalizzare su nuovi dataset senza richiedere retraining.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.18634v1",
-          "title": "SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder",
-          "url": "https://arxiv.org/abs/2612.18634v1",
-          "published": "2026-12-11T15:00:24Z",
-          "authors": [
-            "Lucien Auriol-Delpla",
-            "Baptiste Callard",
-            "Julien Khlaut",
-            "Corentin Dancette"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7225089677",
-            "citations": 0,
-            "institutions": [
-              "Gwangju Institute of Science and Technology",
-              "Seoul National University"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "SQuARe è un metodo basato su query cross-attention che trasforma qualsiasi encoder medico per singoli volumi in un modello robusto a livello di studio radiologico.",
+            "one_line_summary_it": "Proposta di un framework di apprendimento visivo in-context (VICOD) per la diagnostica oftalmica che migliora la generalizzazione su patologie rare senza fine-tuning.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.18657v1",
-          "title": "Risk-Budgeted Action Posterior Matching for Semi-Supervised 3D Medical Image Segmentation",
-          "url": "https://arxiv.org/abs/2612.18657v1",
-          "published": "2026-12-11T15:10:29Z",
+          "id": "2612.23555v1",
+          "title": "DELVE: Learning Model-Tool Arbitration for Medical Reasoning Localization",
+          "url": "https://arxiv.org/abs/2612.23555v1",
+          "published": "2026-12-15T01:43:21Z",
           "authors": [
-            "Dechen Hao",
-            "Jinfu Yang",
-            "Shiyu Yan",
-            "Fuji Fu"
+            "Xinyi Zeng",
+            "Cheng Tang",
+            "Pinxian Zeng",
+            "Xuwei Luo",
+            "Jiaqi Cui"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7237310464",
+            "openalex_id": "https://openalex.org/W4409648033",
+            "citations": 9,
+            "institutions": [
+              "Kampala International University"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "DELVE introduce un framework di arbitraggio tra modello e strumenti visivi per il ragionamento medico multimodale, migliorando la localizzazione IoU e riducendo le chiamate superflue.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23222v1",
+          "title": "MinuNet: Efficiency-driven design for volumetric medical image segmentation",
+          "url": "https://arxiv.org/abs/2612.23222v1",
+          "published": "2026-12-14T19:23:58Z",
+          "authors": [
+            "Mehdi Rejali",
+            "Maryam Jabbari",
+            "Mohammad Moein Firouzi",
+            "Mohammad Reza Ketabi Delshad",
+            "Fatemeh Shakeri"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7225457596",
             "citations": 0,
             "institutions": [
-              "University of the Witwatersrand"
+              "Amirkabir University of Technology"
+            ],
+            "work_type": "dataset",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "MinuNet introduce un framework basato su CNN depthwise-separable per la segmentazione medica volumetrica, riducendo i costi di inferenza del 71-78% a parità di accuratezza.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23652v1",
+          "title": "Synthesizing Congenital Heart Anatomies by Structure-Wise Shape Interpolation",
+          "url": "https://arxiv.org/abs/2612.23652v1",
+          "published": "2026-12-15T03:26:07Z",
+          "authors": [
+            "Carmen Giaccotto",
+            "Basudha Pal",
+            "Roberto Basla",
+            "Muhammad Umair",
+            "Luc Duong"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7167220874",
+            "citations": 0,
+            "institutions": [
+              "University of Oxford"
             ],
             "work_type": "dissertation",
             "is_oa": true
@@ -956,8 +1082,39 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposto il metodo RBAPM per la segmentazione medica 3D semi-supervisionata, che bilancia i rischi di omissione e falsa inclusione tramite vincoli di budget.",
+            "one_line_summary_it": "Metodo di interpolazione di forme basato su mesh per generare dati cardiaci sintetici realistici, migliorando la segmentazione in difetti cardiaci congeniti.",
             "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23199v1",
+          "title": "Uncertainty-Aware Bone Age Assessment: Analysis of Conformal and Bayesian Methods",
+          "url": "https://arxiv.org/abs/2612.23199v1",
+          "published": "2026-12-14T19:12:28Z",
+          "authors": [
+            "Nadide Bilge Doğan",
+            "Fuat Işıklan",
+            "Mümin Emir Soydal",
+            "Tufan Kumbasar",
+            "Ilkay Oksuz"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4412720776",
+            "citations": 16,
+            "institutions": [
+              "Leipzig University"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Presentato un benchmark unificato e rigoroso per la quantificazione dell'incertezza nella valutazione dell'età ossea pediatrica tramite apprendimento automatico.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         }
