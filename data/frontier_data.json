@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-16T16:54:18.455050+00:00",
+  "generated_at_utc": "2026-12-16T23:53:20.292623+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -19,8 +19,8 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 4,
-        "discarded_noise": 2,
+        "validated_recent": 6,
+        "discarded_noise": 0,
         "baseline_monthly_avg": 32.71
       },
       "retrospective_24m": [
@@ -82,7 +82,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 95,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Risolta la congettura di S. T. Yau dimostrando che la sfera tridimensionale con metrica arbitraria ammette almeno quattro sfere minimali immerse.",
+            "one_line_summary_it": "Risolta la congettura di Yau dimostrando l'esistenza di almeno quattro sfere minimali immerse in S^3 con metrica arbitraria.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -113,7 +113,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione che coni di entropia e rango ammettono immagini lineari intere universali, con verifiche formali in Lean 4.",
+            "one_line_summary_it": "Dimostrazione che coni computabilmente enumerabili sono immagini lineari esatte dei coni entropici e di rango, con prove formali in Lean 4.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -138,9 +138,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 90,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Completata la dimostrazione della congettura di Casacuberta-Dicks, stabilendo che ogni azione di un gruppo finito su un complesso a 2 dimensioni contraibile ammette un punto fisso.",
+            "one_line_summary_it": "Completata la dimostrazione della congettura di Casacuberta-Dicks, stabilendo che ogni azione di un gruppo finito su un complesso contrattabile a due dimensioni ammette un punto fisso.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -169,7 +169,64 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrazione che la congettura di media locale-globale generalizzata trasferisce l'errore ai coefficienti di Taylor e implica la zeta di Dedekind e ipotesi di Riemann.",
+            "one_line_summary_it": "Dimostrazione che la congettura di media locale-globale generalizzata trasferisce l'errore ai coefficienti di Taylor, implicando importanti risultati analitici sui numeri primi.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.25034v1",
+          "title": "Quantitative stability for Poincaré-Hardy inequalities on Cartan-Hadamard manifolds",
+          "url": "https://arxiv.org/abs/2612.25034v1",
+          "published": "2026-12-15T18:18:21Z",
+          "authors": [
+            "Avas Banerjee",
+            "Debdip Ganguly",
+            "Prasun Roychowdhury"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4414257246",
+            "citations": 4,
+            "institutions": [
+              "Kerala School of Mathematics",
+              "Nazarbayev University",
+              "Institute of Mathematics and Mathematical Modeling",
+              "KIMEP University"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Stabilita quantitativa per le disuguaglianze di Poincaré-Hardy su varietà di Cartan-Hadamard, con risultati di rigidità e termini di resto quantitativi.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.24944v1",
+          "title": "Eisenstein Congruences and Period Support on Triangular Modular Curves",
+          "url": "https://arxiv.org/abs/2612.24944v1",
+          "published": "2026-12-15T17:31:43Z",
+          "authors": [
+            "Devendra Tiwari"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7242214525",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Studio analitico delle congruenze di Eisenstein e del supporto dei periodi sulle curve modulari triangolari, determinando difetti di saturazione e classi razionali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -251,33 +308,29 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "EPIC è un framework geometrico multi-task che prevede interfacce anticorpo-antigene, epitopi e paratopi direttamente dalle sequenze utilizzando modelli linguistici proteici.",
+            "one_line_summary_it": "EPIC introduce un framework geometrico multi-task per la predizione integrata da sequenza di contatti, epitopi e paratopi anticorpo-antigene senza strutture sperimentali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.23696v1",
-          "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
-          "url": "https://arxiv.org/abs/2612.23696v1",
-          "published": "2026-12-15T04:13:29Z",
+          "id": "2612.23719v1",
+          "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
+          "url": "https://arxiv.org/abs/2612.23719v1",
+          "published": "2026-12-15T04:43:27Z",
           "authors": [
-            "Geonhee Ryu",
-            "Hyunmin Lee",
-            "Hiromasa Funato",
-            "Masashi Yanagisawa",
-            "Staci J. Kim"
+            "Junseok Lee",
+            "Yunhak Oh",
+            "Namkyeong Lee",
+            "Hyunchul Kim",
+            "Chanyoung Park"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7252496428",
+            "openalex_id": "https://openalex.org/W7252496082",
             "citations": 0,
             "institutions": [
-              "Pohang University of Science and Technology",
-              "Korea Advanced Institute of Science and Technology",
-              "Toho University",
-              "University of Tsukuba",
-              "International Institute for Integrative Sleep Medicine, University of Tsukuba"
+              "Korea Advanced Institute of Science and Technology"
             ],
             "work_type": "preprint",
             "is_oa": true
@@ -286,7 +339,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il metodo KIND combina la teoria di Koopman con l'apprendimento gerarchico per identificare dinamiche non autonome in sistemi complessi e transizioni di sonno.",
+            "one_line_summary_it": "Proposta una nuova tecnica di tokenizzazione basata sull'energia libera per complessi anticorpo-antigene, migliorando le prestazioni nei benchmark di docking.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -318,7 +371,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di FASTR, una nuova rappresentazione lossy-free per dati di sequenziamento genomico che accoppia nucleotidi e punteggi di qualità migliorando storage, velocità e costi cloud.",
+            "one_line_summary_it": "Presentazione di FASTR, una nuova rappresentazione lossless che accoppia nucleotidi e punteggi di qualità riducendo drasticamente i costi di archiviazione e computazione genomica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -352,7 +405,42 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "VesiBlot è una piattaforma senza etichetta che unisce elettroforesi microscopica e spettroscopia Raman per profilare proteoformi in singole vescicole extracellulari.",
+            "one_line_summary_it": "VesiBlot combina elettroforesi microscopica e spettroscopia Raman per profilare forme proteiche in singole vescicole extracellulari senza marcatura.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.23696v1",
+          "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
+          "url": "https://arxiv.org/abs/2612.23696v1",
+          "published": "2026-12-15T04:13:29Z",
+          "authors": [
+            "Geonhee Ryu",
+            "Hyunmin Lee",
+            "Hiromasa Funato",
+            "Masashi Yanagisawa",
+            "Staci J. Kim"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252496428",
+            "citations": 0,
+            "institutions": [
+              "Pohang University of Science and Technology",
+              "Korea Advanced Institute of Science and Technology",
+              "Toho University",
+              "University of Tsukuba",
+              "International Institute for Integrative Sleep Medicine, University of Tsukuba"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Viene proposto il metodo KIND basato sulla teoria di Koopman e apprendimento gerarchico per identificare dinamiche non autonome in sistemi complessi e dati EEG.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -381,38 +469,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppo del framework matematico PLPL basato su laplaciani di percorso locale per la predizione dell'affinità di legame proteina-ligando con prestazioni competitive.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.23719v1",
-          "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
-          "url": "https://arxiv.org/abs/2612.23719v1",
-          "published": "2026-12-15T04:43:27Z",
-          "authors": [
-            "Junseok Lee",
-            "Yunhak Oh",
-            "Namkyeong Lee",
-            "Hyunchul Kim",
-            "Chanyoung Park"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252496082",
-            "citations": 0,
-            "institutions": [
-              "Korea Advanced Institute of Science and Technology"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposto un metodo di tokenizzazione per complessi anticorpo-antigene basato sull'energia libera, che migliora la ricostruzione strutturale e la modellazione downstream.",
+            "one_line_summary_it": "Sviluppo del framework matematico persistent local path Laplacian (PLPL) per predire con successo l'affinità di legame proteina-ligando tramite descrittori spettrali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -490,7 +547,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un modello di mondo atomico in spazio latente equivariante consente simulazioni fisiche multiscala con accelerazioni fino a 68 volte e rigorosa conservazione energetica.",
+            "one_line_summary_it": "Un modello di mondo atomico in spazio latente equivariante accelera le simulazioni molecolari e quantistiche di ordini di grandezza preservando le leggi fisiche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -520,7 +577,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Un benchmark rigoroso dimostra che i transformer e le reti neurali a grafo superano i metodi tradizionali nella ricostruzione delle tracce per LHC.",
+            "one_line_summary_it": "Valutazione e rilascio di modelli di machine learning basati su GNN e transformer per il tracciamento di particelle in condizioni di alta luminosità all'LHC.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -545,7 +602,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Determinazione esatta delle capacità quantistiche non assistite per canali gaussiano-bosonici a basso rumore, con identificazione dei regimi di optimalità dell'hashing.",
+            "one_line_summary_it": "Determinazione esatta delle capacità quantistiche non assistite per i canali bosonici gaussiani a basso rumore.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -608,7 +665,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Simulazioni ottiche dimostrano che il retrodiffusione coerente dai baffle nei rivelatori di onde gravitazionali si riduce a un contributo incoerente, validando i modelli attuali.",
+            "one_line_summary_it": "Simulazioni ottiche dimostrano che il retrodiffuso dai baffle nei rivelatori di onde gravitazionali si comporta in modo incoerente, validando gli standard attuali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -627,8 +684,8 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
+        "validated_recent": 6,
+        "discarded_noise": 0,
         "baseline_monthly_avg": 39.21
       },
       "retrospective_24m": [
@@ -686,7 +743,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un modello di mondo atomico in spazio latente preserva le simmetrie fisiche, accelerando la dinamica molecolare e quantistica fino a 60 volte con altissima precisione.",
+            "one_line_summary_it": "Introduzione di modelli di mondo elettro-atomici in spazio latente equivariante per simulazioni atomistiche continue, accelerando la dinamica cristallina e dei fluidi quantistici.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -717,41 +774,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppata una teoria del campo medio dinamico per reti neurali ricorrenti che spiega l'apprendimento bayesiano e la generalizzazione quando i pattern sono numerosi.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24984v1",
-          "title": "One Microstructure, Two Memories: How Repulsive Kicks and Noise Encode Amplitude and Directional Memory in Sheared Suspensions via Self-Organization",
-          "url": "https://arxiv.org/abs/2612.24984v1",
-          "published": "2026-12-15T17:52:12Z",
-          "authors": [
-            "Surendra Padamata",
-            "Alexander Petula",
-            "Stewart Mallory",
-            "Nathan Keim"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2751334896",
-            "citations": 545,
-            "institutions": [
-              "Université Paris-Sud",
-              "Centre National de la Recherche Scientifique",
-              "Université Paris-Saclay",
-              "Laboratoire de Physique Théorique et Modèles Statistiques",
-              "Bariloche Atomic Centre"
-            ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un modello cinetico bidimensionale dimostra come rumore e interazioni repulsive codificano e fanno competere memorie di ampiezza e direzione nelle sospensioni sottoposte a taglio.",
+            "one_line_summary_it": "Sviluppata una teoria del campo medio dinamico per reti neurali ricorrenti che spiega l'apprendimento bayesiano e la generalizzazione nel regime ad alto carico.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -783,7 +806,35 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro introduce un framework generale per la progettazione di cat qubits dissipativi senza modalità di buffer, riducendo l'architettura alla sintesi di reti a microonde.",
+            "one_line_summary_it": "Il lavoro introduce un framework generale per la progettazione di cat qubits dissipativi basato sulla sintesi di reti a microonde, eliminando i limiti dei tradizionali modi buffer.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.24906v1",
+          "title": "Non-reciprocal consumer-resource dynamics beyond the classical niche paradigm",
+          "url": "https://arxiv.org/abs/2612.24906v1",
+          "published": "2026-12-15T17:15:07Z",
+          "authors": [
+            "Paul Duruisseau",
+            "Ada Altieri"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2509655769",
+            "citations": 189,
+            "institutions": [
+              "Stanford University"
+            ],
+            "work_type": "review",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Sviluppo di una teoria di campo medio dinamica per modellare la coesistenza ecologica e la stabilità in sistemi di consumatori e risorse non reciproci.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -817,7 +868,41 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppato un framework basato sui gruppi di simmetria di spin per classificare texture di spin non relativistiche su superfici cristalline e campi elettrici.",
+            "one_line_summary_it": "Sviluppato un framework basato su gruppi di spin-spazio per classificare tessiture di spin non relativistiche in magneti compensati, validato con calcoli ab initio.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.24984v1",
+          "title": "One Microstructure, Two Memories: How Repulsive Kicks and Noise Encode Amplitude and Directional Memory in Sheared Suspensions via Self-Organization",
+          "url": "https://arxiv.org/abs/2612.24984v1",
+          "published": "2026-12-15T17:52:12Z",
+          "authors": [
+            "Surendra Padamata",
+            "Alexander Petula",
+            "Stewart Mallory",
+            "Nathan Keim"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2751334896",
+            "citations": 545,
+            "institutions": [
+              "Université Paris-Sud",
+              "Centre National de la Recherche Scientifique",
+              "Université Paris-Saclay",
+              "Laboratoire de Physique Théorique et Modèles Statistiques",
+              "Bariloche Atomic Centre"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Un modello cinematico 2D dimostra come rumore e urti repulsivi codifichino e competano per la memoria di ampiezza e direzione nelle sospensioni cis-attivate.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -896,9 +981,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 88,
+            "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di OmniSpec-World, un world model da 2.54 miliardi di parametri per la fusione visiva e la stima persistente della scena sotto degradazione dei sensori.",
+            "one_line_summary_it": "Presentazione di OmniSpec-World, un modello di mondo causale a 3D blocchi da 2.54B parametri per la fusione visiva persistente sotto degradazione dei sensori.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -927,8 +1012,8 @@
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposta l'architettura U-shaped KAAN che integra reti Kolmogorov-Arnold con meccanismi di attenzione per migliorare la segmentazione di immagini mediche.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Presentazione di KAAN, una nuova architettura U-shaped basata su reti Kolmogorov-Arnold con attenzione per la segmentazione di immagini mediche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -955,7 +1040,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "UDeLA introduce un framework probabilistico guidato dall'incertezza per l'apprendimento di deformazioni diffeomorfiche in presenza di alterazioni patologiche complesse.",
+            "one_line_summary_it": "UDeLA è un framework probabilistico guidato dall'incertezza per l'apprendimento di deformazioni diffeomorfiche in presenza di alterazioni patologiche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -986,7 +1071,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentazione di STABench, il primo benchmark per valutare la capacità dei modelli visione-linguaggio nell'anticipazione delle azioni chirurgiche intraoperatorie.",
+            "one_line_summary_it": "Introduzione di STABench, il primo benchmark per valutare la capacità dei modelli visione-linguaggio nell'anticipazione delle azioni chirurgiche intraoperatorie.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1014,7 +1099,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il framework IntervalSup-PB migliora la valutazione temporale e l'affidabilità dell'ispezione durante la colonscopia tramite apprendimento a intervalli consapevoli dell'affidabilità.",
+            "one_line_summary_it": "IntervalSup-PB introduce un framework causale affidabile per la valutazione delle colonscopie basato su annotazioni temporali grossolane e vincoli cumulativi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1045,7 +1130,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di SCProtoNet, una rete di segmentazione d'istanza in tempo reale che bilancia alta precisione e velocita di inferenza su benchmark standard.",
+            "one_line_summary_it": "Presentazione di SCProtoNet, un framework di segmentazione d'istanza in tempo reale che bilancia alta precisione e velocità grazie a moduli di ricostruzione spaziale e di canale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
