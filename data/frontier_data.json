@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-17T12:41:05.351978+00:00",
+  "generated_at_utc": "2026-12-17T21:54:43.265487+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -19,8 +19,8 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 4,
-        "discarded_noise": 2,
+        "validated_recent": 5,
+        "discarded_noise": 1,
         "baseline_monthly_avg": 32.96
       },
       "retrospective_24m": [
@@ -80,8 +80,35 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione della congettura di Maddux sugli atomi flessibili nelle algebre delle relazioni, formalizzata interamente in Lean 4.",
+            "one_line_summary_it": "Dimostrazione della congettura di Maddux sugli atomi flessibili nelle relazioni algebriche, con formalizzazione in Lean 4.",
             "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.27025v1",
+          "title": "Integrability and quantization of decorated quiver varieties",
+          "url": "https://arxiv.org/abs/2612.27025v1",
+          "published": "2026-12-16T17:35:48Z",
+          "authors": [
+            "Yassine Ait Mohamed"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2092892232",
+            "citations": 176,
+            "institutions": [
+              "Research Institute for Mathematical Sciences, Kyoto University"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Introduciamo le varieta di quiver decorate come varieta di Poisson olomorfe, determinandone la quantizzazione, i gruppi di monodromia e le condizioni di integrabilita.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -112,7 +139,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Risolto il problema al contorno inverso per il p-Laplaciano su superfici orientabili arbitrarie, con risultati formalizzati in Lean 4.",
+            "one_line_summary_it": "Risolto il problema al contorno inverso per il p-Laplaciano su superfici orientate arbitrarie, con i risultati formalizzati in Lean 4.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -134,9 +161,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 78,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Modellazione tramite MDP del costo di fastidio cumulativo per le domande di chiarimento degli assistenti AI, derivando politiche di intervento ottimali.",
+            "one_line_summary_it": "Modello Markoviano per ottimizzare le domande di chiarimento degli assistenti AI tenendo conto del fastidio cumulativo dell'utente.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -244,7 +271,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di Skuld, un gene caller procariotico open-source basato su modelli probabilistici e language model di proteine, superiore a Prodigal e GeneMarkS-2.",
+            "one_line_summary_it": "Skuld è un gene caller procariotico open-source basato su un modello probabilistico che integra genomica e protein language models, superando i benchmark attuali.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -271,9 +298,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 82,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di EPIC, un framework multi-task consapevole della geometria per la previsione delle interfacce anticorpo-antigene direttamente da sequenza.",
+            "one_line_summary_it": "Presentazione di EPIC, un framework multi-task consapevole della geometria per la predizione integrata di contatti, epitopi e paratopi da sequenze di anticorpi e antigeni.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -299,9 +326,38 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
+            "impact_score": 78,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un framework di deep learning multimodale ed interpretabile migliora la diagnosi precoce del decadimento cognitivo lieve nell'Alzheimer integrando dati clinici, di imaging, genomici e proteomici.",
+            "one_line_summary_it": "Un framework di IA multimodale e interpretabile migliora la diagnosi precoce del decadimento cognitivo lieve integrando dati clinici, di imaging, genetici e proteomici.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.24693v1",
+          "title": "Local path spectral learning for protein-ligand binding affinity prediction",
+          "url": "https://arxiv.org/abs/2612.24693v1",
+          "published": "2026-12-15T15:36:41Z",
+          "authors": [
+            "Hongsong Feng",
+            "Jian Liu"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252566314",
+            "citations": 0,
+            "institutions": [
+              "University of North Carolina at Charlotte",
+              "Chongqing University of Technology"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Il framework matematico PLPL sfrutta il Laplaciano spettrale per predire l'affinità di legame proteina-ligando superando i metodi esistenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -332,38 +388,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 65,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo modello statistico dinamico basato su imaging live-cell rivela l'effetto stabilizzante variabile nel tempo della sintassina sui granuli di insulina.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24693v1",
-          "title": "Local path spectral learning for protein-ligand binding affinity prediction",
-          "url": "https://arxiv.org/abs/2612.24693v1",
-          "published": "2026-12-15T15:36:41Z",
-          "authors": [
-            "Hongsong Feng",
-            "Jian Liu"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252566314",
-            "citations": 0,
-            "institutions": [
-              "University of North Carolina at Charlotte",
-              "Chongqing University of Technology"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo del framework matematico PLPL basato su Laplacian a percorso locale per la predizione dell'affinità di legame proteina-ligando con prestazioni competitive su benchmark standard.",
+            "one_line_summary_it": "Applicazione di modelli statistici dinamici per analizzare l'effetto variabile nel tempo della sintassina sulla permanenza dei granuli di insulina.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -422,36 +449,6 @@
       ],
       "highlights": [
         {
-          "id": "2612.27198v1",
-          "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-          "url": "https://arxiv.org/abs/2612.27198v1",
-          "published": "2026-12-16T18:53:39Z",
-          "authors": [
-            "Tom Hickling",
-            "Justin Sirignano",
-            "Jonathan MacArt"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W3088309091",
-            "citations": 192,
-            "institutions": [
-              "The University of Texas at Austin",
-              "Argonne National Laboratory"
-            ],
-            "work_type": "review",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il metodo oGL ottimizza online i modelli di sotto-griglia per simulazioni fluidodinamiche usando l'identità di Germano, eliminando la necessità di dati DNS di addestramento.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
           "id": "2612.27013v1",
           "title": "A Low-Anisotropy Optically Polarizable Vacancy Defect in Diamond for Nuclear Hyperpolarization",
           "url": "https://arxiv.org/abs/2612.27013v1",
@@ -477,9 +474,39 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 88,
             "verification_level": "PEER_REVIEWED",
             "one_line_summary_it": "Dimostrata l'iperpolarizzazione nucleare a temperatura ambiente in diamante bulk utilizzando lo stato di quintetto della vacanza neutra.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.27198v1",
+          "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+          "url": "https://arxiv.org/abs/2612.27198v1",
+          "published": "2026-12-16T18:53:39Z",
+          "authors": [
+            "Tom Hickling",
+            "Justin Sirignano",
+            "Jonathan MacArt"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W3088309091",
+            "citations": 192,
+            "institutions": [
+              "The University of Texas at Austin",
+              "Argonne National Laboratory"
+            ],
+            "work_type": "review",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Il metodo oGL ottimizza i modelli di sottogriglia tramite l'identità di Germano in tempo reale, eliminando la necessità di dati DNS di training.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -512,7 +539,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Framework computazionale classico-quantistico per modellare il metabolismo dei farmaci tramite CYP2C9, stabilendo un rigoroso benchmark per il vantaggio quantistico.",
+            "one_line_summary_it": "Sviluppato un framework classico-quantistico end-to-end per calcolare le barriere di attivazione enzimatica del CYP2C9 nel metabolismo del warfarin.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -574,7 +601,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il metodo iA4 migliora l'efficienza nel calcolo della dinamica quantistica aperta bosonica e fermionica tramite l'ottimizzazione del raggio di girazione.",
+            "one_line_summary_it": "Sviluppato il metodo iA4 per calcoli quantistici aperti bosonici e fermionici, migliorando significativamente l'efficienza rispetto ai metodi esistenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -593,8 +620,8 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
+        "validated_recent": 6,
+        "discarded_noise": 0,
         "baseline_monthly_avg": 39.58
       },
       "retrospective_24m": [
@@ -662,7 +689,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Misurato con scattering Raman lo spettro del gap superconduttivo in nichelati a doppio strato sotto pressione, rivelando uno stato s_+-.",
+            "one_line_summary_it": "Misurato il gap superconduttivo di volume nei nichelati a doppio strato tramite scattering Raman elettronico, rivelando uno stato s_± a simmetria accoppiata.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -692,7 +719,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un modello microscopico dimostra che l'eterogeneità dinamica nello spin ice deriva dalle fluttuazioni di quasiparticelle, offrendo una teoria quantitativa senza parametri.",
+            "one_line_summary_it": "Un modello microscopico dimostra che la eterogeneità dinamica nello spin ice deriva dalle fluttuazioni di quasiparticelle, offrendo una teoria quantitativa senza parametri.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -755,7 +782,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Estensione della tecnica di contrazione degli autovalori ottimali alle matrici di covarianza asimmetriche e complesse per l'analisi di serie storiche.",
+            "one_line_summary_it": "Sviluppata una nuova tecnica di pulizia delle matrici di covarianza asimmetriche basata sulla contrazione ottimale degli autovalori complessi per serie storiche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -786,7 +813,38 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentata una classificazione analitica degli autostati di prodotto nei modelli di Heisenberg anisotropi, riconducendo il problema spettrale a una formulazione di teoria dei grafi.",
+            "one_line_summary_it": "Presentata una classificazione analitica degli autostati di prodotto nei modelli di Heisenberg anisotropi, riducendo il problema a una formulazione combinatoria e teorica dei grafi.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.27145v1",
+          "title": "Curvature-controlled skyrmion motion in modulated nanotubes",
+          "url": "https://arxiv.org/abs/2612.27145v1",
+          "published": "2026-12-16T18:31:38Z",
+          "authors": [
+            "J. I. Costilla",
+            "J. V. Nunes",
+            "M. Castro",
+            "K. V. Yershov",
+            "D. Altbir"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7131303717",
+            "citations": 0,
+            "institutions": [
+              "Universidade Federal de Viçosa"
+            ],
+            "work_type": "dissertation",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 65,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Derivazione della equazione di Thiele generalizzata per descrivere il moto di skyrmion guidato da corrente in nanotubi magnetici modulati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -868,7 +926,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il benchmark MedAbsent e il metodo LEGate riducono drasticamente le allucinazioni nei segmentatori medici text-prompted quando il target è assente.",
+            "one_line_summary_it": "Presentazione del benchmark MedAbsent e del metodo LEGate per ridurre drasticamente le allucinazioni nei segmentatori medici text-prompted con target assenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -896,7 +954,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di BrainTRACE v2 e BrainReader, un framework di agenti IA e benchmark per la lettura longitudinale di MRI cerebrali che migliora notevolmente l'accuratezza clinica.",
+            "one_line_summary_it": "Presentazione di BrainTRACE v2, un benchmark per risonanze magnetiche cerebrali longitudinali, e di BrainReader, un agente radiologico che migliora significativamente l'accuratezza dei modelli.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -928,39 +986,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di CFM, un modello di fondazione basato su cellule per la patologia computazionale che migliora la classificazione morfologica.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.26938v1",
-          "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
-          "url": "https://arxiv.org/abs/2612.26938v1",
-          "published": "2026-12-16T16:48:35Z",
-          "authors": [
-            "Alberto Dorizza",
-            "Giulia Marchiori Pietrosanti",
-            "Giulio Rossolini",
-            "Alessandro Biondi"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4393315128",
-            "citations": 56,
-            "institutions": [
-              "Eindhoven University of Technology",
-              "Amsterdam UMC",
-              "University of Amsterdam"
-            ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un framework spazialmente consapevole analizza la robustezza a livello di feature nelle immagini endoscopiche, derivando limiti teorici sul degrado delle prestazioni.",
+            "one_line_summary_it": "Presentato CFM, un foundation model autosorvegliato incentrato sulle cellule per la patologia computazionale che supera i benchmark esistenti di morfologia cellulare.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -991,7 +1017,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il framework HCD migliora la predizione della sopravvivenza al cancro usando solo immagini di vetrini interi tramite distillazione cross-modale gerarchica.",
+            "one_line_summary_it": "Il framework HCD migliora la predizione della sopravvivenza oncologica da immagini istologiche sfruttando la distillazione cross-modale gerarchica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1019,7 +1045,39 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di Phase2Patch, un metodo auto-supervisionato per la riduzione del rumore nei video di olografia laser Doppler retinica sfruttando la quasi-periodicità cardiaca.",
+            "one_line_summary_it": "Presentazione di Phase2Patch, un metodo auto-supervisionato per la riduzione del rumore in video Laser Doppler Holography retinici basato sulla quasi-periodicità cardiaca.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.26938v1",
+          "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
+          "url": "https://arxiv.org/abs/2612.26938v1",
+          "published": "2026-12-16T16:48:35Z",
+          "authors": [
+            "Alberto Dorizza",
+            "Giulia Marchiori Pietrosanti",
+            "Giulio Rossolini",
+            "Alessandro Biondi"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4393315128",
+            "citations": 56,
+            "institutions": [
+              "Eindhoven University of Technology",
+              "Amsterdam UMC",
+              "University of Amsterdam"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Analisi spaziale della robustezze delle feature nelle immagini endoscopiche per valutare l'impatto di corruzioni localizzate.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
