@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-16T23:53:20.292623+00:00",
+  "generated_at_utc": "2026-12-17T12:41:05.351978+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -19,9 +19,9 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 6,
-        "discarded_noise": 0,
-        "baseline_monthly_avg": 32.71
+        "validated_recent": 4,
+        "discarded_noise": 2,
+        "baseline_monthly_avg": 32.96
       },
       "retrospective_24m": [
         {
@@ -34,7 +34,7 @@
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 60
+          "validated_milestones": 61
         },
         {
           "quarter": "Q4 2025",
@@ -42,191 +42,128 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 150
+          "validated_milestones": 151
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 143
+          "validated_milestones": 145
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 173
+          "validated_milestones": 175
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 100
+          "validated_milestones": 104
         }
       ],
       "highlights": [
         {
-          "id": "2612.25007v1",
-          "title": "Existence of four embedded minimal spheres in $S^3$ with an arbitrary metric",
-          "url": "https://arxiv.org/abs/2612.25007v1",
-          "published": "2026-12-15T18:07:12Z",
+          "id": "2612.27020v1",
+          "title": "A Proof of the Flexible Atom Conjecture",
+          "url": "https://arxiv.org/abs/2612.27020v1",
+          "published": "2026-12-16T17:33:15Z",
           "authors": [
-            "Zhichao Wang",
-            "Xin Zhou"
+            "Paul Winkler"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4376654375",
-            "citations": 51,
+            "openalex_id": "https://openalex.org/W2571319229",
+            "citations": 0,
             "institutions": [
-              "Fudan University",
-              "Cornell University"
+              "Kyoto University"
             ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 95,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Risolta la congettura di Yau dimostrando l'esistenza di almeno quattro sfere minimali immerse in S^3 con metrica arbitraria.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24922v1",
-          "title": "Universal linear images of entropy and rank cones",
-          "url": "https://arxiv.org/abs/2612.24922v1",
-          "published": "2026-12-15T17:20:47Z",
-          "authors": [
-            "Ruiyang Chen"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W1915702001",
-            "citations": 251,
-            "institutions": [
-              "California Institute of Technology",
-              "Stanford University",
-              "Kavli Institute for the Physics and Mathematics of the Universe",
-              "The University of Tokyo",
-              "SLAC National Accelerator Laboratory"
-            ],
-            "work_type": "article",
-            "is_oa": true
+            "work_type": "conference-paper",
+            "is_oa": false
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione che coni computabilmente enumerabili sono immagini lineari esatte dei coni entropici e di rango, con prove formali in Lean 4.",
+            "one_line_summary_it": "Dimostrazione della congettura di Maddux sugli atomi flessibili nelle algebre delle relazioni, formalizzata interamente in Lean 4.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.25001v1",
-          "title": "The Casacuberta-Dicks conjecture",
-          "url": "https://arxiv.org/abs/2612.25001v1",
-          "published": "2026-12-15T18:02:18Z",
+          "id": "2612.26874v1",
+          "title": "The inverse boundary value problem for the $p$-Laplacian on bordered surfaces of arbitrary genus",
+          "url": "https://arxiv.org/abs/2612.26874v1",
+          "published": "2026-12-16T16:15:19Z",
           "authors": [
-            "Ivan Sadofschi Costa"
+            "Cătălin I. Cârstea",
+            "Manas Kar",
+            "Subham Mishra"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W3105090325",
-            "citations": 5,
+            "openalex_id": "https://openalex.org/W2105829770",
+            "citations": 8,
             "institutions": [
-              "Universidad de Buenos Aires"
+              "Central Economics and Mathematics Institute",
+              "Université Pierre-et-Marie-Curie",
+              "École Polytechnique",
+              "Centre de Mathématiques Appliquées de l'École polytechnique"
             ],
             "work_type": "article",
             "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 90,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Completata la dimostrazione della congettura di Casacuberta-Dicks, stabilendo che ogni azione di un gruppo finito su un complesso contrattabile a due dimensioni ammette un punto fisso.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24952v1",
-          "title": "Arithmetic means and Dedekind zeta functions, I",
-          "url": "https://arxiv.org/abs/2612.24952v1",
-          "published": "2026-12-15T17:35:46Z",
-          "authors": [
-            "Kaiqiang Zhang",
-            "Yuanguo Zeng",
-            "Yuyu Wang"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W1999400276",
-            "citations": 2,
-            "institutions": [
-              "St. Petersburg Department of Steklov Institute of Mathematics"
-            ],
-            "work_type": "article",
-            "is_oa": false
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrazione che la congettura di media locale-globale generalizzata trasferisce l'errore ai coefficienti di Taylor, implicando importanti risultati analitici sui numeri primi.",
-            "has_formal_proof_or_repo": false,
+            "verification_level": "MACHINE_VERIFIED",
+            "one_line_summary_it": "Risolto il problema al contorno inverso per il p-Laplaciano su superfici orientabili arbitrarie, con risultati formalizzati in Lean 4.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.25034v1",
-          "title": "Quantitative stability for Poincaré-Hardy inequalities on Cartan-Hadamard manifolds",
-          "url": "https://arxiv.org/abs/2612.25034v1",
-          "published": "2026-12-15T18:18:21Z",
+          "id": "2612.26901v1",
+          "title": "The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance",
+          "url": "https://arxiv.org/abs/2612.26901v1",
+          "published": "2026-12-16T16:29:13Z",
           "authors": [
-            "Avas Banerjee",
-            "Debdip Ganguly",
-            "Prasun Roychowdhury"
+            "Tammar Shrot"
           ],
           "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4414257246",
-            "citations": 4,
-            "institutions": [
-              "Kerala School of Mathematics",
-              "Nazarbayev University",
-              "Institute of Mathematics and Mathematical Modeling",
-              "KIMEP University"
-            ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Stabilita quantitativa per le disuguaglianze di Poincaré-Hardy su varietà di Cartan-Hadamard, con risultati di rigidità e termini di resto quantitativi.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24944v1",
-          "title": "Eisenstein Congruences and Period Support on Triangular Modular Curves",
-          "url": "https://arxiv.org/abs/2612.24944v1",
-          "published": "2026-12-15T17:31:43Z",
-          "authors": [
-            "Devendra Tiwari"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7242214525",
+            "found": false,
             "citations": 0,
             "institutions": [],
             "work_type": "preprint",
-            "is_oa": true
+            "is_oa": false
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Studio analitico delle congruenze di Eisenstein e del supporto dei periodi sulle curve modulari triangolari, determinando difetti di saturazione e classi razionali.",
+            "one_line_summary_it": "Modellazione tramite MDP del costo di fastidio cumulativo per le domande di chiarimento degli assistenti AI, derivando politiche di intervento ottimali.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.26786v1",
+          "title": "Koopman Amplitudes and Floquet Asymptotics of Oscillatory Reaction--Diffusion Patterns",
+          "url": "https://arxiv.org/abs/2612.26786v1",
+          "published": "2026-12-16T15:28:21Z",
+          "authors": [
+            "Yuanchao Xu"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W3159844254",
+            "citations": 13,
+            "institutions": [
+              "Tokyo Institute of Technology"
+            ],
+            "work_type": "book-chapter",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Calcolate fase e ampiezza di Koopman per pattern oscillatori in sistemi reazione-diffusione, validando i tassi teorici su modelli concreti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -245,45 +182,73 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 6,
-        "discarded_noise": 0,
-        "baseline_monthly_avg": 250.96
+        "validated_recent": 5,
+        "discarded_noise": 1,
+        "baseline_monthly_avg": 252.33
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 946
+          "validated_milestones": 948
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 989
+          "validated_milestones": 990
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 1117
+          "validated_milestones": 1119
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 1150
+          "validated_milestones": 1153
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 1328
+          "validated_milestones": 1339
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 960
+          "validated_milestones": 971
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 565
+          "validated_milestones": 569
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 92
+          "validated_milestones": 95
         }
       ],
       "highlights": [
+        {
+          "id": "2612.25540v1",
+          "title": "Skuld: a prokaryotic gene caller that weighs evidence from the genome, protein profiles and a protein language model",
+          "url": "https://arxiv.org/abs/2612.25540v1",
+          "published": "2026-12-15T21:57:54Z",
+          "authors": [
+            "Lauren Michelle Lui",
+            "Torben Noerup Nielsen"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252632889",
+            "citations": 0,
+            "institutions": [
+              "Lawrence Berkeley National Laboratory"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Presentazione di Skuld, un gene caller procariotico open-source basato su modelli probabilistici e language model di proteine, superiore a Prodigal e GeneMarkS-2.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
         {
           "id": "2612.23929v1",
           "title": "EPIC: Epitope-Paratope Interleaved Contact Learning for Antibody-Antigen Interface Prediction",
@@ -308,131 +273,27 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "EPIC introduce un framework geometrico multi-task per la predizione integrata da sequenza di contatti, epitopi e paratopi anticorpo-antigene senza strutture sperimentali.",
+            "one_line_summary_it": "Presentazione di EPIC, un framework multi-task consapevole della geometria per la previsione delle interfacce anticorpo-antigene direttamente da sequenza.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.23719v1",
-          "title": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
-          "url": "https://arxiv.org/abs/2612.23719v1",
-          "published": "2026-12-15T04:43:27Z",
+          "id": "2612.25772v1",
+          "title": "Subgroup Specific Explainable Multimodal AI for Precision Diagnosis of Mild Cognitive Impairment in Alzheimer's Disease and Related Dementias",
+          "url": "https://arxiv.org/abs/2612.25772v1",
+          "published": "2026-12-15T07:09:18Z",
           "authors": [
-            "Junseok Lee",
-            "Yunhak Oh",
-            "Namkyeong Lee",
-            "Hyunchul Kim",
-            "Chanyoung Park"
+            "Selva Kumar Maran",
+            "Anirudh Sowrirajan",
+            "Nagaraj D Halemani",
+            "for the Alzheimer's Disease Neuroimaging Initiative"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7252496082",
+            "openalex_id": "https://openalex.org/W7252633110",
             "citations": 0,
-            "institutions": [
-              "Korea Advanced Institute of Science and Technology"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposta una nuova tecnica di tokenizzazione basata sull'energia libera per complessi anticorpo-antigene, migliorando le prestazioni nei benchmark di docking.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.23375v1",
-          "title": "Redefining Sequencing Data Representation Enables Efficient Storage and Scalable Computational Omics",
-          "url": "https://arxiv.org/abs/2612.23375v1",
-          "published": "2026-12-14T22:09:22Z",
-          "authors": [
-            "Adrian Tkachenko",
-            "Sepehr Salem",
-            "Zulal Bingol",
-            "Mohammed Nayeem Uddin",
-            "Ayotomiwa Ezekiel Adeniyi"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252495620",
-            "citations": 0,
-            "institutions": [
-              "Georgia State University",
-              "Bilkent University"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di FASTR, una nuova rappresentazione lossless che accoppia nucleotidi e punteggi di qualità riducendo drasticamente i costi di archiviazione e computazione genomica.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.23235v1",
-          "title": "VesiBlot: Label-free proteoform profiling of individual extracellular vesicles",
-          "url": "https://arxiv.org/abs/2612.23235v1",
-          "published": "2026-12-14T19:37:25Z",
-          "authors": [
-            "Yanjun Yang",
-            "Luyao Zhao",
-            "Yingchuan Zhang",
-            "Yaochao Zheng",
-            "Pouria Fattahi"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252496348",
-            "citations": 0,
-            "institutions": [
-              "University of Georgia",
-              "Franklin College",
-              "Emory University",
-              "Winship Cancer Institute"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "VesiBlot combina elettroforesi microscopica e spettroscopia Raman per profilare forme proteiche in singole vescicole extracellulari senza marcatura.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.23696v1",
-          "title": "Identifying non-autonomous dynamics via hierarchical Koopman representations: Dynamical reorganization during sleep-state transitions",
-          "url": "https://arxiv.org/abs/2612.23696v1",
-          "published": "2026-12-15T04:13:29Z",
-          "authors": [
-            "Geonhee Ryu",
-            "Hyunmin Lee",
-            "Hiromasa Funato",
-            "Masashi Yanagisawa",
-            "Staci J. Kim"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252496428",
-            "citations": 0,
-            "institutions": [
-              "Pohang University of Science and Technology",
-              "Korea Advanced Institute of Science and Technology",
-              "Toho University",
-              "University of Tsukuba",
-              "International Institute for Integrative Sleep Medicine, University of Tsukuba"
-            ],
+            "institutions": [],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -440,7 +301,40 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Viene proposto il metodo KIND basato sulla teoria di Koopman e apprendimento gerarchico per identificare dinamiche non autonome in sistemi complessi e dati EEG.",
+            "one_line_summary_it": "Un framework di deep learning multimodale ed interpretabile migliora la diagnosi precoce del decadimento cognitivo lieve nell'Alzheimer integrando dati clinici, di imaging, genomici e proteomici.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.25521v1",
+          "title": "Dynamic survival modelling of live-cell imaging data: time-varying effects of syntaxin on the residence time of insulin granules at the membrane",
+          "url": "https://arxiv.org/abs/2612.25521v1",
+          "published": "2026-12-15T21:34:32Z",
+          "authors": [
+            "Giuliana Cortese",
+            "Huong T. Phan",
+            "Fabio Scarpa",
+            "Nikhil R. Gandasi",
+            "Sebastian Barg"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252632256",
+            "citations": 0,
+            "institutions": [
+              "University of Padua",
+              "Uppsala University",
+              "Indian Institute of Science Bangalore"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Un nuovo modello statistico dinamico basato su imaging live-cell rivela l'effetto stabilizzante variabile nel tempo della sintassina sui granuli di insulina.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -456,20 +350,20 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7140195185",
-            "citations": 1,
+            "openalex_id": "https://openalex.org/W7252566314",
+            "citations": 0,
             "institutions": [
-              "Chongqing University of Technology",
-              "University of North Carolina at Charlotte"
+              "University of North Carolina at Charlotte",
+              "Chongqing University of Technology"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppo del framework matematico persistent local path Laplacian (PLPL) per predire con successo l'affinità di legame proteina-ligando tramite descrittori spettrali.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Sviluppo del framework matematico PLPL basato su Laplacian a percorso locale per la predizione dell'affinità di legame proteina-ligando con prestazioni competitive su benchmark standard.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -490,20 +384,20 @@
         "scanned_recent": 6,
         "validated_recent": 5,
         "discarded_noise": 1,
-        "baseline_monthly_avg": 157.88
+        "baseline_monthly_avg": 158.75
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 682
+          "validated_milestones": 684
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 576
+          "validated_milestones": 580
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 544
+          "validated_milestones": 545
         },
         {
           "quarter": "Q4 2025",
@@ -511,117 +405,138 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 727
+          "validated_milestones": 733
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 565
+          "validated_milestones": 570
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 448
+          "validated_milestones": 454
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 179
+          "validated_milestones": 183
         }
       ],
       "highlights": [
         {
-          "id": "2612.24987v1",
-          "title": "Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models",
-          "url": "https://arxiv.org/abs/2612.24987v1",
-          "published": "2026-12-15T17:53:25Z",
+          "id": "2612.27198v1",
+          "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+          "url": "https://arxiv.org/abs/2612.27198v1",
+          "published": "2026-12-16T18:53:39Z",
           "authors": [
-            "Xin Chen"
+            "Tom Hickling",
+            "Justin Sirignano",
+            "Jonathan MacArt"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7168081416",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 92,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un modello di mondo atomico in spazio latente equivariante accelera le simulazioni molecolari e quantistiche di ordini di grandezza preservando le leggi fisiche.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.25133v1",
-          "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-          "url": "https://arxiv.org/abs/2612.25133v1",
-          "published": "2026-12-15T18:56:58Z",
-          "authors": [
-            "Benjamin Huth",
-            "Daniel Murnane"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252467546",
-            "citations": 0,
+            "openalex_id": "https://openalex.org/W3088309091",
+            "citations": 192,
             "institutions": [
-              "European Organization for Nuclear Research",
-              "University of Copenhagen",
-              "Lawrence Berkeley National Laboratory"
+              "The University of Texas at Austin",
+              "Argonne National Laboratory"
             ],
-            "work_type": "dataset",
+            "work_type": "review",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Valutazione e rilascio di modelli di machine learning basati su GNN e transformer per il tracciamento di particelle in condizioni di alta luminosità all'LHC.",
-            "has_formal_proof_or_repo": true,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Il metodo oGL ottimizza online i modelli di sotto-griglia per simulazioni fluidodinamiche usando l'identità di Germano, eliminando la necessità di dati DNS di addestramento.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.25094v1",
-          "title": "Exact quantum capacities of low-noise bosonic Gaussian channels",
-          "url": "https://arxiv.org/abs/2612.25094v1",
-          "published": "2026-12-15T18:43:52Z",
+          "id": "2612.27013v1",
+          "title": "A Low-Anisotropy Optically Polarizable Vacancy Defect in Diamond for Nuclear Hyperpolarization",
+          "url": "https://arxiv.org/abs/2612.27013v1",
+          "published": "2026-12-16T17:29:11Z",
           "authors": [
-            "Stefano Pirandola"
+            "Yuliya Mindarava",
+            "Martin C. Korzeczek",
+            "Lev Kazak",
+            "Shinobu Onoda",
+            "Wolfgang Knolle"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7252389264",
+            "openalex_id": "https://openalex.org/W1980363831",
+            "citations": 77,
+            "institutions": [
+              "Lawrence Berkeley National Laboratory",
+              "QB3",
+              "University of California, Berkeley"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Dimostrata l'iperpolarizzazione nucleare a temperatura ambiente in diamante bulk utilizzando lo stato di quintetto della vacanza neutra.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.26986v1",
+          "title": "From Enzyme Modeling to Fault-Tolerant Quantum Computing: A Case Study of Warfarin Metabolism by CYP2C9",
+          "url": "https://arxiv.org/abs/2612.26986v1",
+          "published": "2026-12-16T17:15:53Z",
+          "authors": [
+            "Janko Čivić",
+            "Fabian Langkabel",
+            "Pi A. B. Haase",
+            "{Ö}zlem Salehi",
+            "Adam Glos"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7221786210",
             "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
+            "institutions": [
+              "Xi'an Honghui Hospital",
+              "Xi'an Jiaotong University",
+              "Yan'an University"
+            ],
+            "work_type": "review",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Determinazione esatta delle capacità quantistiche non assistite per i canali bosonici gaussiani a basso rumore.",
+            "one_line_summary_it": "Framework computazionale classico-quantistico per modellare il metabolismo dei farmaci tramite CYP2C9, stabilendo un rigoroso benchmark per il vantaggio quantistico.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.24941v1",
-          "title": "Large-photon-energy asymptotics of the Bethe logarithm for arbitrary Coulomb systems",
-          "url": "https://arxiv.org/abs/2612.24941v1",
-          "published": "2026-12-15T17:30:37Z",
+          "id": "2612.26931v1",
+          "title": "2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design",
+          "url": "https://arxiv.org/abs/2612.26931v1",
+          "published": "2026-12-16T16:45:12Z",
           "authors": [
-            "Michał Siłkowski"
+            "Yi-Chun Hung",
+            "Ting-Wei Hsu",
+            "Qimin Yan",
+            "Arun Bansil"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W1803452907",
-            "citations": 107,
+            "openalex_id": "https://openalex.org/W2979162704",
+            "citations": 144,
             "institutions": [
-              "University of Warsaw",
-              "National Institute of Standards and Technology"
+              "University of Pennsylvania",
+              "Center for Physical Sciences and Technology",
+              "Lafayette College",
+              "University of Washington"
             ],
             "work_type": "article",
             "is_oa": true
@@ -630,42 +545,36 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Derivazione analitica dell'espansione asintotica ad alta energia del logaritmo di Bethe fino all'ordine k^{-9/2} per sistemi coulombiani arbitrari.",
+            "one_line_summary_it": "Un framework basato su diffusione genera cristalli bidimensionali vincolati da simmetria e motivi strutturali per il design di materiali quantistici.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.25048v1",
-          "title": "Is there coherence in baffle backscattering of ground-based gravitational wave detectors?",
-          "url": "https://arxiv.org/abs/2612.25048v1",
-          "published": "2026-12-15T18:28:03Z",
+          "id": "2612.26915v1",
+          "title": "Improved efficiency for bosonic and fermionic open-quantum calculations: further exploitation of radius-of-gyration fitting",
+          "url": "https://arxiv.org/abs/2612.26915v1",
+          "published": "2026-12-16T16:37:08Z",
           "authors": [
-            "M. Andrés-Carcasona",
-            "C. Fernando",
-            "A. Effler",
-            "A. Kontos",
-            "A. Ananyeva"
+            "Andrew C. Hunt",
+            "Katlyn G. Near",
+            "Stuart C. Althorpe"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W3214654393",
-            "citations": 9,
+            "openalex_id": "https://openalex.org/W7131063936",
+            "citations": 4,
             "institutions": [
-              "Australian National University",
-              "Max Planck Institute for Gravitational Physics",
-              "California Institute of Technology",
-              "The University of Tokyo",
-              "Institut Lumière Matière"
+              "University of Cambridge"
             ],
-            "work_type": "preprint",
+            "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Simulazioni ottiche dimostrano che il retrodiffuso dai baffle nei rivelatori di onde gravitazionali si comporta in modo incoerente, validando gli standard attuali.",
+            "one_line_summary_it": "Il metodo iA4 migliora l'efficienza nel calcolo della dinamica quantistica aperta bosonica e fermionica tramite l'ottimizzazione del raggio di girazione.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -684,9 +593,9 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 6,
-        "discarded_noise": 0,
-        "baseline_monthly_avg": 39.21
+        "validated_recent": 5,
+        "discarded_noise": 1,
+        "baseline_monthly_avg": 39.58
       },
       "retrospective_24m": [
         {
@@ -699,7 +608,7 @@
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 135
+          "validated_milestones": 136
         },
         {
           "quarter": "Q4 2025",
@@ -707,7 +616,7 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 235
+          "validated_milestones": 238
         },
         {
           "quarter": "Q2 2026",
@@ -719,53 +628,32 @@
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 24
+          "validated_milestones": 25
         }
       ],
       "highlights": [
         {
-          "id": "2612.24987v1",
-          "title": "Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models",
-          "url": "https://arxiv.org/abs/2612.24987v1",
-          "published": "2026-12-15T17:53:25Z",
+          "id": "2612.27090v1",
+          "title": "Bulk superconducting gap and pair-breaking excitation in bilayer nickelates",
+          "url": "https://arxiv.org/abs/2612.27090v1",
+          "published": "2026-12-16T18:06:39Z",
           "authors": [
-            "Xin Chen"
+            "Abhi Suthar",
+            "Matías Bejas",
+            "Vignesh Sundaramurthy",
+            "Jiaxin Yan",
+            "Feiyu Li"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7168081416",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 92,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Introduzione di modelli di mondo elettro-atomici in spazio latente equivariante per simulazioni atomistiche continue, accelerando la dinamica cristallina e dei fluidi quantistici.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24853v1",
-          "title": "How recurrent networks learn from many patterns: a forward-backward dynamical mean-field theory",
-          "url": "https://arxiv.org/abs/2612.24853v1",
-          "published": "2026-12-15T16:43:23Z",
-          "authors": [
-            "Mauricio Diaz-Ortiz",
-            "Christian Keup",
-            "Pietro Rotondo",
-            "Alessandro Ingrosso"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2962734274",
-            "citations": 677,
+            "openalex_id": "https://openalex.org/W7135192002",
+            "citations": 22,
             "institutions": [
-              "Imperial College London",
-              "King's College London"
+              "SLAC National Accelerator Laboratory",
+              "Stanford University",
+              "Cornell University",
+              "Stanford Synchrotron Radiation Lightsource",
+              "Max Planck Institute for Chemical Physics of Solids"
             ],
             "work_type": "article",
             "is_oa": true
@@ -774,30 +662,28 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppata una teoria del campo medio dinamico per reti neurali ricorrenti che spiega l'apprendimento bayesiano e la generalizzazione nel regime ad alto carico.",
+            "one_line_summary_it": "Misurato con scattering Raman lo spettro del gap superconduttivo in nichelati a doppio strato sotto pressione, rivelando uno stato s_+-.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.24978v1",
-          "title": "Dissipative cat qubits without buffer modes",
-          "url": "https://arxiv.org/abs/2612.24978v1",
-          "published": "2026-12-15T17:49:17Z",
+          "id": "2612.27172v1",
+          "title": "Dynamical heterogeneity as quasiparticle spectroscopy",
+          "url": "https://arxiv.org/abs/2612.27172v1",
+          "published": "2026-12-16T18:45:11Z",
           "authors": [
-            "Samuel Cailleaux",
-            "Philippe Campagne-Ibarcq"
+            "Malte Bieringer",
+            "Gianluca Teza",
+            "Claudio Castelnovo",
+            "Roderich Moessner"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4200635915",
-            "citations": 95,
+            "openalex_id": "https://openalex.org/W2910915093",
+            "citations": 4,
             "institutions": [
-              "Institut national de recherche en sciences et technologies du numérique",
-              "Université Paris Sciences et Lettres",
-              "École Normale Supérieure - PSL",
-              "Sorbonne Université",
-              "Laboratoire de Physique de l'Ecole Normale Supérieure"
+              "University of California San Diego"
             ],
             "work_type": "article",
             "is_oa": true
@@ -806,60 +692,30 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro introduce un framework generale per la progettazione di cat qubits dissipativi basato sulla sintesi di reti a microonde, eliminando i limiti dei tradizionali modi buffer.",
+            "one_line_summary_it": "Un modello microscopico dimostra che l'eterogeneità dinamica nello spin ice deriva dalle fluttuazioni di quasiparticelle, offrendo una teoria quantitativa senza parametri.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.24906v1",
-          "title": "Non-reciprocal consumer-resource dynamics beyond the classical niche paradigm",
-          "url": "https://arxiv.org/abs/2612.24906v1",
-          "published": "2026-12-15T17:15:07Z",
+          "id": "2612.27158v1",
+          "title": "Simulating Electron-Phonon Coupled Systems with Neural Quantum States",
+          "url": "https://arxiv.org/abs/2612.27158v1",
+          "published": "2026-12-16T18:39:02Z",
           "authors": [
-            "Paul Duruisseau",
-            "Ada Altieri"
+            "Julian Blasek",
+            "Hannah Lange",
+            "Tizian Blatz",
+            "Annabelle Bohrdt"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2509655769",
-            "citations": 189,
+            "openalex_id": "https://openalex.org/W7135202542",
+            "citations": 16,
             "institutions": [
-              "Stanford University"
-            ],
-            "work_type": "review",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppo di una teoria di campo medio dinamica per modellare la coesistenza ecologica e la stabilità in sistemi di consumatori e risorse non reciproci.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24767v1",
-          "title": "Unconventional Magnetism at Crystal Surfaces and under Electric Fields",
-          "url": "https://arxiv.org/abs/2612.24767v1",
-          "published": "2026-12-15T16:07:14Z",
-          "authors": [
-            "Ziyin Song",
-            "Zhong Fang",
-            "Hongming Weng",
-            "Xun-Jiang Luo"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2992499060",
-            "citations": 449,
-            "institutions": [
-              "Empa",
-              "Center for Advancing Electronics Dresden",
-              "Technische Universität Dresden",
-              "Aalto University",
-              "Max Planck Institute for Polymer Research"
+              "University of Science and Technology of China",
+              "Hefei National Center for Physical Sciences at Nanoscale",
+              "Fudan University"
             ],
             "work_type": "article",
             "is_oa": true
@@ -868,32 +724,29 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppato un framework basato su gruppi di spin-spazio per classificare tessiture di spin non relativistiche in magneti compensati, validato con calcoli ab initio.",
+            "one_line_summary_it": "Introduzione di un ansatz a stati quantistici neurali con backflow dipendente dai fononi per simulare sistemi elettron-fonone fortemente correlati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.24984v1",
-          "title": "One Microstructure, Two Memories: How Repulsive Kicks and Noise Encode Amplitude and Directional Memory in Sheared Suspensions via Self-Organization",
-          "url": "https://arxiv.org/abs/2612.24984v1",
-          "published": "2026-12-15T17:52:12Z",
+          "id": "2612.27209v1",
+          "title": "Optimal complex eigenvalue shrinkage for cleaning asymmetric covariance matrices and time-series data",
+          "url": "https://arxiv.org/abs/2612.27209v1",
+          "published": "2026-12-16T18:56:20Z",
           "authors": [
-            "Surendra Padamata",
-            "Alexander Petula",
-            "Stewart Mallory",
-            "Nathan Keim"
+            "Joseph W. Baron",
+            "Pietro Valigi",
+            "Tim Rogers"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2751334896",
-            "citations": 545,
+            "openalex_id": "https://openalex.org/W4404459148",
+            "citations": 6,
             "institutions": [
-              "Université Paris-Sud",
-              "Centre National de la Recherche Scientifique",
               "Université Paris-Saclay",
-              "Laboratoire de Physique Théorique et Modèles Statistiques",
-              "Bariloche Atomic Centre"
+              "CentraleSupélec",
+              "Mathématiques et Informatique pour la Complexité et les Systèmes"
             ],
             "work_type": "article",
             "is_oa": true
@@ -902,7 +755,38 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un modello cinematico 2D dimostra come rumore e urti repulsivi codifichino e competano per la memoria di ampiezza e direzione nelle sospensioni cis-attivate.",
+            "one_line_summary_it": "Estensione della tecnica di contrazione degli autovalori ottimali alle matrici di covarianza asimmetriche e complesse per l'analisi di serie storiche.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.27165v1",
+          "title": "Spin coherent eigenstates in anisotropic Heisenberg models",
+          "url": "https://arxiv.org/abs/2612.27165v1",
+          "published": "2026-12-16T18:41:05Z",
+          "authors": [
+            "Felix Gerken",
+            "Thore Posske"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4414689360",
+            "citations": 5,
+            "institutions": [
+              "Chinese Academy of Sciences",
+              "Institute of Physics",
+              "Peking University",
+              "University of Chinese Academy of Sciences"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Presentata una classificazione analitica degli autostati di prodotto nei modelli di Heisenberg anisotropi, riconducendo il problema spettrale a una formulazione di teoria dei grafi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -923,170 +807,206 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 507.0
+        "baseline_monthly_avg": 508.29
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 2396
+          "validated_milestones": 2398
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 2149
+          "validated_milestones": 2152
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 2428
+          "validated_milestones": 2430
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 2557
+          "validated_milestones": 2563
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 2420
+          "validated_milestones": 2434
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1548
+          "validated_milestones": 1566
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 743
+          "validated_milestones": 754
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 160
+          "validated_milestones": 161
         }
       ],
       "highlights": [
         {
-          "id": "2612.24587v1",
-          "title": "World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation",
-          "url": "https://arxiv.org/abs/2612.24587v1",
-          "published": "2026-12-15T14:43:19Z",
+          "id": "2612.27097v1",
+          "title": "Segmenting What Isn't There: Local Evidence Gating for Absent-Target Hallucination in Medical Segmentation",
+          "url": "https://arxiv.org/abs/2612.27097v1",
+          "published": "2026-12-16T18:10:22Z",
           "authors": [
-            "Xilai Li",
-            "Lei Zhu"
+            "Tina Khezresmaeilzadeh",
+            "Sajjad Ghiasvand",
+            "Ardalan Aryashad",
+            "Parsa Razmara",
+            "Seyedarmin Azizi"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W3134985101",
-            "citations": 1,
-            "institutions": [
-              "ETH Zurich"
-            ],
-            "work_type": "dissertation",
+            "openalex_id": "https://openalex.org/W7208803371",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di OmniSpec-World, un modello di mondo causale a 3D blocchi da 2.54B parametri per la fusione visiva persistente sotto degradazione dei sensori.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.25130v1",
-          "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
-          "url": "https://arxiv.org/abs/2612.25130v1",
-          "published": "2026-12-15T18:56:31Z",
-          "authors": [
-            "Dalia Alzu'bi",
-            "A. Ben Hamza"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7196975434",
-            "citations": 2,
-            "institutions": [
-              "Sun Yat-sen University",
-              "Tsinghua University",
-              "Peng Cheng Laboratory"
-            ],
-            "work_type": "conference-paper",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentazione di KAAN, una nuova architettura U-shaped basata su reti Kolmogorov-Arnold con attenzione per la segmentazione di immagini mediche.",
+            "one_line_summary_it": "Il benchmark MedAbsent e il metodo LEGate riducono drasticamente le allucinazioni nei segmentatori medici text-prompted quando il target è assente.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.24865v1",
-          "title": "UDeLA: Uncertainty-Guided Deformation Learning Under Appearance Changes",
-          "url": "https://arxiv.org/abs/2612.24865v1",
-          "published": "2026-12-15T16:49:59Z",
+          "id": "2612.27086v1",
+          "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+          "url": "https://arxiv.org/abs/2612.27086v1",
+          "published": "2026-12-16T18:05:17Z",
           "authors": [
-            "Tonmoy Hossain",
-            "Juan Eugenio Iglesias",
-            "Miaomiao Zhang"
+            "Qizhen Lan",
+            "Hang Zhang",
+            "Xiangchen Guan",
+            "Jingwei Duan",
+            "Yao Zhao"
           ],
           "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W3187044376",
+            "found": false,
             "citations": 0,
             "institutions": [],
-            "work_type": "dissertation",
+            "work_type": "preprint",
             "is_oa": false
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "UDeLA è un framework probabilistico guidato dall'incertezza per l'apprendimento di deformazioni diffeomorfiche in presenza di alterazioni patologiche.",
-            "has_formal_proof_or_repo": false,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Presentazione di BrainTRACE v2 e BrainReader, un framework di agenti IA e benchmark per la lettura longitudinale di MRI cerebrali che migliora notevolmente l'accuratezza clinica.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.24762v1",
-          "title": "Benchmarking vision-language models for surgical action anticipation",
-          "url": "https://arxiv.org/abs/2612.24762v1",
-          "published": "2026-12-15T16:05:56Z",
+          "id": "2612.26689v1",
+          "title": "A Self-Supervised Foundation Model for Cellular Morphology in Computational Pathology",
+          "url": "https://arxiv.org/abs/2612.26689v1",
+          "published": "2026-12-16T14:45:16Z",
           "authors": [
-            "Feng Chen",
-            "Konstantinos Vilouras",
-            "Justicia Kyeremeh",
-            "Yuyang Xue",
-            "Analía Cabello Cano"
+            "Kaiwen Sun",
+            "Qing Xia",
+            "Hui Sun",
+            "Wenji Wang",
+            "Lixing Tan"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7134235588",
-            "citations": 12,
+            "openalex_id": "https://openalex.org/W7143296295",
+            "citations": 2,
             "institutions": [
-              "Intuitive Surgical (United States)"
+              "Institut Curie",
+              "Imagerie, Radiothérapie Innovante et médecine des Systèmes"
             ],
             "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Introduzione di STABench, il primo benchmark per valutare la capacità dei modelli visione-linguaggio nell'anticipazione delle azioni chirurgiche intraoperatorie.",
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Sviluppo di CFM, un modello di fondazione basato su cellule per la patologia computazionale che migliora la classificazione morfologica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.24677v1",
-          "title": "IntervalSup-PB: Reliability-Aware Learning from Coarse Temporal Annotations for Online Colonoscopy Inspection Assessment",
-          "url": "https://arxiv.org/abs/2612.24677v1",
-          "published": "2026-12-15T15:30:52Z",
+          "id": "2612.26938v1",
+          "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
+          "url": "https://arxiv.org/abs/2612.26938v1",
+          "published": "2026-12-16T16:48:35Z",
           "authors": [
-            "Chi Kit Ng",
-            "Xinxin Liu",
-            "Zhengcheng Wu",
-            "Hongwei Pan",
-            "Hongliang Ren"
+            "Alberto Dorizza",
+            "Giulia Marchiori Pietrosanti",
+            "Giulio Rossolini",
+            "Alessandro Biondi"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4393315128",
+            "citations": 56,
+            "institutions": [
+              "Eindhoven University of Technology",
+              "Amsterdam UMC",
+              "University of Amsterdam"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Un framework spazialmente consapevole analizza la robustezza a livello di feature nelle immagini endoscopiche, derivando limiti teorici sul degrado delle prestazioni.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.26724v1",
+          "title": "Hierarchical Cross-Modal Distillation for Cancer Survival Prediction from Whole Slide Images",
+          "url": "https://arxiv.org/abs/2612.26724v1",
+          "published": "2026-12-16T14:59:45Z",
+          "authors": [
+            "Kaiwen Sun",
+            "Qing Xia",
+            "Hui Sun",
+            "Wenji Wang",
+            "Lixing Tan"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4312523470",
+            "citations": 35,
+            "institutions": [
+              "The University of Texas at Arlington"
+            ],
+            "work_type": "conference-paper",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Il framework HCD migliora la predizione della sopravvivenza al cancro usando solo immagini di vetrini interi tramite distillazione cross-modale gerarchica.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.27019v1",
+          "title": "Phase2Patch: Self-Supervised Denoising via Cardiac Quasi-Periodicity in Retinal and Choroidal Laser Doppler Holography",
+          "url": "https://arxiv.org/abs/2612.27019v1",
+          "published": "2026-12-16T17:32:33Z",
+          "authors": [
+            "Yangxufeng Ou",
+            "Marius Dubosc",
+            "Xiaomi Zhou",
+            "Edwin Carlinet",
+            "Nicolas Boutry"
           ],
           "openalex": {
             "found": false,
@@ -1099,38 +1019,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "IntervalSup-PB introduce un framework causale affidabile per la valutazione delle colonscopie basato su annotazioni temporali grossolane e vincoli cumulativi.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.24633v1",
-          "title": "SCProtoNet: Spatial and Channel Reconstruction Prototype Network for Real Time instance Segmentation",
-          "url": "https://arxiv.org/abs/2612.24633v1",
-          "published": "2026-12-15T15:06:00Z",
-          "authors": [
-            "Zhou Fang",
-            "Hai Huang",
-            "Hong Chen",
-            "Shan Yue",
-            "Zhenqi Tang"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4416249350",
-            "citations": 0,
-            "institutions": [
-              "Beijing University of Posts and Telecommunications"
-            ],
-            "work_type": "conference-paper",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di SCProtoNet, un framework di segmentazione d'istanza in tempo reale che bilancia alta precisione e velocità grazie a moduli di ricostruzione spaziale e di canale.",
+            "one_line_summary_it": "Presentazione di Phase2Patch, un metodo auto-supervisionato per la riduzione del rumore nei video di olografia laser Doppler retinica sfruttando la quasi-periodicità cardiaca.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
