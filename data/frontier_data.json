@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-19T21:01:08.449406+00:00",
+  "generated_at_utc": "2026-12-20T11:51:11.872413+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -21,7 +21,7 @@
         "scanned_recent": 6,
         "validated_recent": 4,
         "discarded_noise": 2,
-        "baseline_monthly_avg": 40.92
+        "baseline_monthly_avg": 41.29
       },
       "retrospective_24m": [
         {
@@ -46,15 +46,15 @@
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 189
+          "validated_milestones": 194
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 238
+          "validated_milestones": 242
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 213
+          "validated_milestones": 221
         }
       ],
       "highlights": [
@@ -78,7 +78,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 90,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Risolto il caso a grande discriminante di una congettura di Nagell, Pethő e Lippok sulle equazioni cubiche di Thue usando la disuguaglianza abc formalizzata in Lean.",
+            "one_line_summary_it": "Dimostrazione che le equazioni cubiche di Thue ammettono al massimo cinque soluzioni per grandi discriminanti, sfruttando la disuguaglianza abc formalizzata in Lean.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -103,7 +103,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 90,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione rigorosa in Lean 4 della monotonia dell'entropia e della densità dell'iperbolicità per la famiglia di polinomi assoluti.",
+            "one_line_summary_it": "Dimostrazione formale in Lean 4 della monotonicità dell'entropia e della densità dell'iperbolicità per la famiglia $|x|^\rell+c$.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -128,7 +128,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione formale in Lean delle probabilità di vittoria a orizzonte finito nel gioco di Litt, risolvendo una congettura esistente.",
+            "one_line_summary_it": "Dimostrazione formale in Lean della congettura sulle probabilità di vittoria nel gioco di Litt per alfabeti finiti uniformi e non.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -153,7 +153,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Calcolati gli esponenti di gap medio e le misure di irrazionalità nei semigruppi a due generatori, con formalizzazione completa in Lean.",
+            "one_line_summary_it": "Determinati gli esponenti di gap medio e le misure di irrazionalità per semigruppi a due generatori, con formalizzazione completa in Lean.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -174,7 +174,7 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 257.54
+        "baseline_monthly_avg": 257.96
       },
       "retrospective_24m": [
         {
@@ -183,11 +183,11 @@
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 996
+          "validated_milestones": 998
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 1126
+          "validated_milestones": 1127
         },
         {
           "quarter": "Q4 2025",
@@ -195,19 +195,19 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 1374
+          "validated_milestones": 1377
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1000
+          "validated_milestones": 1006
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 620
+          "validated_milestones": 626
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 110
+          "validated_milestones": 112
         }
       ],
       "highlights": [
@@ -226,16 +226,50 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252889153",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "ETH Zurich"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 88,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Viene introdotto codeTLM, un modello termodinamico per il codice che migliora la specificità semantica e l'accuratezza senza esecuzione tramite apprendimento mutazionale.",
-            "has_formal_proof_or_repo": false,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Presentazione di codeTLM, un modello termodinamico per il codice basato su apprendimento mutazionale semantico che supera i limiti dei tradizionali LLM nella valutazione della correttezza.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.29218v1",
+          "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+          "url": "https://arxiv.org/abs/2612.29218v1",
+          "published": "2026-12-17T17:33:38Z",
+          "authors": [
+            "Johan Fredin Haslum",
+            "Alán F. Muñoz",
+            "Cihan Ruan",
+            "Anne E. Carpenter",
+            "Shantanu Singh"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252872215",
+            "citations": 0,
+            "institutions": [
+              "Broad Institute",
+              "Purdue University West Lafayette"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Presentazione di MisLocus, un benchmark di imaging a singola cellula con 3,3 milioni di immagini per valutare la localizzazione proteica e la patogenicità delle varianti.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -255,7 +289,13 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252846499",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Mila - Quebec Artificial Intelligence Institute",
+              "McGill University",
+              "Tsinghua University",
+              "University of Chinese Academy of Sciences",
+              "Peking University"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -263,7 +303,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "ComplexMPNN è un modello unificato per il folding inverso di proteine, RNA e DNA in complessi biomolecolari, validato tramite esperimenti di laboratorio.",
+            "one_line_summary_it": "ComplexMPNN è un modello unificato per il folding inverso di proteine, RNA e DNA in complessi biomolecolari, che migliora il recupero delle sequenze.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -291,37 +331,8 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di Skuld, un gene caller procariotico open-source basato su modelli probabilistici e protein language model che supera Prodigal e GeneMarkS-2.",
+            "one_line_summary_it": "Presentazione di Skuld, un gene caller procariotico open-source basato su modelli probabilistici e protein language model che supera le prestazioni di Prodigal e GeneMarkS-2.",
             "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.29218v1",
-          "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
-          "url": "https://arxiv.org/abs/2612.29218v1",
-          "published": "2026-12-17T17:33:38Z",
-          "authors": [
-            "Johan Fredin Haslum",
-            "Alán F. Muñoz",
-            "Cihan Ruan",
-            "Anne E. Carpenter",
-            "Shantanu Singh"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252872215",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di MisLocus, un benchmark di imaging a singola cellula con 3,3 milioni di immagini per valutare la rilevazione della mislocalizzazione proteica.",
-            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -341,7 +352,11 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252950493",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "University of Strathclyde",
+              "University of Glasgow",
+              "National Physical Laboratory"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -349,7 +364,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentato e validato sperimentalmente un software open-source basato su PyTorch per la microscopia ptychografica di Fourier isotropica e di polarizzazione.",
+            "one_line_summary_it": "Presentazione e validazione sperimentale di un framework open-source basato su deep learning guidato dalla fisica per la microscopia ptychografica di Fourier polarizzata.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -367,7 +382,10 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252943427",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "University of Nigeria",
+              "Menzies School of Health Research"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -375,7 +393,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio introduce il supporto relazionale per valutare la generalizzazione nei modelli di interazione farmaco-target, dimostrando che la memorizzazione influenza le predizioni apparentemente corrette.",
+            "one_line_summary_it": "Il lavoro introduce la metrica di supporto relazionale per valutare la generalizzazione nei modelli di interazione farmaco-target, dimostrando che l'accuratezza diminuisce in assenza di supporto relazionale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -394,18 +412,18 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
-        "baseline_monthly_avg": 174.29
+        "validated_recent": 6,
+        "discarded_noise": 0,
+        "baseline_monthly_avg": 174.88
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 689
+          "validated_milestones": 690
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 585
+          "validated_milestones": 587
         },
         {
           "quarter": "Q3 2025",
@@ -413,52 +431,26 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 751
+          "validated_milestones": 752
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 828
+          "validated_milestones": 830
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 681
+          "validated_milestones": 690
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 517
+          "validated_milestones": 518
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 261
+          "validated_milestones": 265
         }
       ],
       "highlights": [
-        {
-          "id": "2612.29281v1",
-          "title": "A half-integer power of the fine-structure constant resolves the helium ionization-energy anomaly",
-          "url": "https://arxiv.org/abs/2612.29281v1",
-          "published": "2026-12-17T18:03:51Z",
-          "authors": [
-            "Andrzej Czarnecki",
-            "Mariusz Puchalski"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252924198",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 92,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo contributo teorico di ordine semi-intero della costante di struttura fine risolve l'anomalia energetica di ionizzazione dell'elio.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
         {
           "id": "2612.29426v1",
           "title": "Quantum phase-space lithography",
@@ -471,7 +463,9 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252949558",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Princeton University"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -479,7 +473,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Metodo quantitativo di litografia nello spazio delle fasi quantistico per mappare tensioni di gate in hamiltoniane di guiding-center senza approssimazioni.",
+            "one_line_summary_it": "Sviluppo di un metodo di litografia quantistica nello spazio delle fasi per controllare stati di Landau e transizioni di Hall senza approssimazioni.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -500,7 +494,11 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252852947",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Flatiron Institute",
+              "California Institute of Technology",
+              "Columbia University"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -508,7 +506,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di gradienti nucleari analitici per la teoria dei cluster accoppiati LNO-CCSD(T), consentendo calcoli ad alta precisione su sistemi con migliaia di orbitali.",
+            "one_line_summary_it": "Sviluppo di gradienti nucleari analitici per la teoria coupled-cluster LNO-CCSD(T), consentendo calcoli di alta precisione su sistemi fino a 5000 orbitali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -526,7 +524,9 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252840368",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Ben-Gurion University of the Negev"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -534,7 +534,63 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppato un metodo di inversione esatta di rango uno per stati stazionari non di equilibrio in reti quantistiche aperte, riducendo drasticamente il costo computazionale.",
+            "one_line_summary_it": "Sviluppato un metodo di inversione esatta di rango uno per stati stazionari di non equilibrio in reti quantistiche aperte, riducendo drasticamente il costo computazionale e accelerando l'addestramento fino a 350 volte.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.29281v1",
+          "title": "A half-integer power of the fine-structure constant resolves the helium ionization-energy anomaly",
+          "url": "https://arxiv.org/abs/2612.29281v1",
+          "published": "2026-12-17T18:03:51Z",
+          "authors": [
+            "Andrzej Czarnecki",
+            "Mariusz Puchalski"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252924198",
+            "citations": 0,
+            "institutions": [
+              "University of Alberta",
+              "Adam Mickiewicz University in Poznań"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Un nuovo termine QED basato su una potenza semintera della costante di struttura fine risolve quasi interamente l'anomalia dell'energia di ionizzazione dell'elio.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.29419v1",
+          "title": "Squeezing and upconversion with adiabatic guiding-center control",
+          "url": "https://arxiv.org/abs/2612.29419v1",
+          "published": "2026-12-17T18:57:31Z",
+          "authors": [
+            "Wonyong Chung"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252884748",
+            "citations": 1,
+            "institutions": [
+              "Princeton University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Presentata la teoria e simulazione di un canale simplettico a conversione di numero e compressione quantistica per elettroni tramite controllo adiabatico del centro guida.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -555,7 +611,10 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252944537",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "IonQ (United States)",
+              "AstraZeneca (Sweden)"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -563,7 +622,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Uno studio dimostra che migliorare la qualita dello stato di prova riduce significativamente i costi di propagazione nel metodo quantistico-classico AFQMC.",
+            "one_line_summary_it": "Studio quantitativo su come l'aumento della qualità dello stato di prova riduca il costo computazionale del metodo quantistico-classico AFQMC.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -584,7 +643,7 @@
         "scanned_recent": 6,
         "validated_recent": 5,
         "discarded_noise": 1,
-        "baseline_monthly_avg": 41.08
+        "baseline_monthly_avg": 40.96
       },
       "retrospective_24m": [
         {
@@ -605,19 +664,19 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 247
+          "validated_milestones": 246
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 157
+          "validated_milestones": 158
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 130
+          "validated_milestones": 132
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 32
+          "validated_milestones": 35
         }
       ],
       "highlights": [
@@ -633,7 +692,11 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252833457",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Harvard University",
+              "University of Colorado Boulder",
+              "University of Colorado System"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -641,7 +704,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra che le operazioni di lattice surgery su surface code basate su C*-Hopf algebre realizzano strutture algebriche avanzate e fasi topologiche.",
+            "one_line_summary_it": "Lo studio dimostra che le operazioni di chirurgia del reticolo sui codici di superficie quantistici realizzano strutture algebriche di Hopf e quasi-Hopf.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -660,7 +723,10 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252902397",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Max Planck Institute for the Physics of Complex Systems",
+              "Trinity College Dublin"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -668,7 +734,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentata la classificazione completa dei grafi distance-hereditary e dei relativi stati quantistici tramite orbite di complementazione locale e alberi di split.",
+            "one_line_summary_it": "Presentata la classificazione completa delle orbite di complementazione locale per tutti i grafi distance-hereditary, risolvendo una congettura di Bouchet per questa classe di grafi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -686,7 +752,9 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252844777",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Stony Brook University"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -694,7 +762,35 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostrazione dell'esistenza di famiglie continue di simmetrie non invertibili nel modello di Potts tramite gruppi di permutazione quantistici.",
+            "one_line_summary_it": "Il modello di Potts in 1+1D ammette simmetrie continue non invertibili basate su gruppi di permutazione quantistici, spiegando la frammentazione dello spazio di Hilbert.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.29366v1",
+          "title": "Trapping and lensing of magnons from real-space quantum geometry",
+          "url": "https://arxiv.org/abs/2612.29366v1",
+          "published": "2026-12-17T18:43:33Z",
+          "authors": [
+            "Giandomenico Palumbo"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252929321",
+            "citations": 0,
+            "institutions": [
+              "Centro de Física da Universidade de Coimbra",
+              "University of Coimbra"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Dimostriamo che la metrica quantistica simpletica nello spazio reale dei magnoni governa il loro intrappolamento e la lente magnetica in un ferromagnete colloidale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -715,7 +811,10 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252944537",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "IonQ (United States)",
+              "AstraZeneca (Sweden)"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -723,33 +822,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Studio quantitativo sul miglioramento dell'accuratezza e riduzione dei costi computazionali nel metodo quantum-classical auxiliary-field quantum Monte Carlo usando catene di idrogeno.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.29239v1",
-          "title": "Effective exchange magnetic field of a spin-asymmetric Anderson impurity",
-          "url": "https://arxiv.org/abs/2612.29239v1",
-          "published": "2026-12-17T17:44:09Z",
-          "authors": [
-            "Pablo S. Cornaglia",
-            "Armando A. Aligia"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252824499",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 70,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Calcolo rigoroso tramite renormalization group del campo magnetico di scambio in impurità di Anderson spin-asimmetriche, superando i limiti perturbativi.",
+            "one_line_summary_it": "Studio quantitativo su come l'aumento della qualita' dello stato di prova riduca il costo computazionale del metodo QC-AFQMC per sistemi fortemente correlati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -770,40 +843,40 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 517.67
+        "baseline_monthly_avg": 518.25
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 2410
+          "validated_milestones": 2411
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 2172
+          "validated_milestones": 2174
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 2451
+          "validated_milestones": 2455
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 2591
+          "validated_milestones": 2593
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 2486
+          "validated_milestones": 2492
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1674
+          "validated_milestones": 1684
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 819
+          "validated_milestones": 831
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 181
+          "validated_milestones": 183
         }
       ],
       "highlights": [
@@ -823,7 +896,11 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252817203",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Texas A&M University",
+              "University of Iowa",
+              "Washington University in St. Louis"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -831,7 +908,37 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "CARDIO è un modello di fondazione per ecocardiografia basato su apprendimento auto-supervisionato disaccoppiato, che migliora significativamente la diagnosi clinica.",
+            "one_line_summary_it": "CARDIO è un modello di fondazione per l'ecocardiografia basato su apprendimento auto-supervisionato disaccoppiato che supera i modelli precedenti su molteplici compiti clinici.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.29278v1",
+          "title": "Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation",
+          "url": "https://arxiv.org/abs/2612.29278v1",
+          "published": "2026-12-17T18:01:59Z",
+          "authors": [
+            "Nishi Kanta Paul",
+            "Md Shihabul Islam Shovo",
+            "Ciro Russo",
+            "Claudio Marrocco"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252839793",
+            "citations": 0,
+            "institutions": [
+              "Università degli studi di Cassino e del Lazio Meridionale"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "BOUND-CL preserva direttamente le decisioni di segmentazione medica ai confini anatomici senza rehearsal, limitando rigorosamente il forgetting con un certificato geometrico convesso.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -848,7 +955,9 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252887504",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "The University of Tokyo"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -856,7 +965,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "AKAGO ricostruisce l'esperienza sensomotoria dei neonati da un singolo smartphone, stimando superficie corporea, muscoli e contatto senza sensori.",
+            "one_line_summary_it": "AKAGO ricostruisce l'esperienza sensorimotoria infantile (superficie corporea, muscoli, visione) da un singolo smartphone RGB-D senza sensori indossabili.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -876,7 +985,11 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252923480",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Harvard University",
+              "Massachusetts General Hospital",
+              "Massachusetts Institute of Technology"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -884,36 +997,8 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Il lavoro introduce un limite teorico basato sull'informazione di Fisher per la correzione del movimento e la ricostruzione in MRI, validato su dati reali e simulati.",
+            "one_line_summary_it": "Il lavoro introduce un limite basato sull'informazione di Fisher per la correzione del movimento nella Risonanza Magnetica, quantificando formalmente l'errore di ricostruzione e validandolo su dataset pubblici.",
             "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.29278v1",
-          "title": "Preserving Decisions, Not Gradients: Boundary-Margin Functional Memory for Replay-Free Continual Medical Image Segmentation",
-          "url": "https://arxiv.org/abs/2612.29278v1",
-          "published": "2026-12-17T18:01:59Z",
-          "authors": [
-            "Nishi Kanta Paul",
-            "Md Shihabul Islam Shovo",
-            "Ciro Russo",
-            "Claudio Marrocco"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7252839793",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo metodo di apprendimento continuo senza replay per la segmentazione medica preserva direttamente le decisioni ai confini anatomici tramite un certificato geometrico convesso.",
-            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -933,16 +1018,19 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252872215",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Broad Institute",
+              "Purdue University West Lafayette"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di MisLocus, un benchmark di imaging a singola cellula con 3,3 milioni di immagini per valutare la mislocalizzazione proteica.",
-            "has_formal_proof_or_repo": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Presentazione di MisLocus, un benchmark di imaging a singola cellula con 3,3 milioni di immagini per valutare rappresentazioni visive nel rilevamento del misposizionamento proteico.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -959,7 +1047,9 @@
             "found": true,
             "openalex_id": "https://openalex.org/W7252931911",
             "citations": 0,
-            "institutions": [],
+            "institutions": [
+              "Indian Institute of Science Bangalore"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -967,7 +1057,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Uno studio controllato dimostra che l'aggiunta di corruzioni multiple al pretraining mascherato in imaging medico spesso degrada le feature apprese, a meno che il task non richieda dettagli locali.",
+            "one_line_summary_it": "Analisi empirica e formale del pretraining autosorvegliato nel imaging medico, dimostrando quando l'aggiunta di corruzioni multiple migliora o danneggia le rappresentazioni.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
