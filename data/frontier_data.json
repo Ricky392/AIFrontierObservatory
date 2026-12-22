@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-21T14:41:56.677166+00:00",
+  "generated_at_utc": "2026-12-22T00:15:00.949480+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -80,7 +80,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 95,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Risoluzione negativa del problema di Yates nella teoria della computabilità, con formalizzazione completa end-to-end in Lean.",
+            "one_line_summary_it": "Risoluzione negativa del problema di Yates nella teoria della computabilità, formalizzata interamente in Lean senza assiomi extra.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -105,7 +105,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Costruzione di mappe armoniche lisce su sfere unitarie di ogni grado, risolvendo una questione aperta di Eells e Yau.",
+            "one_line_summary_it": "Costruzione di mappe armoniche lisce su sfere unitarie di qualsiasi dimensione per risolvere il problema dei rappresentanti armonici di Eells-Yau.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -133,37 +133,8 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Sviluppo di POUNCE, un solver di ottimizzazione in puro Rust orientato anche agli agenti IA, capace di superare le prestazioni di Ipopt.",
+            "one_line_summary_it": "Presentazione di POUNCE, un solutore di ottimizzazione in puro Rust progettato per agenti AI, con alte prestazioni e integrazione multipiattaforma.",
             "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.30515v1",
-          "title": "Averaging Principles for Central Flows at the Edge of Stability",
-          "url": "https://arxiv.org/abs/2612.30515v1",
-          "published": "2026-12-18T11:05:40Z",
-          "authors": [
-            "Francesco Triggiano"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7164994950",
-            "citations": 8,
-            "institutions": [
-              "Institut national de recherche en sciences et technologies du numérique",
-              "Université Paris Sciences et Lettres",
-              "École Normale Supérieure - PSL"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Derivati principi di mediazione stocastica e deterministica per spiegare il comportamento del gradiente ai margini della stabilità nel deep learning.",
-            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -192,7 +163,36 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Metodo generale basato su serie formali e polinomi di Bell per calcolare momenti esatti dei tempi di prima uscita nei processi di Markov.",
+            "one_line_summary_it": "Metodo generale basato su serie formali e polinomi di Bell per calcolare momenti di tempi di primo passaggio per processi di Markov.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.30515v1",
+          "title": "Averaging Principles for Central Flows at the Edge of Stability",
+          "url": "https://arxiv.org/abs/2612.30515v1",
+          "published": "2026-12-18T11:05:40Z",
+          "authors": [
+            "Francesco Triggiano"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7164994950",
+            "citations": 8,
+            "institutions": [
+              "Institut national de recherche en sciences et technologies du numérique",
+              "Université Paris Sciences et Lettres",
+              "École Normale Supérieure - PSL"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Derivazione di principi di mediazione stocastica e deterministica per spiegare il comportamento del gradiente ai margini della stabilità nel Deep Learning.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -213,7 +213,7 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 257.75
+        "baseline_monthly_avg": 257.71
       },
       "retrospective_24m": [
         {
@@ -280,8 +280,36 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il metodo Structural Curvature Decomposition migliora la previsione dell'espressione genica fuori distribuzione decomponendo le distorsioni nella riduzione dimensionale.",
+            "one_line_summary_it": "Il metodo Structural Curvature Decomposition (SCD) migliora la predizione dell'espressione genica out-of-distribution e la riduzione della dimensionalità non lineare.",
             "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.30162v1",
+          "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+          "url": "https://arxiv.org/abs/2612.30162v1",
+          "published": "2026-12-18T06:50:51Z",
+          "authors": [
+            "Junbo Wang",
+            "Jiaxin Hu",
+            "Wei Chu",
+            "Kuanye Li"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7253787707",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Presentazione di BioVirtualCellBench, un benchmark per valutare agenti LLM nella predizione quantitativa di perturbazioni genetiche su singola cellula.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -310,67 +338,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "MeCoGen combina modelli meccanicistici e generativi per prevedere dinamiche e differenziamento di singole cellule oltre l'orizzonte osservato.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.30162v1",
-          "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
-          "url": "https://arxiv.org/abs/2612.30162v1",
-          "published": "2026-12-18T06:50:51Z",
-          "authors": [
-            "Junbo Wang",
-            "Jiaxin Hu",
-            "Wei Chu",
-            "Kuanye Li"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7253787707",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di BioVirtualCellBench, un benchmark rigoroso per valutare agenti LLM nella predizione quantitativa di perturbazioni genetiche su singola cellula tramite container isolati.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.29947v1",
-          "title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
-          "url": "https://arxiv.org/abs/2612.29947v1",
-          "published": "2026-12-18T03:12:51Z",
-          "authors": [
-            "Borui Tang",
-            "Yue Yang",
-            "Ting Li",
-            "Zehui Sun",
-            "Tengfei Li"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7253787222",
-            "citations": 0,
-            "institutions": [
-              "University of North Carolina at Chapel Hill",
-              "Shanghai University of Finance and Economics"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di un framework di double machine learning per dati mancanti a blocchi applicato a 97.070 partecipanti della UK Biobank per identificare biomarcatori dell'Alzheimer.",
+            "one_line_summary_it": "MeCoGen combina modelli meccanicistici e generativi per prevedere la dinamica delle singole cellule durante il differenziamento, superando l'estrapolazione basata solo sui dati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -402,7 +370,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Valutazione sistematica di otto metodi di imputazione genica nella trascrittomica spaziale, evidenziando i compromessi tra accuratezza di ricostruzione e conservazione biologica.",
+            "one_line_summary_it": "Valutazione benchmark approfondita di otto metodi di imputazione genica per la trascrittomica spaziale su cinque dataset accoppiati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -427,8 +395,40 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "pyVARUS è una reimplementazione in Python di VARUS che accelera significativamente il campionamento di letture RNA-Seq dal Sequence Read Archive.",
+            "one_line_summary_it": "pyVARUS è una reimplementazione in Python di VARUS che accelera notevolmente il campionamento di letture RNA-Seq dal Sequence Read Archive.",
             "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.29947v1",
+          "title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
+          "url": "https://arxiv.org/abs/2612.29947v1",
+          "published": "2026-12-18T03:12:51Z",
+          "authors": [
+            "Borui Tang",
+            "Yue Yang",
+            "Ting Li",
+            "Zehui Sun",
+            "Tengfei Li"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7253787222",
+            "citations": 0,
+            "institutions": [
+              "University of North Carolina at Chapel Hill",
+              "Shanghai University of Finance and Economics"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Proposta di un framework di double machine learning per dati mancanti a blocchi applicato a UK Biobank per identificare biomarcatori proteomici e di neuroimmagine dell'Alzheimer.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         }
@@ -446,9 +446,9 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
-        "baseline_monthly_avg": 175.0
+        "validated_recent": 6,
+        "discarded_noise": 0,
+        "baseline_monthly_avg": 174.92
       },
       "retrospective_24m": [
         {
@@ -508,9 +508,40 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
+            "impact_score": 88,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Sviluppata la teoria dei 'Matsubara quantum instanton' per calcolare i tassi di reazione termica includendo rigorosamente anarmonicità ed effetti quantistici di tunnel.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.31292v1",
+          "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+          "url": "https://arxiv.org/abs/2612.31292v1",
+          "published": "2026-12-18T18:30:14Z",
+          "authors": [
+            "Scott Kaiser",
+            "Yuxing Peng",
+            "Franco Pellegrini",
+            "Aidan Lindsay",
+            "Kuntal Ghosh"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7155402292",
+            "citations": 66,
+            "institutions": [
+              "École Polytechnique Fédérale de Lausanne"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il metodo Matsubara Quantum Instanton (MQI) unisce la teoria del passaggio a stato di transizione con l'istantone semiclassico, descrivendo accuratamente il tunnel profondo e l'anarmonicità.",
+            "one_line_summary_it": "Presentato un benchmark completo per valutare i potenziali interatomici basati su machine learning applicati all'acqua liquida.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -570,7 +601,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Studio teorico-analitico delle soglie di risorsa per l'entanglement negli stati scuri atomici collettivi, caratterizzato da alte citazioni e pubblicazione accademica.",
+            "one_line_summary_it": "Studio quantitativo delle soglie di risorsa per l'entanglement in stati oscuri atomici collettivi, identificando le condizioni asintotiche per l'entanglement basate su $m$ e $N$.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -597,7 +628,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un modello basato su agenti dimostra che l'aggiornamento online delle predizioni di attesa per le stazioni di scambio batterie migliora l'efficienza dei motociclisti elettrici rispetto al retraining notturno.",
+            "one_line_summary_it": "Un modello basato su agenti dimostra che l'aggiornamento online delle attese alle stazioni di scambio batteria migliora significativamente i tempi dei motociclisti rispetto al retraining notturno.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -628,7 +659,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Il framework ALP-FINEv1.0 combina correzione di bias e super-risoluzione basata su machine learning per proiezioni climatiche a scala chilometrica in Svizzera.",
+            "one_line_summary_it": "Il framework ALP-FINEv1.0 combina correzione del bias e super-risoluzione basata su machine learning per proiezioni climatiche regionali ad alta risoluzione in Svizzera.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -647,8 +678,8 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 4,
-        "discarded_noise": 2,
+        "validated_recent": 2,
+        "discarded_noise": 4,
         "baseline_monthly_avg": 41.08
       },
       "retrospective_24m": [
@@ -716,34 +747,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Studio sperimentale e numerico degli effetti della radiazione gamma sui dispositivi quantistici a semiconduttore, evidenziando salti di carica altamente correlati causati da scattering di Compton.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.31353v1",
-          "title": "The generalized Landau paradigm for quasi-local algebras",
-          "url": "https://arxiv.org/abs/2612.31353v1",
-          "published": "2026-12-18T18:56:00Z",
-          "authors": [
-            "Corey Jones"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2982036431",
-            "citations": 1,
-            "institutions": [
-              "Ludwig-Maximilians-Universität München"
-            ],
-            "work_type": "dissertation",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Formulazione rigorosa del paradigma di Landau generalizzato per simmetrie di categorie di fusione in 1+1 dimensioni tramite algebre quasi-locali.",
+            "one_line_summary_it": "Studio sperimentale e numerico degli effetti della radiazione gamma sui punti quantici in silicio, rivelando salti di carica altamente correlati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -773,44 +777,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio dimostra analiticamente e numericamente l'emergenza di universalità spettrale caotica in sistemi dinamici classici discreti e reversibili.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.31256v1",
-          "title": "How topological are the surface states of UTe$_2$?",
-          "url": "https://arxiv.org/abs/2612.31256v1",
-          "published": "2026-12-18T18:14:05Z",
-          "authors": [
-            "Igor de Melo Froldi",
-            "Adeline Crépieux",
-            "Emile Pangburn",
-            "Catherine Pépin",
-            "Hermann Freire"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7225983058",
-            "citations": 0,
-            "institutions": [
-              "Maryland Quantum Materials Center",
-              "University of Maryland, College Park",
-              "Canadian Institute for Advanced Research",
-              "National Institute of Standards and Technology",
-              "NIST Center for Neutron Research"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Studio teorico-numerico approfondito che classifica la natura topologica degli stati di superficie nel superconduttore UTe2 per diverse simmetrie.",
+            "one_line_summary_it": "Dimostrazione analitica e numerica che l'universalità spettrale delle matrici casuali emerge in dinamiche classiche a molti corpi con spazio delle fasi discreto.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -831,7 +800,7 @@
         "scanned_recent": 6,
         "validated_recent": 5,
         "discarded_noise": 1,
-        "baseline_monthly_avg": 518.33
+        "baseline_monthly_avg": 518.04
       },
       "retrospective_24m": [
         {
@@ -869,34 +838,6 @@
       ],
       "highlights": [
         {
-          "id": "2612.31054v1",
-          "title": "Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography",
-          "url": "https://arxiv.org/abs/2612.31054v1",
-          "published": "2026-12-18T16:05:05Z",
-          "authors": [
-            "Ahmed Kallala",
-            "Daniel Frey",
-            "Theresa Hiu",
-            "Johannes B. Thalhammer",
-            "Tina Dorosti"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Streak2Inverse introduce un framework zero-shot di self-supervised denoising per la tomografia a contrasto di fase dark-field, riducendo gli artefatti e migliorando il PSNR.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
           "id": "2612.30647v1",
           "title": "Compression, Selection, and Gating: Towards Efficient Medical Image De-annotation",
           "url": "https://arxiv.org/abs/2612.30647v1",
@@ -925,7 +866,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Proposto CSG, un framework di diffusione latente per la rimozione di annotazioni mediche che riduce i FLOPs dell'87% senza richiedere maschere in input.",
+            "one_line_summary_it": "Viene proposto CSG, un framework di diffusione latente ridondanza-consapevole per la rimozione efficiente di annotazioni mediche senza l'uso di maschere.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -950,7 +891,35 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Viene proposto IWCAE, un autoencoder variazionale condizionale pesato per l'importanza, progettato per migliorare la modellazione generativa adattativa ai domini in contesti medici.",
+            "one_line_summary_it": "Viene proposto IWCAE, un autoencoder variazionale condizionale pesato per l'importanza, progettato per migliorare la modellazione generativa adattiva tra domini differenti.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.31054v1",
+          "title": "Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography",
+          "url": "https://arxiv.org/abs/2612.31054v1",
+          "published": "2026-12-18T16:05:05Z",
+          "authors": [
+            "Ahmed Kallala",
+            "Daniel Frey",
+            "Theresa Hiu",
+            "Johannes B. Thalhammer",
+            "Tina Dorosti"
+          ],
+          "openalex": {
+            "found": false,
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": false
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Presentato Streak2Inverse, un framework zero-shot di denoising auto-supervisionato per la tomografia computerizzata a campo scuro che riduce drasticamente gli artefatti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -981,7 +950,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Introduzione di MedAdapt-PID, un framework teorico basato sulla decomposizione delle informazioni per analizzare l'adattamento nei modelli di visione-linguaggio medicali.",
+            "one_line_summary_it": "Sviluppo di MedAdapt-PID, un framework teorico-informatico basato su PID per analizzare come l'adattamento medico modifica l'uso multimodale nei modelli visione-linguaggio.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1009,8 +978,8 @@
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio valuta la capacità dei modelli visione-linguaggio di gestire giudizi visivi specifici e conflittuali in immagini mediche complesse.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Valutazione dei modelli vision-language su giudizi visivi medici specifici per query, evidenziando limiti nella coerenza dei confronti multipli.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
