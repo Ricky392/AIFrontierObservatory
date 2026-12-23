@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-23T13:25:40.428602+00:00",
+  "generated_at_utc": "2026-12-23T22:43:06.217372+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -42,7 +42,7 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 0
+          "validated_milestones": 178
         },
         {
           "quarter": "Q2 2026",
@@ -54,7 +54,7 @@
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 0
+          "validated_milestones": 242
         }
       ],
       "highlights": [
@@ -80,36 +80,10 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 90,
+            "impact_score": 92,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrazione della congettura di Hakimi-Schmeichel-Thomassen sui cicli hamiltoniani nelle triangolazioni planari 4-connesse.",
+            "one_line_summary_it": "Risolta una celebre congettura di Hakimi, Schmeichel e Thomassen del 1979 sui cicli hamiltoniani nelle triangolazioni planari 4-connesse.",
             "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.37669v1",
-          "title": "Thompson's group $F$ is not automatic",
-          "url": "https://arxiv.org/abs/2612.37669v1",
-          "published": "2026-12-22T18:34:31Z",
-          "authors": [
-            "James Belk",
-            "Collin Bleak",
-            "MJ Johnson",
-            "Francesco Matucci"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Thompson%27s+group+%24F%24+is+not+automatic&per-page=1&mailto=r.pagano392%40gmail.com"
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 90,
-            "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Utilizzo di un assistente di prova basato su AI e verificato in Lean per dimostrare che il gruppo F di Thompson non è automatico.",
-            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -135,9 +109,37 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
+            "impact_score": 92,
+            "verification_level": "MACHINE_VERIFIED",
+            "one_line_summary_it": "Dimostrazione formale in Lean che l'integrality gap del Cut LP per il Weighted Tree Augmentation Problem è inferiore a due, ottenendo un limite di 1.85998.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.37669v1",
+          "title": "Thompson's group $F$ is not automatic",
+          "url": "https://arxiv.org/abs/2612.37669v1",
+          "published": "2026-12-22T18:34:31Z",
+          "authors": [
+            "James Belk",
+            "Collin Bleak",
+            "MJ Johnson",
+            "Francesco Matucci"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2782813195",
+            "citations": 1,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
             "impact_score": 90,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Il lavoro dimostra che l'integrality gap del Cut LP per il Weighted Tree Augmentation è inferiore a due (1.85998), con formalizzazione completa in Lean.",
+            "one_line_summary_it": "Utilizzando il dimostratore formale Lean, è stato dimostrato che il gruppo F di Thompson non è automatico.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -151,16 +153,20 @@
             "Nikita Lebedev"
           ],
           "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Independent+sets+in+hypergraphs+with+forbidden+intersections+and+degree+bounds&per-page=1&mailto=r.pagano392%40gmail.com"
+            "found": true,
+            "openalex_id": "https://openalex.org/W2919892317",
+            "citations": 32,
+            "institutions": [
+              "Korea Advanced Institute of Science and Technology"
+            ],
+            "work_type": "article",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Determinati con precisione gli esponenti degli insiemi indipendenti in ipergrafi con intersezioni proibite e limiti di grado, confutando precedenti congetture.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Il lavoro determina con precisione gli esponenti degli insiemi indipendenti negli ipergrafi con intersezioni proibite e limiti di grado, confutando alcune congetture precedenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -188,8 +194,8 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Definizione di spazi sintetici basati sulla serie centrale inferiore ristretta e studio della sequenza EHP algebrica computabile per gruppi di omotopia.",
-            "has_formal_proof_or_repo": false,
+            "one_line_summary_it": "Il lavoro introduce una versione di spazi sintetici basata sulla serie centrale inferiore ristretta per studiare la sequenza EHP.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         }
@@ -200,16 +206,16 @@
       "label": "Biologia Molecolare & Genomica",
       "icon": "🧬",
       "traffic_light": {
-        "code": "HOT",
-        "label": "HOT • Accelerazione Critica",
-        "momentum_delta_pct": 2300,
-        "trigger_rule": "Scoperta ad altissimo impatto (score 88/100) con verifica formale/peer-reviewed e momentum >200%."
+        "code": "RAMP_UP",
+        "label": "In Preparazione / Ramp-Up",
+        "momentum_delta_pct": 5,
+        "trigger_rule": "Segnali esplorativi e preprint con codice presenti, in attesa di validazione indipendente."
       },
       "stats": {
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 1.0
+        "baseline_monthly_avg": 259.46
       },
       "retrospective_24m": [
         {
@@ -222,7 +228,7 @@
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 0
+          "validated_milestones": 1129
         },
         {
           "quarter": "Q4 2025",
@@ -238,11 +244,11 @@
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 0
+          "validated_milestones": 649
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 0
+          "validated_milestones": 119
         }
       ],
       "highlights": [
@@ -259,16 +265,53 @@
             "John Ingraham"
           ],
           "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Non-parametric+diffusion+models+for+proteins&per-page=1&mailto=r.pagano392%40gmail.com"
+            "found": true,
+            "openalex_id": "https://openalex.org/W4407679583",
+            "citations": 1706,
+            "institutions": [
+              "Renmin University of China",
+              "Ant Group (China)"
+            ],
+            "work_type": "conference-paper",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 92,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Sviluppo di OracleDiff, un modello di diffusione non parametrico per proteine che genera strutture nuove e designabili senza necessitare di training.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.37554v1",
+          "title": "Computing Each Sequence Context Once: Content-Addressed Convolution for Cohort-Scale Genomic Sequence Models",
+          "url": "https://arxiv.org/abs/2612.37554v1",
+          "published": "2026-12-22T17:36:53Z",
+          "authors": [
+            "Taolue Yang",
+            "Youyuan Liu",
+            "Bo Jiang",
+            "Qi Chen",
+            "Miao Yin"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4398157405",
+            "citations": 29,
+            "institutions": [
+              "Westlake University",
+              "Zhejiang University"
+            ],
+            "work_type": "conference-paper",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 88,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di OracleDiff, un modello di diffusione non parametrico per la generazione di proteine basato sul recupero di frammenti senza addestramento neurale.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "ContextOnce è un metodo di esecuzione esatta per CNN genomiche su coorti che accelera i calcoli fino a 25 volte eliminando la ridondanza tra aplotipi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -301,39 +344,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Kakuro introduce un'architettura wafer-scale su Cerebras WSE-3 per accelerare le risoluzioni triangolari sparse nel grafo di rappresentazione dei genotipi, superando significativamente le GPU.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.37554v1",
-          "title": "Computing Each Sequence Context Once: Content-Addressed Convolution for Cohort-Scale Genomic Sequence Models",
-          "url": "https://arxiv.org/abs/2612.37554v1",
-          "published": "2026-12-22T17:36:53Z",
-          "authors": [
-            "Taolue Yang",
-            "Youyuan Liu",
-            "Bo Jiang",
-            "Qi Chen",
-            "Miao Yin"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4398157405",
-            "citations": 29,
-            "institutions": [
-              "Westlake University",
-              "Zhejiang University"
-            ],
-            "work_type": "conference-paper",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "ContextOnce è uno schema di esecuzione esatto e altamente efficiente per reti convoluzionali genomiche su scala di coorte, che elimina i calcoli ridondanti.",
+            "one_line_summary_it": "Presentazione di Kakuro, un'architettura wafer-scale su Cerebras WSE-3 che accelera la PCA su genotipi compressi fino a 18.3x rispetto a GPU di fascia alta.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -380,16 +391,20 @@
             "Xuanrui Huang"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7253993553",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Program+Search+Optimizes+the+Evaluator%3A+Benchmark+Scores+Must+Be+Proper+Before+They+Serve+as+Rewards&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "National University of Singapore"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro dimostra che i punteggi dei benchmark usati come ricompense nella ricerca di programmi tramite LLM possono ottimizzare obiettivi errati anziché la verità scientifica.",
+            "one_line_summary_it": "Il paper dimostra che l'uso di benchmark non corretti come ricompense nella ricerca di programmi tramite LLM distorce i risultati verso l'ottimizzazione di metriche errate.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -416,7 +431,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 65,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di nuovi metodi basati su statistiche di change point per correggere l'allineamento delle letture lunghe e migliorare l'annotazione dei trascritti.",
+            "one_line_summary_it": "Sviluppo di isoSeqQC, un nuovo metodo basato su statistiche di change point per correggere l'allineamento delle letture lunghe e migliorare l'annotazione dei trascritti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -442,7 +457,7 @@
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 0
+          "validated_milestones": 692
         },
         {
           "quarter": "Q2 2025",
@@ -454,7 +469,7 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 0
+          "validated_milestones": 752
         },
         {
           "quarter": "Q1 2026",
@@ -462,7 +477,7 @@
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 0
+          "validated_milestones": 695
         },
         {
           "quarter": "Q3 2026",
@@ -501,7 +516,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppata una parametrizzazione basata su reti neurali per le sezioni d'urto adroniche, migliorando la precisione nella valutazione del momento magnetico del muone.",
+            "one_line_summary_it": "Presentazione di una parametrizzazione neurale per le sezioni d'urto adroniche, migliorando la precisione nella valutazione della polarizzazione del vuoto adronico.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -519,16 +534,23 @@
             "Emanuele Distante"
           ],
           "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Light-shift-induced+rapid+near-ground-state+cooling+of+an+atom+in+an+optical+cavity&per-page=1&mailto=r.pagano392%40gmail.com"
+            "found": true,
+            "openalex_id": "https://openalex.org/W2040125422",
+            "citations": 436,
+            "institutions": [
+              "National Institute of Standards and Technology",
+              "JILA",
+              "University of Colorado Boulder",
+              "University of Colorado System"
+            ],
+            "work_type": "article",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostrata una tecnica di raffreddamento rapido per atomi neutri vicini allo stato fondamentale, raggiungendo un'occupazione media di 0,23 in meno di 200 microsecondi.",
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Dimostrazione di una tecnica di raffreddamento laser rapida e robusta per atomi neutri in cavità ottica, raggiungendo stati vicini allo zero fondamentale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -544,16 +566,20 @@
             "Michele Ceriotti"
           ],
           "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Economised+open+path+integrals+for+nuclear+momentum+distributions&per-page=1&mailto=r.pagano392%40gmail.com"
+            "found": true,
+            "openalex_id": "https://openalex.org/W7167708458",
+            "citations": 3,
+            "institutions": [
+              "University of Oxford"
+            ],
+            "work_type": "article",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Estensione dell'approccio a integrale di percorso economizzato per il calcolo delle distribuzioni di momento quantistico, riducendo drasticamente il numero di perline necessarie.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Estensione del metodo degli integrali di percorso aperti economizzati per il calcolo efficiente delle distribuzioni di momento quantistico in sistemi complessi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -571,16 +597,18 @@
             "Fabrizio Barbuio"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7211707690",
             "citations": 0,
             "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Experimentally+informed+modeling+of+the+ytterbium+%24%7B%7D%5E3%5Ctext%7BP%7D_1%24+and+%24%7B%7D%5E1%5Ctext%7BP%7D_1%24+states+polarizability&per-page=1&mailto=r.pagano392%40gmail.com"
+            "work_type": "other",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di un modello informato sperimentalmente per calcolare con precisione le polarizzabilità degli stati eccitati dell'itterbio neutro.",
+            "one_line_summary_it": "Sviluppato un modello basato su dati sperimentali per calcolare le polarizzabilità degli stati eccitati dell'itterbio, utile per la simulazione e computazione quantistica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -608,7 +636,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "CarboSAMY è un flusso di lavoro basato su deep learning a due stadi che combina YOLO e SAM per la segmentazione automatica di particelle carbonacee in immagini TEM.",
+            "one_line_summary_it": "CarboSAMY combina YOLO e Segment Anything Model per automatizzare la segmentazione ad alta precisione di particelle carboniose in immagini TEM.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -620,37 +648,37 @@
       "label": "Scienza dei Materiali",
       "icon": "💎",
       "traffic_light": {
-        "code": "HOT",
-        "label": "HOT • Accelerazione Critica",
-        "momentum_delta_pct": 1500,
-        "trigger_rule": "Scoperta ad altissimo impatto (score 90/100) con verifica formale/peer-reviewed e momentum >200%."
+        "code": "RAMP_UP",
+        "label": "In Preparazione / Ramp-Up",
+        "momentum_delta_pct": 5,
+        "trigger_rule": "Segnali esplorativi e preprint con codice presenti, in attesa di validazione indipendente."
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 4,
-        "discarded_noise": 2,
-        "baseline_monthly_avg": 1.0
+        "validated_recent": 5,
+        "discarded_noise": 1,
+        "baseline_monthly_avg": 41.33
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 0
+          "validated_milestones": 157
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 0
+          "validated_milestones": 114
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 0
+          "validated_milestones": 139
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 0
+          "validated_milestones": 163
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 0
+          "validated_milestones": 246
         },
         {
           "quarter": "Q2 2026",
@@ -699,29 +727,28 @@
           }
         },
         {
-          "id": "2612.37587v1",
-          "title": "Vortex crystallization in rapidly rotating Bose--Einstein condensates. II. Elastic deformation of the ground-state lattice",
-          "url": "https://arxiv.org/abs/2612.37587v1",
-          "published": "2026-12-22T17:50:31Z",
+          "id": "2612.37586v1",
+          "title": "Disorder-Induced Persistence in Reciprocal Heterogeneous Spreading Processes",
+          "url": "https://arxiv.org/abs/2612.37586v1",
+          "published": "2026-12-22T17:49:50Z",
           "authors": [
-            "Giovanni Di Fratta",
-            "Valeriy V. Slastikov"
+            "Saverio Palazzi",
+            "Simon Coste",
+            "Ada Altieri"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7252632235",
-            "citations": 0,
-            "institutions": [
-              "University of Bristol"
-            ],
-            "work_type": "preprint",
+            "openalex_id": "https://openalex.org/W2135398164",
+            "citations": 68,
+            "institutions": [],
+            "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Studio rigoroso della deformazione elastica del reticolo di vortici nei condensati di Bose-Einstein in rotazione rapida.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Studio analitico basato sulla teoria delle matrici random e sistemi disordinati che dimostra come i contatti simmetrici ed eterogenei localizzino la diffusione epidemica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -749,7 +776,35 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Costruzione di un circuito quantistico polinomiale esplicito per diagonalizzare il modello open free-fermions-in-disguise, preparando una base completa di autostati.",
+            "one_line_summary_it": "Costruzione di un circuito quantistico esplicito in O(M^2) porte per diagonalizzare la catena di spin FFD, superando l'assenza di una rappresentazione di Jordan-Wigner locale.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.37587v1",
+          "title": "Vortex crystallization in rapidly rotating Bose--Einstein condensates. II. Elastic deformation of the ground-state lattice",
+          "url": "https://arxiv.org/abs/2612.37587v1",
+          "published": "2026-12-22T17:50:31Z",
+          "authors": [
+            "Giovanni Di Fratta",
+            "Valeriy V. Slastikov"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7252632235",
+            "citations": 0,
+            "institutions": [
+              "University of Bristol"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Studio rigoroso della deformazione elastica del reticolo di vortici nei condensati di Bose-Einstein in rapida rotazione nel regime limite.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -777,7 +832,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Abbiamo dimostrato analiticamente e numericamente che la memoria chimica autogenerata induce un'anomala persistenza direzionale nei microfuntori attivi.",
+            "one_line_summary_it": "Studio numerico e analitico che dimostra come la memoria chimica autogenerata induca un'anomala persistenza direzionale nei microswimmers attivi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -836,6 +891,35 @@
       ],
       "highlights": [
         {
+          "id": "2612.37342v1",
+          "title": "Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?",
+          "url": "https://arxiv.org/abs/2612.37342v1",
+          "published": "2026-12-22T15:51:58Z",
+          "authors": [
+            "Xavier Desprez",
+            "Oudom Kem"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W4399995632",
+            "citations": 448,
+            "institutions": [
+              "Wuhan University",
+              "Hong Kong University of Science and Technology"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Il lavoro introduce tre benchmark naturali per il federated learning verticale di immagini, dimostrando l'efficacia dei foundation model con un solo upload.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
           "id": "2612.36975v1",
           "title": "Ossa: A compact vision-language model trained on 2.36 million question-answer pairs for musculoskeletal radiograph interpretation",
           "url": "https://arxiv.org/abs/2612.36975v1",
@@ -858,36 +942,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Ossa è un VLM compatto da 4 miliardi di parametri addestrato su 2,36 milioni di coppie domanda-risposta per l'interpretazione di radiografie muscoloscheletriche con alte performance.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.36881v1",
-          "title": "Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models",
-          "url": "https://arxiv.org/abs/2612.36881v1",
-          "published": "2026-12-22T12:04:02Z",
-          "authors": [
-            "Xiaoyi Ji",
-            "Anders Blilie",
-            "Nita Mulliqi",
-            "Richard Salmon",
-            "Louise Collins"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7160608988",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "other",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un rigoroso stress test longitudinale rivela che i modelli di patologia digitale basati su intelligenza artificiale ereditano firme temporali latenti, minacciando la stabilità diagnostica a lungo termine.",
+            "one_line_summary_it": "Ossa è un modello di visione-linguaggio compatto da 4 miliardi di parametri addestrato su 2.36 milioni di coppie domanda-risposta per l'interpretazione di radiografie muscoloscheletriche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -918,36 +973,36 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di SlideTwin e Countersign, un'architettura di laboratorio per verificare in modo indipendente le analisi di agenti AI su immagini istologiche gigapixel.",
+            "one_line_summary_it": "Presentazione di SlideTwin e Countersign, un'infrastruttura di controllo indipendente per agenti patologici basati su LLM che verifica le analisi su vetrini gigapixel.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.37342v1",
-          "title": "Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?",
-          "url": "https://arxiv.org/abs/2612.37342v1",
-          "published": "2026-12-22T15:51:58Z",
+          "id": "2612.36881v1",
+          "title": "Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models",
+          "url": "https://arxiv.org/abs/2612.36881v1",
+          "published": "2026-12-22T12:04:02Z",
           "authors": [
-            "Xavier Desprez",
-            "Oudom Kem"
+            "Xiaoyi Ji",
+            "Anders Blilie",
+            "Nita Mulliqi",
+            "Richard Salmon",
+            "Louise Collins"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4399995632",
-            "citations": 448,
-            "institutions": [
-              "Wuhan University",
-              "Hong Kong University of Science and Technology"
-            ],
-            "work_type": "article",
-            "is_oa": true
+            "openalex_id": "https://openalex.org/W7160608988",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "other",
+            "is_oa": false
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro introduce tre benchmark naturali per la federated learning verticale di immagini e dimostra l'efficacia superiore del metodo FedOnce-FM con feature congelate.",
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Uno stress test longitudinale rivela che i foundation models in patologia digitale catturano firme temporali latenti, evidenziando vulnerabilità non rilevabili con il solo monitoraggio predittivo.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1007,7 +1062,7 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 72,
+            "impact_score": 65,
             "verification_level": "PREPRINT_ONLY",
             "one_line_summary_it": "Lo studio dimostra che la pianificazione dei batch nell'active learning influenza significativamente l'accuratezza e introduce ALPS per ottimizzare lo stato del learner.",
             "has_formal_proof_or_repo": false,
