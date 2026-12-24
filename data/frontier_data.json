@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-24T13:32:21.122251+00:00",
+  "generated_at_utc": "2026-12-24T22:37:17.973254+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -19,8 +19,8 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
+        "validated_recent": 4,
+        "discarded_noise": 2,
         "baseline_monthly_avg": 42.96
       },
       "retrospective_24m": [
@@ -30,7 +30,7 @@
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 0
+          "validated_milestones": 101
         },
         {
           "quarter": "Q3 2025",
@@ -38,7 +38,7 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 0
+          "validated_milestones": 98
         },
         {
           "quarter": "Q1 2026",
@@ -50,11 +50,11 @@
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 0
+          "validated_milestones": 243
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 0
+          "validated_milestones": 246
         }
       ],
       "highlights": [
@@ -67,16 +67,18 @@
             "Ivan Filković"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254182055",
             "citations": 0,
             "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Conway%27s+thrackle+conjecture%3A+an+upper+bound+of+%246n%2F5%24&per-page=1&mailto=r.pagano392%40gmail.com"
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 95,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione con assistenza del computer e formalizzazione in Lean 4 di un nuovo limite superiore per la celebre congettura dei thrackle di Conway.",
+            "one_line_summary_it": "Dimostrazione assistita da computer e formalizzata in Lean 4 che migliora il limite superiore delle congetture di Conway sui grafi thrackle.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -90,17 +92,49 @@
             "Abdulaziz E. Alsalem"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254144079",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=The+Strong+Littlewood+Conjecture+for+Every+N+and+a+Simpler+Inverse+Theorem&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University of Warwick"
+            ],
+            "work_type": "software",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 92,
+            "impact_score": 90,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione della forte congettura di Littlewood per ogni N e semplificazione del teorema inverso, interamente formalizzata in Lean.",
+            "one_line_summary_it": "Dimostrazione della congiura forte di Littlewood per ogni N e di un teorema inverso semplificato, interamente formalizzata in Lean.",
             "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.39750v1",
+          "title": "Tight examples for the Szemerédi--Trotter theorem",
+          "url": "https://arxiv.org/abs/2612.39750v1",
+          "published": "2026-12-23T18:57:00Z",
+          "authors": [
+            "József Solymosi",
+            "Jonathan Tidor"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7221092058",
+            "citations": 4,
+            "institutions": [
+              "Princeton University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Nuova costruzione geometrica simmetrica che fornisce esempi ottimali per il teorema di Szemerédi-Trotter indipendenti dai prodotti cartesiani.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -130,62 +164,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 90,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Costruzione di pseudo-rotazioni del disco lisce, fortemente mescolanti e conservative dell'area, risolvendo questioni aperte di lunga data in dinamica.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.39750v1",
-          "title": "Tight examples for the Szemerédi--Trotter theorem",
-          "url": "https://arxiv.org/abs/2612.39750v1",
-          "published": "2026-12-23T18:57:00Z",
-          "authors": [
-            "József Solymosi",
-            "Jonathan Tidor"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Tight+examples+for+the+Szemer%C3%A9di--Trotter+theorem&per-page=1&mailto=r.pagano392%40gmail.com"
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Nuova costruzione simmetrica e non basata su prodotti cartesiani di esempi limite per il teorema di Szemerédi-Trotter nella geometria d'incidenza.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.39692v1",
-          "title": "Planar scaffold duality in association schemes",
-          "url": "https://arxiv.org/abs/2612.39692v1",
-          "published": "2026-12-23T18:32:03Z",
-          "authors": [
-            "Chin-Yen Lee"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W3209357312",
-            "citations": 3,
-            "institutions": [
-              "Anhui University",
-              "Anhui Jianzhu University",
-              "Tohoku University"
-            ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Studio della dualità di scaffold planare negli schemi di associazione, risolvendo una congettura di Martin e rispondendo a una domanda di Jaeger.",
+            "one_line_summary_it": "Costruzione di pseudo-rotazioni del disco lisce, fortemente mescolanti e conservative dell'area come limiti C-infinito, risolvendo problemi aperti di lunga data.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -211,11 +192,11 @@
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 0
+          "validated_milestones": 953
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 0
+          "validated_milestones": 999
         },
         {
           "quarter": "Q3 2025",
@@ -265,7 +246,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di ALIBI, un modello ensemble post-hoc in grado di rilevare proteine generate da intelligenza artificiale basandosi unicamente sulla sequenza con elevata generalizzazione.",
+            "one_line_summary_it": "Presentazione di ALIBI, un modello di ensemble post-hoc in grado di rilevare proteine generate da intelligenza artificiale basandosi unicamente sulla sequenza.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -281,16 +262,18 @@
             "Hongsong Feng"
           ],
           "openalex": {
-            "found": false,
-            "citations": 0,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7211970805",
+            "citations": 1,
             "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Local+sheaf+spectral+analysis+of+protein-ligand+binding+energies&per-page=1&mailto=r.pagano392%40gmail.com"
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di descrittori basati sul Laplaciano a fascio locale persistente per la predizione accurata dell'affinità di legame proteina-ligando.",
+            "one_line_summary_it": "Sviluppo del Laplaciano a fascio locale persistente (PLSL) per modellare l'energia di legame proteina-ligando, ottenendo alte correlazioni sui benchmark PDBbind.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -349,7 +332,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio dimostra formalmente che l'aggiunta di conoscenza di dominio ai modelli linguistici proteici dipende fortemente dalla provenienza dei dati e dalle capacità dell'encoder.",
+            "one_line_summary_it": "Il lavoro analizza rigorosamente l'aggiunta di conoscenza di dominio ai modelli linguistici proteici, dimostrando che i vantaggi dipendono strettamente dalla provenienza dei dati e dalle capacità dell'encoder.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -363,16 +346,20 @@
             "Kshitiz Regmi"
           ],
           "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Evaluating+Antimicrobial+Resistance+Prediction+Across+Bacterial+Pathogens+and+Unseen+Lineages&per-page=1&mailto=r.pagano392%40gmail.com"
+            "found": true,
+            "openalex_id": "https://openalex.org/W2899068429",
+            "citations": 424,
+            "institutions": [
+              "Emory University"
+            ],
+            "work_type": "review",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra che la separazione dei dati basata sulle linee genetiche riduce il sovrastimato delle performance predittive nella resistenza antimicrobica.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Lo studio dimostra che lo splitting dei dati basato sul lignaggio riduce l'overfitting nella previsione della resistenza antimicrobica nei batteri.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -390,17 +377,23 @@
             "Susu M. Zughaier"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254218512",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=BG-AGT%3A+Natural+Language+Driven+Agentic+Orchestration+for+End+to+End+Bacterial+Comparative+Genomics&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "Qatar University",
+              "University of Regina",
+              "University of Nottingham"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "BG-AGT introduce un sistema agentico guidato da linguaggio naturale per l'orchestrazione deterministica di pipeline consolidate di genomica batterica.",
-            "has_formal_proof_or_repo": true,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Presentazione di BG-AGT, un agente basato su linguaggio naturale per l'orchestrazione deterministica di pipeline di genomica batterica.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         }
@@ -481,7 +474,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostrato un laser quantistico su chip ancorato ad atomi di cesio tramite una microcella MEMS, ottenendo una stabilità di frequenza record.",
+            "one_line_summary_it": "Dimostrato un laser a chip quantisticamente ancorato tramite microcella MEMS al cesio, che raggiunge una stabilità di frequenza record per la sensoristica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -510,8 +503,8 @@
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppata un'equazione master quantistica al quarto ordine basata su espansione di Padé per simulare la decoerenza di spin molecolari accoppiati a migliaia di modi vibrazionali.",
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Presentazione di un'equazione master quantistica al quarto ordine per la simulazione ab initio della rilassatezza e decoerenza di spin molecolari accoppiati a modalità vibrazionali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -544,7 +537,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di OmniRAN, una rete neurale avversaria basata sul reweighting per l'unfolding a fase interamente nello spazio delle fasi in fisica delle particelle.",
+            "one_line_summary_it": "Presentazione di OmniRAN, una rete avversaria di ripescaggio per l'unfolding a spazio delle fasi completo nella fisica delle particelle.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -573,7 +566,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Ottimizzazione bayesiana basata su simulazioni fisiche per migliorare l'efficienza di diffrazione e la soglia di danno laser nei reticoli di compressione ibridi.",
+            "one_line_summary_it": "Ottimizzazione basata su machine learning di reticoli di compressione ibridi per laser ultraveloci ad alta potenza, migliorando LIDT e larghezza di banda.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -602,7 +595,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra che la presunta scala KPZ nei condensati di polaritoni può essere spiegata da un modello gaussiano spaziotemporale standard attraverso opportune soglie.",
+            "one_line_summary_it": "Lo studio dimostra che il presunto comportamento di scala KPZ nei condensati di polaritoni è spiegabile da un modello gaussiano spaziotemporale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -628,9 +621,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 72,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Viene introdotto OcMAE, un framework self-supervised basato su Masked Autoencoders per migliorare le predizioni biogeochimiche oceaniche da dati satellitari.",
+            "one_line_summary_it": "Viene introdotto OcMAE, un framework self-supervised basato su Masked Autoencoders per migliorare le previsioni biogeochimiche oceaniche tramite dati satellitari.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -710,7 +703,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 95,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Definizione rigorosa dei confini di complessità per la dinamica quantistica in tempo reale, con tutte le dimostrazioni verificate in Lean 4.",
+            "one_line_summary_it": "Definizione rigorosa dei confini di complessità per la dinamica quantistica in tempo reale, con tutti i teoremi verificati in Lean 4.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -743,7 +736,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "La simulazione a nuclei coerenti (CCS) permette di simulare efficientemente l'annealing quantistico su laptop superando le prestazioni dei processori quantistici attuali.",
+            "one_line_summary_it": "Sviluppato un metodo di simulazione classica per il quantum annealing tramite nuclei coerenti, capace di superare le prestazioni hardware su laptop.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -805,7 +798,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Applicazione di ottimizzazione bayesiana e simulazioni elettromagnetiche per superare il compromesso tra efficienza di diffrazione e resistenza al danno laser nei reticoli ibridi.",
+            "one_line_summary_it": "Ottimizzazione basata su machine learning di reticoli di compressione ibridi, migliorando la soglia di danno laser e la larghezza di banda spettrale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -837,7 +830,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Studio analitico, numerico e sperimentale sulle forme di equilibrio e le proprietà energetiche di gocce su fibre debolmente curve.",
+            "one_line_summary_it": "Studio analitico, numerico e sperimentale della forma di equilibrio e dell'energetica di gocce su fibre debolmente curve, validato tramite finite-element simulations.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -918,7 +911,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "SegScale riformula la segmentazione di immagini mediche come predizione autoregressiva di token, unificandola nei modelli di visione-linguaggio su larga scala.",
+            "one_line_summary_it": "SegScale modella la segmentazione di immagini mediche come predizione di token successivi, unificando visione e linguaggio su larga scala.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -953,8 +946,39 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il modello RPG fonde dati MRI e istopatologici per migliorare la predizione dello stato molecolare e della sopravvivenza nei glioma.",
+            "one_line_summary_it": "Il modello RPG fonde immagini RM e istopatologiche per migliorare significativamente la predizione dello stato molecolare e della sopravvivenza nei gliomi.",
             "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.38935v1",
+          "title": "Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography",
+          "url": "https://arxiv.org/abs/2612.38935v1",
+          "published": "2026-12-23T11:58:44Z",
+          "authors": [
+            "Kangyang Cao",
+            "Rebecca Sin Tung Li",
+            "Kang Zhou",
+            "Yuhao Huang",
+            "Xue Li"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7128369784",
+            "citations": 2,
+            "institutions": [
+              "University of Oxford"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Il framework MSTA-Mamba migliora significativamente il rilevamento dei fotogrammi cardiaci ED ed ES nell'ecocardiografia combinando Mambavision e allineamento spaziotemporale.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -984,7 +1008,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Uno studio controllato dimostra che il condizionamento della maschera nelle lesioni dermoscopiche non offre vantaggi reali fuori dalla distribuzione, evidenziando il ruolo critico della pipeline dei dati.",
+            "one_line_summary_it": "Uno studio controllato su dodici configurazioni dimostra che il condizionamento della maschera nelle lesioni dermoscopiche non offre vantaggi reali e che la scelta della pipeline dati determina l'effetto architetturale.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -1013,38 +1037,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "MEPVA genera episodi pseudo-video da immagini statiche singole per migliorare la generalizzazione della segmentazione endoscopica dei polipi senza costi di inferenza aggiuntivi.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.38935v1",
-          "title": "Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography",
-          "url": "https://arxiv.org/abs/2612.38935v1",
-          "published": "2026-12-23T11:58:44Z",
-          "authors": [
-            "Kangyang Cao",
-            "Rebecca Sin Tung Li",
-            "Kang Zhou",
-            "Yuhao Huang",
-            "Xue Li"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7128369784",
-            "citations": 2,
-            "institutions": [
-              "University of Oxford"
-            ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il framework MSTA-Mamba migliora significativamente il rilevamento dei fotogrammi ED ed ES nell'ecocardiografia sfruttando segnali spaziali multi-scala e dipendenze temporali a lungo termine.",
+            "one_line_summary_it": "MEPVA genera pseudo-video con mascheramento coerente da una singola immagine endoscopica statica, migliorando notevolmente la segmentazione di polipi in condizioni di movimento e sfocatura.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -1077,7 +1070,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Proposta di obiettivi spaziali ausiliari basati su maschere di riferimento per migliorare la segmentazione 3D dell'ippocampo con budget di training limitati.",
+            "one_line_summary_it": "Proposta di supervisione spaziale basata su maschere di riferimento per migliorare la segmentazione 3D dell'ippocampo con budget di training ridotti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
