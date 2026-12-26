@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-25T22:38:07.911838+00:00",
+  "generated_at_utc": "2026-12-26T12:41:37.808008+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -21,12 +21,12 @@
         "scanned_recent": 6,
         "validated_recent": 5,
         "discarded_noise": 1,
-        "baseline_monthly_avg": 43.38
+        "baseline_monthly_avg": 43.54
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 150
+          "validated_milestones": 151
         },
         {
           "quarter": "Q2 2025",
@@ -50,11 +50,11 @@
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 243
+          "validated_milestones": 245
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 258
+          "validated_milestones": 265
         }
       ],
       "highlights": [
@@ -68,9 +68,11 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7130572476",
-            "citations": 3,
-            "institutions": [],
+            "openalex_id": "https://openalex.org/W7254605432",
+            "citations": 0,
+            "institutions": [
+              "University of Copenhagen"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -78,7 +80,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 95,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Risoluzione negativa delle congetture di Calabi per le ipersuperfici minimali in ogni dimensione n >= 3, con formalizzazione in Lean.",
+            "one_line_summary_it": "Risoluzione delle congetture di Calabi per le ipersuperfici tramite costruzioni geometriche formalizzate in Lean.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -93,7 +95,7 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7252998144",
+            "openalex_id": "https://openalex.org/W7254525857",
             "citations": 0,
             "institutions": [],
             "work_type": "preprint",
@@ -103,7 +105,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrato tramite assistente di prova Lean che i gruppi finiti non possiedono tori di automorfismo periodici non triviali, risolvendo un problema di Simon Thomas.",
+            "one_line_summary_it": "Utilizzando un sistema di agenti IA, è stato dimostrato in Lean che i gruppi finiti non ammettono tori di automorfismi periodici non triviali.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -121,19 +123,20 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2063705126",
-            "citations": 116,
+            "openalex_id": "https://openalex.org/W7254579222",
+            "citations": 0,
             "institutions": [
-              "University of Southern California"
+              "National Research University Higher School of Economics",
+              "ITMO University"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 90,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione di un limite superiore lineare nella congettura di Paz per le matrici, con verifica formale completa in Lean 4.",
+            "one_line_summary_it": "Dimostrazione di un limite superiore lineare nella congettura di Paz per le matrici, con verifica formale in Lean 4.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -150,21 +153,20 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4404570823",
-            "citations": 18,
+            "openalex_id": "https://openalex.org/W7254716808",
+            "citations": 0,
             "institutions": [
-              "Yale University",
-              "Centre de Recherche en Économie et Statistique",
-              "ENSAE Paris"
+              "University of Edinburgh",
+              "Carnegie Mellon University"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Caratterizzazione esatta del limite per N tendente a infinito della costante di Sobolev logaritmica per misure di Gibbs a campo medio, risolvendo una congettura aperta.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Risoluzione definitiva della congettura sul limite di campo medio della costante di log-Sobolev per misure di Gibbs.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -181,11 +183,13 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7163192669",
+            "openalex_id": "https://openalex.org/W7254493768",
             "citations": 0,
             "institutions": [
-              "Duquesne University",
-              "University of Pittsburgh"
+              "University of Waterloo",
+              "University of Oregon",
+              "Perimeter Institute",
+              "University of Ottawa"
             ],
             "work_type": "preprint",
             "is_oa": true
@@ -194,7 +198,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro dimostra la congettura di Kleshchev--Martin per le algebre KLR ciclotomiche di tipo A affine utilizzando funzioni generatrici di bolle nella 2-categoria di Kac--Moody.",
+            "one_line_summary_it": "Dimostrazione della congettura di Kleshchev-Martin per le algebre KLR ciclotomiche di tipo A affine utilizzando funzioni generatrici di bolle.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -215,7 +219,7 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 260.33
+        "baseline_monthly_avg": 260.92
       },
       "retrospective_24m": [
         {
@@ -224,7 +228,7 @@
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 999
+          "validated_milestones": 1000
         },
         {
           "quarter": "Q3 2025",
@@ -232,23 +236,23 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 1171
+          "validated_milestones": 1175
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 1388
+          "validated_milestones": 1390
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1034
+          "validated_milestones": 1035
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 673
+          "validated_milestones": 678
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 128
+          "validated_milestones": 129
         }
       ],
       "highlights": [
@@ -274,7 +278,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il metodo ENRL usa controlli negativi endogeni per rimuovere i bias di coorte nei singoli cell atlas clinici, riducendo drasticamente i falsi positivi.",
+            "one_line_summary_it": "Il metodo ENRL usa controlli negativi endogeni per eliminare il bias da controlli mancanti negli atlanti cellulari umani, riducendo i falsi positivi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -303,7 +307,40 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Beezy è un'architettura ibrida per lo storage in DNA che recupera l'ordine dei filamenti riducendo drasticamente i nucleotide necessari rispetto all'indicizzazione esplicita.",
+            "one_line_summary_it": "Presentazione di Beezy, un'architettura ibrida per lo storage in DNA che recupera l'ordine dei filamenti riducendo drasticamente i nucleotide necessari rispetto all'indicizzazione esplicita.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.41242v1",
+          "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
+          "url": "https://arxiv.org/abs/2612.41242v1",
+          "published": "2026-12-24T16:46:26Z",
+          "authors": [
+            "Ritesh Yadav",
+            "Nayeem Uddin Mohammed",
+            "David Koslicki",
+            "Serghei Mangul",
+            "Alex Zelikovsky"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254425892",
+            "citations": 0,
+            "institutions": [
+              "Georgia State University",
+              "Jagiellonian University",
+              "Pennsylvania State University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Metalign-on-Steroids accelera significativamente la profilazione metagenomica e la costruzione del database parallelizzando i colli di bottiglia e ottimizzando la gestione della memoria.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -319,19 +356,20 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4409019364",
-            "citations": 8,
+            "openalex_id": "https://openalex.org/W7254477081",
+            "citations": 0,
             "institutions": [
-              "Kyoto University Institute for Chemical Research"
+              "Kyoto University Institute for Chemical Research",
+              "Chuo University"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un'analisi metabolomica a singola delezione mostra che, sebbene le previsioni forti di crescita accoppiata non siano soddisfatte, la coerenza direzionale dei metaboliti è confermata.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Un'analisi metabolomica a singola delezione su larga scala dimostra che i dati additivi non riproducono l'accumulo previsto del target, pur mostrando coerenza metabolica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -361,7 +399,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un metodo di supervisione debole basato su deconvoluzione trascrittomica spaziale per stimare proporzioni cellulari da immagini istologiche senza annotazioni manuali.",
+            "one_line_summary_it": "Un metodo di supervisione debole basato su deconvoluzione trascrittomica spaziale per stimare le proporzioni cellulari da immagini H&E senza annotazioni.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -392,42 +430,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro sviluppa un modello stocastico per la catalisi dinamica, dimostrando un compromesso velocità-energia opposto al proofreading cinetico.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.41242v1",
-          "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
-          "url": "https://arxiv.org/abs/2612.41242v1",
-          "published": "2026-12-24T16:46:26Z",
-          "authors": [
-            "Ritesh Yadav",
-            "Nayeem Uddin Mohammed",
-            "David Koslicki",
-            "Serghei Mangul",
-            "Alex Zelikovsky"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4393274970",
-            "citations": 6,
-            "institutions": [
-              "Chandra Shekhar Azad University of Agriculture and Technology",
-              "University of Agricultural Sciences, Dharwad",
-              "Central Tuber Crops Research Institute",
-              "Indian Council of Agricultural Research",
-              "Indian Institute of Horticultural Research"
-            ],
-            "work_type": "review",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 65,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentiamo Metalign-on-Steroids, un framework parallelo per il profiling metagenomico che riduce significativamente i tempi di computazione e l'uso di memoria.",
+            "one_line_summary_it": "Il lavoro dimostra teoricamente che la catalisi dinamica stocastica aumenta il turnover consumando energia, operando in modo opposto al proofreading cinetico.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -446,18 +449,18 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
+        "validated_recent": 6,
+        "discarded_noise": 0,
         "baseline_monthly_avg": 177.08
       },
       "retrospective_24m": [
         {
           "quarter": "Q1 2025",
-          "validated_milestones": 693
+          "validated_milestones": 692
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 586
+          "validated_milestones": 584
         },
         {
           "quarter": "Q3 2025",
@@ -469,19 +472,19 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 840
+          "validated_milestones": 842
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 703
+          "validated_milestones": 702
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 536
+          "validated_milestones": 537
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 290
+          "validated_milestones": 288
         }
       ],
       "highlights": [
@@ -497,20 +500,83 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4416948017",
-            "citations": 22,
+            "openalex_id": "https://openalex.org/W7254425982",
+            "citations": 0,
             "institutions": [
-              "Shandong Xiehe University",
-              "Shandong University"
+              "Skolkovo Institute of Science and Technology",
+              "Chinese Academy of Sciences",
+              "Xinjiang Technical Institute of Physics & Chemistry"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Utilizzo di modelli di grafi atomici e calcoli da primi principi per scoprire e validare 23 nuovi materiali ottici non lineari.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Utilizzo di modelli di grafi neurali ensemble e calcoli ab initio per scoprire e validare nuovi materiali ottici non lineari del secondo ordine.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.41224v1",
+          "title": "Classical and quantum feature maps as implicit integrators for non-global logarithms",
+          "url": "https://arxiv.org/abs/2612.41224v1",
+          "published": "2026-12-24T16:35:59Z",
+          "authors": [
+            "Tariq Mahmooda",
+            "Aftab Ahmadb",
+            "Alfredo Raya",
+            "HassabAlla M. A. Mahmoud"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254510130",
+            "citations": 0,
+            "institutions": [
+              "Universidad Michoacana de San Nicolás de Hidalgo",
+              "Universidad del Bío-Bío",
+              "King Khalid University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Dimostriamo che le feature map classiche e quantistiche agiscono come integratori impliciti di Runge-Kutta, migliorando la precisione nella risommazione dei logaritmi non globali.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.40956v1",
+          "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
+          "url": "https://arxiv.org/abs/2612.40956v1",
+          "published": "2026-12-24T13:14:48Z",
+          "authors": [
+            "Yue Yang",
+            "Hsuan-Hao Hsu",
+            "Shiang-Tai Lin"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254656514",
+            "citations": 0,
+            "institutions": [
+              "National Taiwan University",
+              "Max Planck Institute for Polymer Research"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Presentazione di CosMACE, una rete neurale equivariante che accelera i calcoli di solvazione di tipo DFT per molecole e proteine con precisione comparabile.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -528,20 +594,17 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2342982958",
-            "citations": 1166,
-            "institutions": [
-              "University of Oxford",
-              "Carl von Ossietzky Universität Oldenburg"
-            ],
-            "work_type": "review",
+            "openalex_id": "https://openalex.org/W7254617938",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio dimostra che la sensibilità quantistica della criptocroma 4a è probabilmente insufficiente per spiegare la magnetorecezione notturna negli uccelli migratori.",
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Simulazioni e calcoli dimostrano che il criptocromo 4a retinico assorbe troppa poca luce per spiegare la magnetoricezione notturna negli uccelli migratori.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -556,56 +619,20 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W1853291804",
-            "citations": 1208,
+            "openalex_id": "https://openalex.org/W7254565798",
+            "citations": 0,
             "institutions": [
-              "University of Oxford",
-              "National University of Ireland, Maynooth",
-              "Massachusetts Institute of Technology",
-              "Purdue University West Lafayette"
+              "University of Bayreuth"
             ],
             "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Viene presentata una trattazione unificata della differenziazione automatica nella teoria del funzionale di densità classica per flussi di lavoro numerici efficienti.",
+            "one_line_summary_it": "Viene presentata una trattazione unificata della differenziazione automatica nella teoria del funzionale della densità classica, supportata da tutorial di programmazione.",
             "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.40956v1",
-          "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
-          "url": "https://arxiv.org/abs/2612.40956v1",
-          "published": "2026-12-24T13:14:48Z",
-          "authors": [
-            "Yue Yang",
-            "Hsuan-Hao Hsu",
-            "Shiang-Tai Lin"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7221562602",
-            "citations": 1,
-            "institutions": [
-              "University of Luxembourg",
-              "AstraZeneca (Sweden)",
-              "Janssen (Belgium)",
-              "Chalmers University of Technology",
-              "University of Gothenburg"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di CosMACE, una rete neurale equivariante per calcoli di solvatazione a livello DFT su molecole e proteine con accelerazione significativa.",
-            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -619,17 +646,19 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7254354833",
+            "openalex_id": "https://openalex.org/W7254680714",
             "citations": 0,
-            "institutions": [],
-            "work_type": "book",
+            "institutions": [
+              "Ludwig-Maximilians-Universität München"
+            ],
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra analiticamente e numericamente che la superradianza ideale di Dicke genera entanglement a coppie e squeezing dello spin da preparazioni coerenti.",
+            "one_line_summary_it": "Lo studio dimostra analiticamente e numericamente che il decadimento superradiante di Dicke genera entanglement a coppie e squeezing dello spin trasverso da stati coerenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -650,7 +679,7 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 41.42
+        "baseline_monthly_avg": 41.5
       },
       "retrospective_24m": [
         {
@@ -667,7 +696,7 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 163
+          "validated_milestones": 164
         },
         {
           "quarter": "Q1 2026",
@@ -679,7 +708,7 @@
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 136
+          "validated_milestones": 137
         },
         {
           "quarter": "Q4 2026",
@@ -699,55 +728,21 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4417261711",
-            "citations": 91,
+            "openalex_id": "https://openalex.org/W7254694479",
+            "citations": 0,
             "institutions": [
-              "IBM Research - Thomas J. Watson Research Center",
-              "Rutgers, The State University of New Jersey",
-              "Massachusetts Institute of Technology"
-            ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 92,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppata una classificazione geometrica e topologica delle porte logiche non-Clifford trasversali nei codici qLDPC, generando l'intera gerarchia di Clifford diagonale.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.41417v1",
-          "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
-          "url": "https://arxiv.org/abs/2612.41417v1",
-          "published": "2026-12-24T18:50:37Z",
-          "authors": [
-            "Fang Xie",
-            "Yuan Fang",
-            "Michael Arshawsky",
-            "Nicolas Pardave",
-            "Xiangyi Meng"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W4296402736",
-            "citations": 109,
-            "institutions": [
-              "Stanford University",
-              "The University of Sydney",
-              "University of Cologne",
-              "Freie Universität Berlin"
+              "King's College London",
+              "The University of Tokyo",
+              "IBM Research - Thomas J. Watson Research Center"
             ],
             "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Derivazione di un limite inferiore rigoroso per l'informazione di Fisher quantistica nei sistemi con simmetria continua rotta, utile per caratterizzare l'entanglement multipartitico.",
+            "impact_score": 92,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Il lavoro sviluppa una classificazione topologica delle porte logiche trasversali nei codici qLDPC, generando l'intera gerarchia di Clifford diagonale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -763,20 +758,23 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2894639814",
-            "citations": 107,
+            "openalex_id": "https://openalex.org/W7254602356",
+            "citations": 0,
             "institutions": [
-              "Kyoto University",
-              "Yukawa Institute for Theoretical Physics"
+              "Centre National de la Recherche Scientifique",
+              "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+              "CEA Paris-Saclay - Etablissement de Saclay",
+              "CEA Paris-Saclay",
+              "Institut de Physique Théorique"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Identificate cinque nuove teorie di campo conforme bidimensionali irrazionali tramite bootstrap al bordo guidato dall'intelligenza artificiale e reti di tensori.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Identificate cinque nuove teorie CFT bidimensionali irrazionali tramite bootstrap al bordo assistito da intelligenza artificiale e validazione con reti di tensori.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -795,19 +793,54 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W1991267575",
-            "citations": 6,
+            "openalex_id": "https://openalex.org/W7254724153",
+            "citations": 0,
             "institutions": [
-              "Iwate University"
+              "The University of Tokyo",
+              "University of Science and Technology of China",
+              "Peking University",
+              "Hefei National Center for Physical Sciences at Nanoscale"
             ],
-            "work_type": "article",
-            "is_oa": false
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Un nuovo meccanismo di raffreddamento attivo autonomo guidato da forze non lineari in bagni attivi, capace di mantenere una sonda sotto la temperatura del solvente senza feedback.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.41417v1",
+          "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+          "url": "https://arxiv.org/abs/2612.41417v1",
+          "published": "2026-12-24T18:50:37Z",
+          "authors": [
+            "Fang Xie",
+            "Yuan Fang",
+            "Michael Arshawsky",
+            "Nicolas Pardave",
+            "Xiangyi Meng"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254616361",
+            "citations": 0,
+            "institutions": [
+              "Rice University",
+              "Rensselaer Polytechnic Institute"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrazione teorica e analitica che le forze non lineari in un bagno attivo possono generare un raffreddamento attivo autonomo, violando l'intuizione termodinamica lineare.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Derivazione di un limite inferiore rigoroso per l'informazione di Fisher quantistica correlata alla rottura di simmetria continua nei sistemi a molti corpi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -823,9 +856,12 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7134923358",
-            "citations": 3,
-            "institutions": [],
+            "openalex_id": "https://openalex.org/W7254713149",
+            "citations": 0,
+            "institutions": [
+              "University of Cambridge",
+              "Ghent University"
+            ],
             "work_type": "preprint",
             "is_oa": true
           },
@@ -833,7 +869,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro introduce operatori di prodotto di matrici per stabilire relazioni di dualità tra circuiti stocastici guidati fuori dall'equilibrio e sistemi all'equilibrio.",
+            "one_line_summary_it": "Il lavoro introduce gli intertwiner MPO per circuiti stocastici, stabilendo dualità tra dinamiche di non-equilibrio ed equilibrio con dimensione di legame polinomiale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -850,19 +886,19 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7148684824",
-            "citations": 20,
+            "openalex_id": "https://openalex.org/W7254511711",
+            "citations": 0,
             "institutions": [
-              "Université de Bretagne Sud"
+              "University of Massachusetts Amherst"
             ],
-            "work_type": "dissertation",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Nuovo metodo reo-ottico che combina imaging a trasmissione e misurazione simultanea dello stress meccanico per analizzare fluidi complessi.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Nuovo metodo reo-ottico per l'analisi simultanea e omogenea della struttura e della risposta tensoriale nei fluidi complessi ad alto tasso di deformazione.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -883,7 +919,7 @@
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 522.96
+        "baseline_monthly_avg": 524.08
       },
       "retrospective_24m": [
         {
@@ -892,7 +928,7 @@
         },
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 2183
+          "validated_milestones": 2184
         },
         {
           "quarter": "Q3 2025",
@@ -900,23 +936,23 @@
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 2610
+          "validated_milestones": 2615
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 2535
+          "validated_milestones": 2543
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1741
+          "validated_milestones": 1746
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 881
+          "validated_milestones": 889
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 211
+          "validated_milestones": 212
         }
       ],
       "highlights": [
@@ -934,19 +970,23 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2081832924",
-            "citations": 6,
+            "openalex_id": "https://openalex.org/W7254620771",
+            "citations": 0,
             "institutions": [
-              "Childrens Liver Disease Foundation"
+              "Jagiellonian University",
+              "Johns Hopkins University",
+              "Harvard University",
+              "Massachusetts General Hospital",
+              "Northwestern University"
             ],
-            "work_type": "article",
-            "is_oa": false
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 88,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Disease Foundation è un modello visivo-linguistico 3D per immagini mediche addestrato tramite supervisione testuale per la localizzazione fine delle patologie in TAC.",
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Un modello di fondazione per immagini mediche 3D che apprende la segmentazione e localizzazione fine delle patologie direttamente dai referti senza maschere manuali.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -965,23 +1005,47 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W3046581697",
-            "citations": 1454,
+            "openalex_id": "https://openalex.org/W7254433287",
+            "citations": 0,
             "institutions": [
-              "University of Manchester",
-              "Henry Royce Institute",
-              "Purdue University West Lafayette",
-              "University of Padua",
-              "Utrecht University"
+              "TUM Klinikum Rechts der Isar",
+              "TUM Klinikum",
+              "Technical University of Munich",
+              "Munich Center for Machine Learning"
             ],
-            "work_type": "review",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 88,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppo di CT-JEM, un approccio di apprendimento multi-vista basato sulla fisica di acquisizione per encoder 3D CT, che migliora significativamente la rilevazione di lesioni focali.",
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Il metodo CT-JEM migliora l'apprendimento auto-supervisionato in TC 3D usando viste definite dalla fisica di scansione e allineamento a livello di token.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.41059v1",
+          "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+          "url": "https://arxiv.org/abs/2612.41059v1",
+          "published": "2026-12-24T14:33:48Z",
+          "authors": [
+            "Ritvij Sharma"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254538331",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Un nuovo test diagnostico separa i costi di rimozione dei bias demografici nei modelli medici, dimostrando che il trade-off con la biologia è quasi inesistente.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -999,42 +1063,15 @@
             "Weijia Li"
           ],
           "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 88,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Mobius è un framework bidirezionale che integra Large Vision-Language Models e SAM per sistemi medici affidabili, riducendo le allucinazioni e introducendo nuovi dataset e benchmark.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.40846v1",
-          "title": "Depth beats Breadth: Rethinking Data Curation for SSL",
-          "url": "https://arxiv.org/abs/2612.40846v1",
-          "published": "2026-12-24T11:52:52Z",
-          "authors": [
-            "Nick Lechtenboerger",
-            "Peter Hirsch",
-            "Lisa Mais",
-            "Dagmar Kainmueller"
-          ],
-          "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W4417258274",
-            "citations": 63,
+            "openalex_id": "https://openalex.org/W7254552416",
+            "citations": 0,
             "institutions": [
-              "Radboud University Medical Center",
-              "The Netherlands Cancer Institute",
-              "Delft University of Technology",
-              "University of Amsterdam",
-              "Oncode Institute"
+              "Nanjing University",
+              "Agency for Science, Technology and Research",
+              "Institute of High Performance Computing",
+              "Yangzhou University",
+              "The First People’s Hospital of Lianyungang"
             ],
             "work_type": "preprint",
             "is_oa": true
@@ -1042,35 +1079,8 @@
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Nel self-supervised learning, focalizzarsi su pochi concetti con campioni densi ('depth beats breadth') migliora generalizzazione e prestazioni downstream rispetto alla copertura ampia.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.41059v1",
-          "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
-          "url": "https://arxiv.org/abs/2612.41059v1",
-          "published": "2026-12-24T14:33:48Z",
-          "authors": [
-            "Ritvij Sharma"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7115033469",
-            "citations": 0,
-            "institutions": [
-              "McGill University"
-            ],
-            "work_type": "dissertation",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo test diagnostico separa i costi biologici dai bias demografici nei modelli di visione medica, dimostrando che il vero costo di de-bias è quasi nullo.",
+            "one_line_summary_it": "Mobius introduce un framework bidirezionale che collega LVLM e SAM per ridurre le allucinazioni mediche e migliorare la segmentazione visiva basata su testo.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1100,9 +1110,39 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio dimostra che l'aggregazione di dataset multipli nella diagnostica medica tramite foundation models induce comportamenti di tipo shortcut legati alle specificità dei singoli dataset.",
+            "one_line_summary_it": "Lo studio dimostra che l'aggregazione di dataset eterogenei nei foundation model per imaging medico induce comportamenti simili a scorciatoie, intrappolando i segnali clinici in sottospazi legati al dataset.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.40846v1",
+          "title": "Depth beats Breadth: Rethinking Data Curation for SSL",
+          "url": "https://arxiv.org/abs/2612.40846v1",
+          "published": "2026-12-24T11:52:52Z",
+          "authors": [
+            "Nick Lechtenboerger",
+            "Peter Hirsch",
+            "Lisa Mais",
+            "Dagmar Kainmueller"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254517234",
+            "citations": 0,
+            "institutions": [
+              "Max Delbrück Center"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Nel self-supervised learning, focalizzarsi su pochi concetti con campioni densi batte la diversità superficiale a parità di budget di immagini.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
