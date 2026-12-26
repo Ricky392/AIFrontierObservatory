@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-26T12:41:37.808008+00:00",
+  "generated_at_utc": "2026-12-26T21:34:19.063920+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -80,7 +80,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 95,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Risoluzione delle congetture di Calabi per le ipersuperfici tramite costruzioni geometriche formalizzate in Lean.",
+            "one_line_summary_it": "Risoluzione delle congetture di Calabi per le ipersuperfici in dimensione superiore, con supporto di IA e formalizzazione in Lean.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -105,7 +105,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Utilizzando un sistema di agenti IA, è stato dimostrato in Lean che i gruppi finiti non ammettono tori di automorfismi periodici non triviali.",
+            "one_line_summary_it": "Dimostrazione tramite intelligenza artificiale e verifica formale in Lean che i gruppi finiti non ammettono tori di automorfismi periodici non banali.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -166,7 +166,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Risoluzione definitiva della congettura sul limite di campo medio della costante di log-Sobolev per misure di Gibbs.",
+            "one_line_summary_it": "Risoluzione matematica di una congettura fondamentale sul limite di campo medio della costante log-Sobolev per misure di Gibbs.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -198,7 +198,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostrazione della congettura di Kleshchev-Martin per le algebre KLR ciclotomiche di tipo A affine utilizzando funzioni generatrici di bolle.",
+            "one_line_summary_it": "Dimostrazione della congettura di Kleshchev-Martin per le algebre KLR ciclotomiche di tipo affine A utilizzando funzioni generatrici a bolle.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -278,7 +278,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il metodo ENRL usa controlli negativi endogeni per eliminare il bias da controlli mancanti negli atlanti cellulari umani, riducendo i falsi positivi.",
+            "one_line_summary_it": "Introduzione di ENRL, un metodo che usa cellule di controllo negative endogene per eliminare i bias da coorte nei singoli atlanti cellulari umani.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -307,7 +307,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di Beezy, un'architettura ibrida per lo storage in DNA che recupera l'ordine dei filamenti riducendo drasticamente i nucleotide necessari rispetto all'indicizzazione esplicita.",
+            "one_line_summary_it": "Presentazione di Beezy, un'architettura ibrida per lo storage in DNA che riduce significativamente la necessità di indici per il recupero dell'ordine dei filamenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -340,7 +340,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Metalign-on-Steroids accelera significativamente la profilazione metagenomica e la costruzione del database parallelizzando i colli di bottiglia e ottimizzando la gestione della memoria.",
+            "one_line_summary_it": "Metalign-on-Steroids accelera significativamente la costruzione del database metagenomico e la profilazione tassonomica tramite parallelizzazione e gestione ottimizzata della memoria RAM.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -369,7 +369,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un'analisi metabolomica a singola delezione su larga scala dimostra che i dati additivi non riproducono l'accumulo previsto del target, pur mostrando coerenza metabolica.",
+            "one_line_summary_it": "Un'analisi metabolomica a singola delezione mostra che, pur non validando direttamente l'accumulo dei target previsti, i ceppi mutati presentano una forte coerenza sistemica nei profili metabolici.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -399,7 +399,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un metodo di supervisione debole basato su deconvoluzione trascrittomica spaziale per stimare le proporzioni cellulari da immagini H&E senza annotazioni.",
+            "one_line_summary_it": "Un nuovo metodo di supervisione debole basato sulla deconvoluzione trascrittomica permette di stimare la composizione cellulare in immagini istologiche H&E senza annotazioni.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -430,7 +430,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro dimostra teoricamente che la catalisi dinamica stocastica aumenta il turnover consumando energia, operando in modo opposto al proofreading cinetico.",
+            "one_line_summary_it": "Il lavoro sviluppa un modello stocastico per la catalisi dinamica guidata da transizioni conformazionali casuali, evidenziando un compromesso velocità-energia opposto al proofreading cinetico.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -489,6 +489,36 @@
       ],
       "highlights": [
         {
+          "id": "2612.40956v1",
+          "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
+          "url": "https://arxiv.org/abs/2612.40956v1",
+          "published": "2026-12-24T13:14:48Z",
+          "authors": [
+            "Yue Yang",
+            "Hsuan-Hao Hsu",
+            "Shiang-Tai Lin"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254656514",
+            "citations": 0,
+            "institutions": [
+              "National Taiwan University",
+              "Max Planck Institute for Polymer Research"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 88,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Presentazione di CosMACE, una rete neurale equivariante che accelera i modelli di solvatazione quantomeccanica per molecole e proteine di grandi dimensioni.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
           "id": "2612.41232v1",
           "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
           "url": "https://arxiv.org/abs/2612.41232v1",
@@ -514,7 +544,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Utilizzo di modelli di grafi neurali ensemble e calcoli ab initio per scoprire e validare nuovi materiali ottici non lineari del secondo ordine.",
+            "one_line_summary_it": "Utilizzo di modelli di grafi neurali ad ensemble e calcoli ab initio per scoprire e validare nuovi materiali ottici non lineari del secondo ordine.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -546,37 +576,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostriamo che le feature map classiche e quantistiche agiscono come integratori impliciti di Runge-Kutta, migliorando la precisione nella risommazione dei logaritmi non globali.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.40956v1",
-          "title": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
-          "url": "https://arxiv.org/abs/2612.40956v1",
-          "published": "2026-12-24T13:14:48Z",
-          "authors": [
-            "Yue Yang",
-            "Hsuan-Hao Hsu",
-            "Shiang-Tai Lin"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7254656514",
-            "citations": 0,
-            "institutions": [
-              "National Taiwan University",
-              "Max Planck Institute for Polymer Research"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di CosMACE, una rete neurale equivariante che accelera i calcoli di solvazione di tipo DFT per molecole e proteine con precisione comparabile.",
+            "one_line_summary_it": "Dimostriamo che le feature map classiche e quantistiche agiscono come integratori impliciti di Runge-Kutta per i logaritmi non globali, migliorando notevolmente la precisione dei circuiti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -602,9 +602,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Simulazioni e calcoli dimostrano che il criptocromo 4a retinico assorbe troppa poca luce per spiegare la magnetoricezione notturna negli uccelli migratori.",
+            "one_line_summary_it": "Simulazioni e calcoli dimostrano che il criptocromo 4a retinico assorbe troppa poca luce per spiegare la magnetorecezione notturna negli uccelli migratori.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -631,7 +631,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Viene presentata una trattazione unificata della differenziazione automatica nella teoria del funzionale della densità classica, supportata da tutorial di programmazione.",
+            "one_line_summary_it": "Applicazione unificata della differenziazione automatica nella teoria del funzionale della densità classica, supportata da tutorial di programmazione.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -658,7 +658,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra analiticamente e numericamente che il decadimento superradiante di Dicke genera entanglement a coppie e squeezing dello spin trasverso da stati coerenti.",
+            "one_line_summary_it": "Lo studio dimostra analiticamente e numericamente che il decadimento superradiante ideale di Dicke genera entanglement a coppie e squeezing dello spin da stati coerenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -742,39 +742,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro sviluppa una classificazione topologica delle porte logiche trasversali nei codici qLDPC, generando l'intera gerarchia di Clifford diagonale.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.41365v1",
-          "title": "New irrational 2d CFTs from boundary bootstrap",
-          "url": "https://arxiv.org/abs/2612.41365v1",
-          "published": "2026-12-24T18:21:25Z",
-          "authors": [
-            "Dalimil Mazáč",
-            "Zechuan Zheng"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7254602356",
-            "citations": 0,
-            "institutions": [
-              "Centre National de la Recherche Scientifique",
-              "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
-              "CEA Paris-Saclay - Etablissement de Saclay",
-              "CEA Paris-Saclay",
-              "Institut de Physique Théorique"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Identificate cinque nuove teorie CFT bidimensionali irrazionali tramite bootstrap al bordo assistito da intelligenza artificiale e validazione con reti di tensori.",
+            "one_line_summary_it": "Il lavoro classifica le porte logiche non-Clifford trasversali nei codici qLDPC tramite operazioni di coomologia e topologia, generando l'intera gerarchia di Clifford diagonale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -806,9 +774,41 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
+            "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo meccanismo di raffreddamento attivo autonomo guidato da forze non lineari in bagni attivi, capace di mantenere una sonda sotto la temperatura del solvente senza feedback.",
+            "one_line_summary_it": "Dimostrazione teorica e analitica che le forze non lineari permettono il raffreddamento attivo autonomo in un bagno attivo.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.41365v1",
+          "title": "New irrational 2d CFTs from boundary bootstrap",
+          "url": "https://arxiv.org/abs/2612.41365v1",
+          "published": "2026-12-24T18:21:25Z",
+          "authors": [
+            "Dalimil Mazáč",
+            "Zechuan Zheng"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7254602356",
+            "citations": 0,
+            "institutions": [
+              "Centre National de la Recherche Scientifique",
+              "Commissariat à l'Énergie Atomique et aux Énergies Alternatives",
+              "CEA Paris-Saclay - Etablissement de Saclay",
+              "CEA Paris-Saclay",
+              "Institut de Physique Théorique"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Identificate cinque nuove teorie di campo conforme bidimensionali irrazionali tramite bootstrap al contorno assistito da intelligenza artificiale e verificato con reti di tensori.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -840,7 +840,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Derivazione di un limite inferiore rigoroso per l'informazione di Fisher quantistica correlata alla rottura di simmetria continua nei sistemi a molti corpi.",
+            "one_line_summary_it": "Derivazione di un limite inferiore rigoroso per l'informazione di Fisher quantistica legata ai modi di Goldstone in sistemi con simmetria continua rotta.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -869,7 +869,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro introduce gli intertwiner MPO per circuiti stocastici, stabilendo dualità tra dinamiche di non-equilibrio ed equilibrio con dimensione di legame polinomiale.",
+            "one_line_summary_it": "Il lavoro introduce operatori di prodotto di matrici per collegare circuiti stocastici guidati fuori dall'equilibrio a sistemi di equilibrio.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -898,7 +898,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Nuovo metodo reo-ottico per l'analisi simultanea e omogenea della struttura e della risposta tensoriale nei fluidi complessi ad alto tasso di deformazione.",
+            "one_line_summary_it": "Nuovo metodo reo-ottico per l'analisi simultanea e omogenea della struttura a multiscala nei fluidi complessi ad alti tassi di deformazione.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -986,7 +986,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Un modello di fondazione per immagini mediche 3D che apprende la segmentazione e localizzazione fine delle patologie direttamente dai referti senza maschere manuali.",
+            "one_line_summary_it": "Disease Foundation introduce un metodo di pretraining supervisionato da report per la localizzazione fine-grained di patologie in TC 3D.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -1020,32 +1020,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il metodo CT-JEM migliora l'apprendimento auto-supervisionato in TC 3D usando viste definite dalla fisica di scansione e allineamento a livello di token.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.41059v1",
-          "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
-          "url": "https://arxiv.org/abs/2612.41059v1",
-          "published": "2026-12-24T14:33:48Z",
-          "authors": [
-            "Ritvij Sharma"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7254538331",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo test diagnostico separa i costi di rimozione dei bias demografici nei modelli medici, dimostrando che il trade-off con la biologia è quasi inesistente.",
+            "one_line_summary_it": "Presentazione di CT-JEM, un approccio di apprendimento multi-vista basato sulla fisica di acquisizione per rappresentazioni avanzate di TC 3D.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1080,39 +1055,32 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Mobius introduce un framework bidirezionale che collega LVLM e SAM per ridurre le allucinazioni mediche e migliorare la segmentazione visiva basata su testo.",
+            "one_line_summary_it": "Mobius è un framework bidirezionale che unisce Large Vision-Language Models e Segment Anything Models per ridurre le allucinazioni mediche e migliorare la segmentazione.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.40841v1",
-          "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
-          "url": "https://arxiv.org/abs/2612.40841v1",
-          "published": "2026-12-24T11:50:07Z",
+          "id": "2612.41059v1",
+          "title": "Signal or Spurious? The Diagnostic Trade-off of Debiasing Medical Vision Foundation Models",
+          "url": "https://arxiv.org/abs/2612.41059v1",
+          "published": "2026-12-24T14:33:48Z",
           "authors": [
-            "Elodie Germani",
-            "Fatima Zeineddine",
-            "Charbel Mourad",
-            "Shadi Albarqounia"
+            "Ritvij Sharma"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7203971661",
-            "citations": 9,
-            "institutions": [
-              "University of Bonn",
-              "University Hospital Bonn",
-              "Lebanese Hospital Geitaoui-University Medical Center"
-            ],
-            "work_type": "article",
+            "openalex_id": "https://openalex.org/W7254538331",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Lo studio dimostra che l'aggregazione di dataset eterogenei nei foundation model per imaging medico induce comportamenti simili a scorciatoie, intrappolando i segnali clinici in sottospazi legati al dataset.",
+            "impact_score": 78,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Un nuovo test diagnostico separa i costi di rimozione dei bias demografici nei modelli di visione medica, dimostrando che il trade-off con la biologia è minimo.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -1142,7 +1110,39 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Nel self-supervised learning, focalizzarsi su pochi concetti con campioni densi batte la diversità superficiale a parità di budget di immagini.",
+            "one_line_summary_it": "Nel self-supervised learning, focalizzarsi su pochi concetti con campioni densi batte la diversità superficiale, migliorando generalizzazione e performance downstream.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.40841v1",
+          "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
+          "url": "https://arxiv.org/abs/2612.40841v1",
+          "published": "2026-12-24T11:50:07Z",
+          "authors": [
+            "Elodie Germani",
+            "Fatima Zeineddine",
+            "Charbel Mourad",
+            "Shadi Albarqounia"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7203971661",
+            "citations": 9,
+            "institutions": [
+              "University of Bonn",
+              "University Hospital Bonn",
+              "Lebanese Hospital Geitaoui-University Medical Center"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Lo studio dimostra che l'aggregazione di dataset eterogenei in modelli di fondazione per imaging medico induce comportamenti simili a scorciatoie, mascherando i segnali clinici autentici.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
