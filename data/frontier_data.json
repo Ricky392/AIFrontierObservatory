@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-30T13:54:27.812422+00:00",
+  "generated_at_utc": "2026-12-30T23:26:16.701409+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -59,60 +59,6 @@
       ],
       "highlights": [
         {
-          "id": "2612.47175v1",
-          "title": "Full-path overlap for directed polymers in strong disorder",
-          "url": "https://arxiv.org/abs/2612.47175v1",
-          "published": "2026-12-29T18:55:30Z",
-          "authors": [
-            "Zi'an Li",
-            "Rongfeng Sun",
-            "Ran Wei",
-            "Hang Zhang"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7255046680",
-            "citations": 0,
-            "institutions": [],
-            "work_type": "software",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Estensione dei risultati di overlap a percorso pieno all'intera fase di forte disordine per i polimeri diretti con momenti esponenziali finiti.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.47156v1",
-          "title": "PhaseRetrieval: a Lean 4 library",
-          "url": "https://arxiv.org/abs/2612.47156v1",
-          "published": "2026-12-29T18:48:05Z",
-          "authors": [
-            "Steffen Carstensen",
-            "Jesús Illescas-Fiorito"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7161971239",
-            "citations": 8,
-            "institutions": [],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Presentazione di PhaseRetrieval, una libreria in Lean 4 sviluppata tramite autoformalizzazione assistita da LLM per la teoria del recupero di fase.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
           "id": "2612.47149v1",
           "title": "Weak majorization and sharp commutator inequalities for powers of positive operators",
           "url": "https://arxiv.org/abs/2612.47149v1",
@@ -132,7 +78,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro dimostra una congettura di lunga data di Bhatia e Kittaneh sulle disuguaglianze di commutatori per potenze frazionarie di operatori positivi.",
+            "one_line_summary_it": "Dimostrazione della congettura di Bhatia e Kittaneh per potenze frazionarie tramite disuguaglianze di debole maggiorazione per operatori positivi.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -160,7 +106,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrata la completezza esistenziale sui reali e NP-difficoltà per i numeri di incrocio rettilineo e pseudolineare, con nuovi limiti di approssimazione e coordinate.",
+            "one_line_summary_it": "Dimostrata la completezza esistenziale sui reali del crossing number rettilineo massimo e stabiliti nuovi limiti di complessità, approssimazione e coordinate.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -189,7 +135,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro stabilisce limiti inferiori e superiori ottimali per il completamento di matrici tramite campionamento progettato in anticipo.",
+            "one_line_summary_it": "Il lavoro stabilisce limiti ottimali per il campionamento nel completamento di matrici, migliorando le stime precedenti per campionamenti indipendenti e casuali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -218,7 +164,61 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Introduzione delle Contact Neural Networks, dimostrazione del teorema di approssimazione universale per i contatto-morfismi e verifica formale in Lean.",
+            "one_line_summary_it": "Introduzione delle Contact Neural Networks (ContNN) con dimostrazione del teorema di approssimazione universale e verifica formale in Lean.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.47175v1",
+          "title": "Full-path overlap for directed polymers in strong disorder",
+          "url": "https://arxiv.org/abs/2612.47175v1",
+          "published": "2026-12-29T18:55:30Z",
+          "authors": [
+            "Zi'an Li",
+            "Rongfeng Sun",
+            "Ran Wei",
+            "Hang Zhang"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255046680",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "software",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Estensione dei risultati di overlap a percorso completo per polimeri diretti all'intera fase di forte disordine con momenti esponenziali finiti.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.47156v1",
+          "title": "PhaseRetrieval: a Lean 4 library",
+          "url": "https://arxiv.org/abs/2612.47156v1",
+          "published": "2026-12-29T18:48:05Z",
+          "authors": [
+            "Steffen Carstensen",
+            "Jesús Illescas-Fiorito"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7161971239",
+            "citations": 8,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "MACHINE_VERIFIED",
+            "one_line_summary_it": "Presentazione di PhaseRetrieval, una libreria in Lean 4 sviluppata tramite semi-autoformalizzazione per la teoria del recupero di fase.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -302,9 +302,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 92,
+            "impact_score": 90,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Introduzione di mappe di flusso hamiltoniane universali (UHFMs) che consentono dinamiche molecolari a passi temporali ampi, accelerando le simulazioni di 27 volte senza perdita di precisione.",
+            "one_line_summary_it": "Sviluppo di mappe di flusso hamiltoniane universali (UHFMs) per simulazioni di dinamica molecolare su larga scala con timestep fino a 25fs senza calTRAiettorie di riferimento.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -337,7 +337,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il lavoro dimostra che semplici baseline di recupero e ottimizzazione locale superano i complessi modelli generativi nel design di proteine guidato da testo.",
+            "one_line_summary_it": "Il lavoro dimostra che semplici baseline basate su retrieval e ottimizzazione locale superano i complessi modelli generativi nel design di proteine guidato da testo.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -365,7 +365,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "EpiFlow combina il flusso discreto basato su modelli linguistici proteici e l'allineamento delle preferenze per la progettazione mirata di epitopi.",
+            "one_line_summary_it": "EpiFlow combina flow matching discreto e allineamento delle preferenze per il design de novo di epitopi mirati all'MHC, raggiungendo eccellenti prestazioni strutturali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -394,10 +394,38 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentato MethylGraph, un knowledge graph per la metilazione del DNA che supera SQL in accuratezza ed efficienza di token nei task di agenti IA.",
+            "one_line_summary_it": "Studio controllato che dimostra come il knowledge graph eterogeneo MethylGraph superi SQL in accuratezza ed efficienza per agenti AI su dati di metilazione del DNA.",
             "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.45780v1",
+          "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+          "url": "https://arxiv.org/abs/2612.45780v1",
+          "published": "2026-12-29T02:13:17Z",
+          "authors": [
+            "Wenbo Zhang",
+            "Qingxu Xian"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255102500",
+            "citations": 0,
+            "institutions": [
+              "Southwest University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "SALF è un framework basato su GNN e recupero guidato dalla somiglianza per migliorare la predizione delle interazioni proteina-proteina in regime di cold-start.",
+            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -429,37 +457,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 78,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Codar-DNA-Bench valuta sistematicamente i modelli linguistici del DNA su regioni omologhe e ripetitive, evidenziando significativi limiti nei modelli attuali.",
-            "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.45780v1",
-          "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
-          "url": "https://arxiv.org/abs/2612.45780v1",
-          "published": "2026-12-29T02:13:17Z",
-          "authors": [
-            "Wenbo Zhang",
-            "Qingxu Xian"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7255102500",
-            "citations": 0,
-            "institutions": [
-              "Southwest University"
-            ],
-            "work_type": "preprint",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo del framework SALF basato su GNN e recupero guidato dalla somiglianza per migliorare la predizione delle interazioni proteina-proteina in regime di cold-start.",
+            "one_line_summary_it": "Presentazione di Codar-DNA-Bench, un nuovo benchmark per valutare i modelli linguistici del DNA su regioni genomiche omologhe e ripetitive.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -538,9 +538,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 92,
+            "impact_score": 90,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Metodo automatizzato basato su dinamica molecolare e poteri di machine learning universali per il calcolo da primi principi di diagrammi di fase.",
+            "one_line_summary_it": "Un metodo automatizzato basato su potenziali di machine learning e dinamica molecolare calcola diagrammi di fase per 21 metalli e 210 sistemi binari senza dati sperimentali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -575,7 +575,37 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrazione teorica del controllo ottico mediante campi a due colori delle transizioni di fase topologiche e degli stati superficiali di Dirac in Bi2Se3.",
+            "one_line_summary_it": "Un campo luminoso bicromatico controlla la topologia di volume e di superficie nel materiale quantistico Bi2Se3, inducendo transizioni di fase.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.47066v1",
+          "title": "Ground-state quantum beats at four times the Larmor frequency in spectrally filtered laser-induced fluorescence of $^{87}$Rb: a model evaluation of their potential for magnetometry",
+          "url": "https://arxiv.org/abs/2612.47066v1",
+          "published": "2026-12-29T18:00:08Z",
+          "authors": [
+            "Daniela Jermacane",
+            "Arturs Mozers",
+            "Florian Gahbauer",
+            "Marcis Auzinsh"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W2937417350",
+            "citations": 0,
+            "institutions": [
+              "University of British Columbia"
+            ],
+            "work_type": "dissertation",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Valutazione teorica e numerica del potenziale dei battiti quantistici dello stato fondamentale a quattro volte la frequenza di Larmor nel rubidio-87 per la magnetometria.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -608,39 +638,9 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppati risonatori a microstriscia con superfici metalliche monocristalline per la risonanza di spin elettronico su interfacce molecolari ben definite.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.47107v1",
-          "title": "Anisotropic planetary fluids",
-          "url": "https://arxiv.org/abs/2612.47107v1",
-          "published": "2026-12-29T18:20:38Z",
-          "authors": [
-            "Ian Tice"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W2043387098",
-            "citations": 127,
-            "institutions": [
-              "Cooperative Institute for Research in Environmental Sciences",
-              "University of Colorado Boulder",
-              "University of South Florida St. Petersburg",
-              "Ben-Gurion University of the Negev"
-            ],
-            "work_type": "article",
-            "is_oa": false
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppo di modelli matematici per fluidi planetari anisotropi basati sulla meccanica dei continui, derivando tensori di sforzo viscoso termodinamicamente coerenti e limiti asintotici rigorosi.",
+            "one_line_summary_it": "Sviluppati risonatori a microstriscia con superfici metalliche monocristalline per la risonanza di spin elettronico su interfacce ben definite.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -722,7 +722,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostrata una nuova scomposizione gerarchica della produzione di entropia nei sistemi termodinamici di non equilibrio con feedback, derivando un limite inferiore più stretto.",
+            "one_line_summary_it": "Dimostrata una scomposizione gerarchica della produzione di entropia nei sistemi di feedback non all'equilibrio che rivela il costo dissipativo delle correlazioni.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -753,7 +753,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Definito un nuovo indice per algebre di osservabili in sistemi quantistici a una dimensione che misura la corrente di energia e caratterizza fasi invertibili.",
+            "one_line_summary_it": "Definito un nuovo indice per i sistemi quantistici unidimensionali che misura la carica centrale chirale e caratterizza le fasi invertibili bidimensionali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -782,7 +782,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Calcolo esatto dell'entanglement per stati quantistici casuali non ergodici e multifrattali, estendendo i risultati di Page oltre l'ergodicità.",
+            "one_line_summary_it": "Calcolo esatto dell'entanglement in stati quantistici casuali multifrattali e sparsi, evidenziando transizioni universali al di sopra di soglie critiche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -812,7 +812,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro stabilisce un principio spettrale di poli e zeri per sistemi a molti corpi vincolati, applicandolo al pairing di zeron nei superconduttori correlati.",
+            "one_line_summary_it": "Stabilito un principio spettrale poli-zeri per sistemi a molti corpi vincolati, applicato al meccanismo di pairing locale nei superconduttori correlati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -897,7 +897,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un framework 3D con pesi regionali supera i modelli a diffusione nella traduzione di immagini mediche e migliora le prestazioni di segmentazione.",
+            "one_line_summary_it": "Un framework 3D con pesi regionali supera i modelli basati su diffusione nella traduzione di immagini mediche e migliora la segmentazione downstream.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -928,7 +928,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "God-Hand è un framework efficiente di tracciamento delle mani in video egocentrici, vincitore della MICCAI Trauma THOMPSON Challenge 2025, che gestisce etichette rumorose e occlusioni.",
+            "one_line_summary_it": "God-Hand introduce un framework di tracciamento della mano egocentrico robusto alle etichette rumorose, vincitore della MICCAI Trauma THOMPSON Challenge 2025.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -961,8 +961,40 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "MedRule utilizza agenti basati su LLM per progettare predittori medici classici basati su regole, superando le reti neurali tradizionali in specifici task.",
+            "one_line_summary_it": "MedRule dimostra che i grandi modelli linguistici possono generare automaticamente predittori medici basati su regole competitivi con le reti neurali profonde.",
             "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.45802v1",
+          "title": "Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification",
+          "url": "https://arxiv.org/abs/2612.45802v1",
+          "published": "2026-12-29T02:38:01Z",
+          "authors": [
+            "Junjian Li",
+            "Hulin Kuang",
+            "Jin Liu",
+            "Hailin Yue",
+            "Mengshen He"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7241721466",
+            "citations": 2,
+            "institutions": [
+              "Central South University",
+              "Xinjiang University"
+            ],
+            "work_type": "conference-paper",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PREPRINT_WITH_CODE",
+            "one_line_summary_it": "Proposto DyKo, un framework MIL dinamico basato su conoscenza per la classificazione few-shot di immagini istologiche gigapixel, con codice open source.",
+            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -995,7 +1027,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Valutazione controllata del contenuto informativo di spessore retinico nelle immagini IR fundus per l'edema maculare diabetico, con rilascio di codice open source.",
+            "one_line_summary_it": "Un benchmark controllato dimostra che le immagini fundus a infrarossi contengono informazioni limitate ma utili sulla macula per predire l'edema diabetico.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -1020,42 +1052,10 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 72,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Lo studio dimostra che l'adattamento con LoRA permette a MedSAM di superare piccole U-Net nella segmentazione dei vasi retinici su dataset non visti.",
+            "one_line_summary_it": "Valutazione rigorosa di MedSAM e U-Net per la segmentazione dei vasi retinici su dataset non visti, evidenziando il ruolo cruciale dell'adattamento LoRA.",
             "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.45802v1",
-          "title": "Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification",
-          "url": "https://arxiv.org/abs/2612.45802v1",
-          "published": "2026-12-29T02:38:01Z",
-          "authors": [
-            "Junjian Li",
-            "Hulin Kuang",
-            "Jin Liu",
-            "Hailin Yue",
-            "Mengshen He"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W7241721466",
-            "citations": 2,
-            "institutions": [
-              "Central South University",
-              "Xinjiang University"
-            ],
-            "work_type": "conference-paper",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Proposto DyKo, un framework MIL dinamico guidato dalla conoscenza per la classificazione few-shot di immagini istologiche gigapixel con codice disponibile.",
-            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         }
