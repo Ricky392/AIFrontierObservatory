@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-31T14:08:01.115907+00:00",
+  "generated_at_utc": "2026-12-31T23:18:51.772278+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -83,7 +83,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 82,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Presentazione di AGAM, un meccanismo di gating adattivo per ottimizzatori basati su momento che migliora la stabilità e le performance nel deep learning.",
+            "one_line_summary_it": "Presentazione di AGAM, un meccanismo di gating adattivo per ottimizzatori basati su momentum che migliora la stabilità e le performance in Deep Learning.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -108,7 +108,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro dimostra che lo spazio di Banach H^\ninfty non possiede la proprieta' di approssimazione compatta, fornendo stime quantitative precise.",
+            "one_line_summary_it": "Dimostrazione che l'algebra di Banach $H^\ninfty$ non possiede la proprieta' di approssimazione compatta tramite stime libere dalla dimensione per martingole olomorfe.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -139,7 +139,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Costruzione di categorie di moduli per superalgebre di vertice con centro ampio, dimostrando la semisemplicità generica tramite accoppiamento a trasformazioni di gauge.",
+            "one_line_summary_it": "Costruzione di categorie di moduli per superalgebre di vertice con centro ampio, dimostrando la semisemplicità generica per i fermioni simplettici tramite riduzioni BRST.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -216,7 +216,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "CellCodex è un modello cellulare virtuale basato su LLM capace di prevedere perturbazioni genetiche e farmacologiche senza training specifico o profili di base.",
+            "one_line_summary_it": "CellCodex è un modello cellulare virtuale basato su LLM capace di predire perturbazioni genetiche e farmacologiche senza richiedere profili di base.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -246,7 +246,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Viene introdotto il framework algebrico MPCA per l'analisi genomica allineamento-libero, ottenendo altissima accuratezza filogenetica e di classificazione su virus e batteri.",
+            "one_line_summary_it": "Il framework algebrico MPCA migliora l'analisi genomica e filogenetica combinando k-mer e entropia di Shannon senza necessità di allineamento.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -279,7 +279,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "EpiFlow combina discrete flow matching e preference alignment per la progettazione mirata di epitopi peptidici, ottenendo un'alta affinità di legame con l'MHC.",
+            "one_line_summary_it": "EpiFlow combina discrete flow matching e preference alignment per la progettazione mirata di epitopi peptidici con elevata affinità MHC.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -310,7 +310,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di MethylGraph, un knowledge graph eterogeneo che migliora l'accuratezza e riduce l'uso di token per gli agenti AI rispetto a SQL.",
+            "one_line_summary_it": "Lo studio dimostra che MethylGraph, un knowledge graph eterogeneo, migliora significativamente l'accuratezza e riduce l'uso di token degli agenti IA nelle query sulla metilazione del DNA rispetto ai formati tradizionali come SQL.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -340,7 +340,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Il lavoro dimostra che semplici baseline di recupero e ottimizzazione locale superano i complessi modelli generativi nel design di proteine guidato da testo.",
+            "one_line_summary_it": "Un semplice sistema di recupero basato su baseline supera complessi modelli generativi nel design di proteine guidato dal testo, evidenziando limiti nei benchmark attuali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -368,7 +368,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "SALF è un framework basato su grafi e moduli di recupero per migliorare la predizione delle interazioni proteina-proteina in scenari cold-start.",
+            "one_line_summary_it": "Sviluppo di SALF, un framework basato su grafi e recupero della somiglianza per migliorare la predizione delle interazioni proteina-proteina in scenari cold-start.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -387,8 +387,8 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 4,
-        "discarded_noise": 2,
+        "validated_recent": 5,
+        "discarded_noise": 1,
         "baseline_monthly_avg": 178.29
       },
       "retrospective_24m": [
@@ -452,6 +452,31 @@
           }
         },
         {
+          "id": "2612.48947v1",
+          "title": "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
+          "url": "https://arxiv.org/abs/2612.48947v1",
+          "published": "2026-12-30T17:36:48Z",
+          "authors": [
+            "Sajjad Taravati"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7165678615",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 78,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Un singolo mezzo periodico nello spazio-tempo unifica i regimi di buco nero analogo e di universo in espansione, validato tramite simulazioni di Maxwell.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
           "id": "2612.49158v1",
           "title": "Azimuthal Hanbury Brown--Twiss effect",
           "url": "https://arxiv.org/abs/2612.49158v1",
@@ -485,26 +510,29 @@
           }
         },
         {
-          "id": "2612.48947v1",
-          "title": "Black-Hole and Expanding-Universe Regimes of Light in a Space-Time-Periodic Medium",
-          "url": "https://arxiv.org/abs/2612.48947v1",
-          "published": "2026-12-30T17:36:48Z",
+          "id": "2612.49021v1",
+          "title": "Scanning Thermopower as a Quantum Transport Interferogram",
+          "url": "https://arxiv.org/abs/2612.49021v1",
+          "published": "2026-12-30T18:13:24Z",
           "authors": [
-            "Sajjad Taravati"
+            "Helen Jilek",
+            "Justin P. Bergfield"
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W7165678615",
+            "openalex_id": "https://openalex.org/W3134025338",
             "citations": 0,
-            "institutions": [],
-            "work_type": "preprint",
+            "institutions": [
+              "University of Chicago"
+            ],
+            "work_type": "dissertation",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un unico mezzo periodico nello spazio-tempo unifica i regimi di buco nero analogo e universo in espansione, con validazione tramite simulazioni di Maxwell.",
+            "one_line_summary_it": "Dimostrazione teorica basata su teoria a molti corpi che la termopotenza a scansione funge da interferogramma di trasporto quantistico.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -530,7 +558,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Identificati nuovi punti eccezionali Liouvilliani indotti da salti quantistici nel modello dissipativo di Jaynes-Cummings senza richiedere post-selezione.",
+            "one_line_summary_it": "Identificati nuovi punti eccezionali Liouvilliani indotti da salti quantistici nel modello dissipativo di Jaynes-Cummings senza richiedere postselezione.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -607,7 +635,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostriamo condizioni necessarie e sufficienti affinché codici CSS topologici su qudit Z_N si decomponano in codici torici tramite circuiti unitari locali a profondità finita.",
+            "one_line_summary_it": "Dimostriamo le condizioni necessarie e sufficienti affinché codici CSS topologici a qudit Z_N si decomponano in codici torici tramite circuiti unitari locali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -622,19 +650,19 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W1603472891",
-            "citations": 48,
+            "openalex_id": "https://openalex.org/W2092621693",
+            "citations": 174,
             "institutions": [
-              "Massachusetts Institute of Technology"
+              "University of California, Berkeley"
             ],
-            "work_type": "preprint",
+            "work_type": "article",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Dimostriamo come la rottura di simmetria reticolare possa stabilizzare un liquido di spin quantistico critico nell'infrarosso.",
+            "one_line_summary_it": "Dimostriamo che la rottura di simmetria reticolare microscopica puo' stabilizzare un liquido di spin quantistico critico nell'infrarosso.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -658,7 +686,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di un framework microscopico per le anomalie di Lieb-Schultz-Mattis-Oshikawa-Hastings nei magneti quantistici quasicristallini tramite coomologia pattern-equivariant.",
+            "one_line_summary_it": "Sviluppato un framework microscopico per le anomalie di Lieb-Schultz-Mattis-Oshikawa-Hastings nei magneti quantistici quasicristallini, stabilendo condizioni cohomologiche per stati fondamentali gapless o gabbati.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -689,7 +717,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Un modello linguistico generativo unito a calcoli DFT identifica nuovi candidati magnetici stabili nel sistema Ce-Co-Fe-Cu.",
+            "one_line_summary_it": "Un modello linguistico generativo unito a screening DFT individua 13 nuove composizioni magnetiche stabili nel sistema Ce-Co-Fe-Cu.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -719,7 +747,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Sviluppata una teoria della diffusione sottile per fibre reattive, riducendo problemi tridimensionali a equazioni integrali monodimensionali e validando modelli analitici.",
+            "one_line_summary_it": "Sviluppata una teoria della diffusione sottile per fibre reattive, riducendo problemi tridimensionali a equazioni integrali unidimensionali con validazione numerica.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -751,7 +779,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Generalizzazione del framework asintotico slender per fibre chimicamente attive, riducendo il problema 3D a integrali di linea regolarizzati.",
+            "one_line_summary_it": "Generalizzazione del framework asintotico sottile per fibre reattive, riducendo problemi esterni tridimensionali a integrali regolarizzati sulla linea centrale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -836,7 +864,7 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 85,
+            "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
             "one_line_summary_it": "SurgDuo è un modello di mondo chirurgico che disaccoppia la dinamica della scena dall'aspetto visivo tramite accoppiamento bidirezionale, migliorando tracciamento e consistenza.",
             "has_formal_proof_or_repo": false,
@@ -867,7 +895,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "ClipForest riduce i token visivi nelle immagini mediche 3D del 95% preservando l'accuratezza e accelerando l'inferenza tramite continuità anatomica.",
+            "one_line_summary_it": "ClipForest è un framework training-free per la compressione di token visivi in immagini mediche 3D che riduce drasticamente i token preservando l'accuratezza.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -929,7 +957,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Echo-Trust introduce un modello probabilistico multiscala basato su cross-fitting per migliorare la robustezza del riconoscimento ecografico mammario contro le perturbazioni.",
+            "one_line_summary_it": "Echo-Trust introduce un modello probabilistico multiscala basato su cross-fitting per migliorare la robustezza del riconoscimento ecografico mammario contro perturbazioni di acquisizione.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -964,7 +992,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Il framework OCT-BRIDGE migliora la classificazione OCT retinica con osservazioni spaziali incomplete mediante il trasporto statistico delle feature e la propagazione dell'incertezza.",
+            "one_line_summary_it": "Il framework OCT-BRIDGE introduce il trasporto di feature condizionate e la fusione marginalizzata dall'incertezza per la classificazione OCT retinica con osservazioni incomplete.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -992,7 +1020,7 @@
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposto un framework basato su Schrödinger bridge guidato dal contorno dentale per correggere gli artefatti da movimento in CBCT preservando l'anatomia.",
+            "one_line_summary_it": "Proposto un framework basato su Schrödinger bridge guidato dal contorno del dente per correggere gli artefatti da movimento in CBCT orale preservando l'anatomia.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
