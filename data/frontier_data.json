@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at_utc": "2027-01-01T23:25:51.204754+00:00",
+  "generated_at_utc": "2027-01-02T13:18:25.924317+00:00",
   "sources": [
     "arXiv API",
     "OpenAlex API",
@@ -21,12 +21,12 @@
         "scanned_recent": 6,
         "validated_recent": 5,
         "discarded_noise": 1,
-        "baseline_monthly_avg": 46.62
+        "baseline_monthly_avg": 42.71
       },
       "retrospective_24m": [
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 101
+          "validated_milestones": 99
         },
         {
           "quarter": "Q3 2025",
@@ -38,7 +38,7 @@
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 183
+          "validated_milestones": 185
         },
         {
           "quarter": "Q2 2026",
@@ -46,11 +46,11 @@
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 254
+          "validated_milestones": 255
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 349
+          "validated_milestones": 361
         },
         {
           "quarter": "Q1 2027",
@@ -69,20 +69,19 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W1990152902",
-            "citations": 171,
+            "openalex_id": "https://openalex.org/W7255686348",
+            "citations": 0,
             "institutions": [
-              "Politecnico di Milano",
-              "Fondazione Politecnico di Milano"
+              "Tsinghua University"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Sviluppata una teoria di post-linearizzazione per sistemi multibody rigido-flessibili con 23 teoremi verificati in Lean 4 e validati su molteplici piattaforme.",
+            "one_line_summary_it": "Sviluppata una teoria di post-linearizzazione per sistemi multibody rigidi-flessibili a punti operativi mobili, con 23 teoremi verificati in Lean 4 e validati su molteplici simulatori.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -97,73 +96,20 @@
           ],
           "openalex": {
             "found": true,
-            "openalex_id": "https://openalex.org/W2468712088",
-            "citations": 20,
+            "openalex_id": "https://openalex.org/W7255723853",
+            "citations": 0,
             "institutions": [
-              "Saarland University"
+              "UNSW Sydney"
             ],
-            "work_type": "article",
+            "work_type": "preprint",
             "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Nuovi algoritmi deterministici in tempo subesponenziale per contare insiemi connessi, aciclici e risolvere Ring CSPs in grafi generali.",
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Il lavoro presenta algoritmi deterministici in tempo subesponenziale per contare insiemi connessi e aciclici in grafi tramite Ring CSP.",
             "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.51104v1",
-          "title": "The Steiner Ratio of Two-Dimensional Alexandrov Spaces of Nonnegative Curvature: A Reduction to the Flat-Disk Extension Theorem",
-          "url": "https://arxiv.org/abs/2612.51104v1",
-          "published": "2026-12-31T18:36:51Z",
-          "authors": [
-            "Alexander O. Ivanov",
-            "Alexey A. Tuzhilin"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W3187070355",
-            "citations": 43,
-            "institutions": [
-              "University of Oxford"
-            ],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PEER_REVIEWED",
-            "one_line_summary_it": "Riduzione del problema del rapporto di Steiner per spazi di Alexandrov bidimensionali a curvatura non negativa al teorema di estensione del disco piatto di G. Tong.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.51064v1",
-          "title": "Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition graphs",
-          "url": "https://arxiv.org/abs/2612.51064v1",
-          "published": "2026-12-31T18:18:35Z",
-          "authors": [
-            "Jeffrey S. Baggett"
-          ],
-          "openalex": {
-            "found": true,
-            "openalex_id": "https://openalex.org/W1923601119",
-            "citations": 54,
-            "institutions": [],
-            "work_type": "article",
-            "is_oa": true
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "MACHINE_VERIFIED",
-            "one_line_summary_it": "Dimostrazione della congettura di Ruskey e Savage sui cicli di Hamilton nei grafi a composizione limitata, formalizzata interamente in Lean 4.",
-            "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
@@ -185,9 +131,62 @@
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Studio matematico rigoroso sui numeri lapidari, la convergenza gaussiana delle partizioni coniugate e la complessità di ricerca ottimale per soglie di isteresi.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.51064v1",
+          "title": "Hamilton paths with prescribed ends and Hamilton cycles in bounded-composition graphs",
+          "url": "https://arxiv.org/abs/2612.51064v1",
+          "published": "2026-12-31T18:18:35Z",
+          "authors": [
+            "Jeffrey S. Baggett"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255788415",
+            "citations": 0,
+            "institutions": [
+              "University of Wisconsin–La Crosse"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "MACHINE_VERIFIED",
+            "one_line_summary_it": "Dimostrazione della congettura di Ruskey e Savage sui grafi a composizione limitata, con formalizzazione completa in Lean 4.",
+            "has_formal_proof_or_repo": true,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.51104v1",
+          "title": "The Steiner Ratio of Two-Dimensional Alexandrov Spaces of Nonnegative Curvature: A Reduction to the Flat-Disk Extension Theorem",
+          "url": "https://arxiv.org/abs/2612.51104v1",
+          "published": "2026-12-31T18:36:51Z",
+          "authors": [
+            "Alexander O. Ivanov",
+            "Alexey A. Tuzhilin"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255706126",
+            "citations": 0,
+            "institutions": [],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Studio rigoroso sui numeri lapidari, la loro forma limite gaussiana e la ricerca ottimale delle soglie di isteresi.",
+            "one_line_summary_it": "Riduzione del problema del rapporto di Steiner per spazi di Alexandrov bidimensionali a curvatura non negativa al teorema di estensione del disco piatto di Tong.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -206,38 +205,38 @@
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 4,
-        "discarded_noise": 2,
-        "baseline_monthly_avg": 264.62
+        "validated_recent": 5,
+        "discarded_noise": 1,
+        "baseline_monthly_avg": 257.58
       },
       "retrospective_24m": [
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 1003
+          "validated_milestones": 1005
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 1135
+          "validated_milestones": 1136
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 1188
+          "validated_milestones": 1191
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 1408
+          "validated_milestones": 1409
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 1059
+          "validated_milestones": 1061
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 718
+          "validated_milestones": 722
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 164
+          "validated_milestones": 166
         },
         {
           "quarter": "Q1 2027",
@@ -256,16 +255,47 @@
             "Woo Youn Kim"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255436504",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Deep+generative+modeling+of+protein-ligand+induced+fit+with+Riemannian+diffusion+bridges&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "Korea Advanced Institute of Science and Technology"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Rifit è un modello generativo basato su ponti di diffusione riemanniani per prevedere l'adattamento indotto proteina-ligando senza conoscere il sito di legame.",
+            "one_line_summary_it": "Rifit è un modello generativo basato su Riemannian diffusion bridges per la predizione del fit indotto proteina-ligando con prestazioni paragonabili ad AlphaFold 3.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.50374v1",
+          "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+          "url": "https://arxiv.org/abs/2612.50374v1",
+          "published": "2026-12-31T12:31:44Z",
+          "authors": [
+            "Vishvendra S. Poonia"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255696213",
+            "citations": 0,
+            "institutions": [
+              "Indian Institute of Technology Roorkee"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Proposta di un sensore di voltaggio quantistico geneticamente codificato basato su un qubit a spin di proteina fluorescente per la misurazione assoluta del potenziale di membrana.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -283,39 +313,52 @@
             "Yu Cheng"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255692631",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=A+Structure-Aware+Pre-trained+Language+Model+Can+Improve+RNA+Secondary+Structure+Prediction&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "Fudan University",
+              "Shanghai Artificial Intelligence Laboratory",
+              "Nanyang Technological University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentazione di SSR-LM, un modello linguistico RNA da 650 milioni di parametri che integra informazioni strutturali per migliorare la previsione della struttura secondaria.",
+            "one_line_summary_it": "Presentazione di SSR-LM, un modello linguistico per RNA da 650M parametri addestrato con Secondary Structure-Aware Span Masking, che raggiunge risultati allo stato dell'arte.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.50374v1",
-          "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
-          "url": "https://arxiv.org/abs/2612.50374v1",
-          "published": "2026-12-31T12:31:44Z",
+          "id": "2612.50998v1",
+          "title": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
+          "url": "https://arxiv.org/abs/2612.50998v1",
+          "published": "2026-12-31T17:52:08Z",
           "authors": [
-            "Vishvendra S. Poonia"
+            "Alexis Farman",
+            "Adriana T. Dawes",
+            "Benjamin J. Walker"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255749020",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=A+genetically+encoded+quantum+voltage+sensor+based+on+a+fluorescent-protein+spin+qubit&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University College London",
+              "The Ohio State University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 82,
+            "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposta di un sensore di voltaggio quantistico geneticamente codificato basato su un qubit a spin in proteine fluorescenti per misurazioni assolute del potenziale di membrana.",
+            "one_line_summary_it": "Sviluppo di un modello matematico multiscala per il trasporto dell'auxina nelle piante, combinando analisi reticolare e riduzione discreto-continuo.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -333,16 +376,22 @@
             "Weixiang Sun"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255436121",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=CellExam%3A+Evaluating+Large+Language+Models+Across+Five+Single-Cell+Tasks&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University of Notre Dame",
+              "University of Connecticut",
+              "Stanford University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di CellExam, un benchmark per valutare LLM e modelli di fondazione su cinque compiti di analisi single-cell.",
+            "one_line_summary_it": "Presentazione di CellExam, un benchmark per valutare i modelli linguistici su cinque compiti di biologia a singola cellula.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
@@ -356,43 +405,43 @@
       "traffic_light": {
         "code": "RAMP_UP",
         "label": "In Preparazione / Ramp-Up",
-        "momentum_delta_pct": 2300,
+        "momentum_delta_pct": 5,
         "trigger_rule": "Segnali esplorativi e preprint con codice presenti, in attesa di validazione indipendente."
       },
       "stats": {
         "scanned_recent": 6,
         "validated_recent": 6,
         "discarded_noise": 0,
-        "baseline_monthly_avg": 1.0
+        "baseline_monthly_avg": 171.12
       },
       "retrospective_24m": [
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 0
+          "validated_milestones": 584
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 0
+          "validated_milestones": 566
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 0
+          "validated_milestones": 761
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 0
+          "validated_milestones": 855
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 0
+          "validated_milestones": 719
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 0
+          "validated_milestones": 564
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 0
+          "validated_milestones": 327
         },
         {
           "quarter": "Q1 2027",
@@ -411,16 +460,21 @@
             "Ji-Hui Yang"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255642725",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=A+universal+model+for+quasiparticle+electronic+structure&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "Fudan University",
+              "State Key Laboratory of Surface Physics"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 92,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "UniQSENet apprende l'operatore many-body GW in spazio reale, riducendo l'errore del band-gap del 60% con il costo computazionale della DFT semilocale.",
+            "one_line_summary_it": "UniQSENet apprende l'operatore many-body GW in spazio reale, riducendo l'errore sul band-gap del 60% con costi computazionali pari a DFT.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -438,16 +492,21 @@
             "Xin Wang"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255640658",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=An+atomic+quantum+processing+architecture+with+streamed+ancilla+arrays&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University of Illinois Urbana-Champaign",
+              "University of Chicago"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposta e dimostrazione sperimentale di un'architettura di elaborazione quantistica a atomi neutri con array di ancille in streaming.",
+            "one_line_summary_it": "Proposta e dimostrazione sperimentale di un'architettura quantistica a atomi neutri in streaming con qubit ancilla in movimento e porte a due qubit.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -463,16 +522,22 @@
             "Chandan Setty"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255738818",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Supervised+extrapolation+of+quantum+many-body+eigenstates+with+neural+networks&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "United States Department of Energy",
+              "Ames National Laboratory",
+              "Iowa State University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 82,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di reti neurali convoluzionali per estrapolare autostati quantistici a molti corpi oltre i limiti attuali di calcolo nel modello di Hubbard.",
+            "one_line_summary_it": "Sviluppo di stati quantistici neurali basati su reti convoluzionali per estrapolare autostati di sistemi a molti corpi a taglie di sistema superiori.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -488,16 +553,20 @@
             "Adetunmise C. Dada"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255775296",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Weather-Dependent+Wavelength-Protocol+Selection+for+Satellite+Quantum+Key+Distribution&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University of Glasgow"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Studio basato su simulazioni atmosferiche per l'ottimizzazione della selezione di lunghezze d'onda e protocolli nella distribuzione quantistica delle chiavi via satellite.",
+            "one_line_summary_it": "Lo studio dimostra l'efficacia della selezione congiunta di lunghezza d'onda e protocollo per ottimizzare la distribuzione quantistica di chiavi via satellite in base alle condizioni atmosferiche.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -515,16 +584,20 @@
             "Ilan Be'ery"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255687953",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Axis-following+equilibria+in+DESC%3A+toroidal+helices+and+a+rotational-transform+surrogate&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "Roche (Israel)"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Introduzione di RMFEquilibrium in DESC per modellare in modo efficiente i stellarator a elica toroidale tramite il sistema di riferimento di Bishop e una rete neurale di supporto.",
+            "one_line_summary_it": "Sviluppo di una nuova classe di equilibrio in DESC basata sul frame di Bishop per stellarator a elica toroidale, accelerando la progettazione tramite surrogate neurale.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -540,16 +613,23 @@
             "Chandan Setty"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255722352",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Hamiltonian-Informed+Neural+Network+Reconstruction+of+Spectral+Functions+in+the+Impurity+Hubbard+Model&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "United States Department of Energy",
+              "Iowa State University",
+              "Ames National Laboratory",
+              "Rice University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Una rete neurale convoluzionale addestrata su dati di diagonalizzazione esatta ricostruisce le funzioni spettrali nel modello di Hubbard con impurità.",
+            "one_line_summary_it": "Sviluppo di una rete neurale informata dall'hamiltoniana per ricostruire le funzioni spettrali nel modello di Hubbard con impurità.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -563,47 +643,47 @@
       "traffic_light": {
         "code": "RAMP_UP",
         "label": "In Preparazione / Ramp-Up",
-        "momentum_delta_pct": 1900,
+        "momentum_delta_pct": 5,
         "trigger_rule": "Segnali esplorativi e preprint con codice presenti, in attesa di validazione indipendente."
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 5,
-        "discarded_noise": 1,
-        "baseline_monthly_avg": 1.0
+        "validated_recent": 6,
+        "discarded_noise": 0,
+        "baseline_monthly_avg": 40.88
       },
       "retrospective_24m": [
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 0
+          "validated_milestones": 112
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 0
+          "validated_milestones": 139
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 0
+          "validated_milestones": 166
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 0
+          "validated_milestones": 250
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 0
+          "validated_milestones": 165
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 0
+          "validated_milestones": 148
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 0
+          "validated_milestones": 51
         },
         {
           "quarter": "Q1 2027",
-          "validated_milestones": 0
+          "validated_milestones": 1
         }
       ],
       "highlights": [
@@ -617,91 +697,20 @@
             "Michele Simoncelli"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255695934",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=A+generative+algorithm+for+atomically+heterogeneous+materials&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "Columbia University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 85,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentato un algoritmo generativo basato sulla massima entropia per costruire strutture atomiche eterogenee coerenti con vincoli sperimentali senza richiedere modelli preaddestrati.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.51148v1",
-          "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
-          "url": "https://arxiv.org/abs/2612.51148v1",
-          "published": "2026-12-31T18:50:58Z",
-          "authors": [
-            "Shouvik Sur",
-            "Sayan Mitra",
-            "Chandan Setty"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Supervised+extrapolation+of+quantum+many-body+eigenstates+with+neural+networks&per-page=1&mailto=r.pagano392%40gmail.com"
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di reti neurali convoluzionali per estrapolare stati quantistici a molti corpi e funzioni d'onda in sistemi fermionici oltre i limiti attuali.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.51077v1",
-          "title": "Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids",
-          "url": "https://arxiv.org/abs/2612.51077v1",
-          "published": "2026-12-31T18:25:39Z",
-          "authors": [
-            "Ya-Cheng Chang",
-            "Ruben Verresen",
-            "Ramanjit Sohal"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Hubbard+Models+with+Higher+Symmetries%3A+Tractable+Mott+Transitions+to+Kitaev+Spin+Liquids&per-page=1&mailto=r.pagano392%40gmail.com"
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 85,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppato un framework teorico per modelli di Fermi-Hubbard con simmetrie generalizzate, consentendo transizioni di Mott trattabili verso liquidi di spin di Kitaev.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.51140v1",
-          "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
-          "url": "https://arxiv.org/abs/2612.51140v1",
-          "published": "2026-12-31T18:49:54Z",
-          "authors": [
-            "Alex Moorhouse",
-            "Enrico Di Lucente",
-            "Michele Simoncelli"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Chiral+magnons+in+altermagnetic+Co-doped+FeSb%24_2%24&per-page=1&mailto=r.pagano392%40gmail.com"
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 75,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppato un framework da primi principi per calcolare la chiralità delle magnoni nei materiali altermagnetici, mostrando robustezza al disordine atomico nel Co-doped FeSb2.",
+            "one_line_summary_it": "Presentato un algoritmo generativo basato sulla massima entropia per costruire strutture atomiche eterogenee coerenti con vincoli sperimentali.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -717,16 +726,144 @@
             "Hong-Jian He"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7214120262",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Topological+Graviton+Mass+Generation+and+Chern-Simons+Graviton+Scattering+Amplitudes&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "Shanghai Jiao Tong University",
+              "Peking University",
+              "Tsinghua University"
+            ],
+            "work_type": "article",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PEER_REVIEWED",
+            "one_line_summary_it": "Dimostrazione a tutti gli ordini di loop del Topological Graviton Equivalence Theorem in gravità massiva topologica tridimensionale con cancellazioni ultraviolette.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.51077v1",
+          "title": "Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids",
+          "url": "https://arxiv.org/abs/2612.51077v1",
+          "published": "2026-12-31T18:25:39Z",
+          "authors": [
+            "Ya-Cheng Chang",
+            "Ruben Verresen",
+            "Ramanjit Sohal"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255788033",
+            "citations": 0,
+            "institutions": [
+              "National Taiwan University",
+              "University of Chicago"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 85,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Sviluppato un framework per modelli di Fermi-Hubbard con simmetrie elevate, realizzando transizioni di Mott trattabili verso liquidi di spin di Kitaev esatti.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.51148v1",
+          "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+          "url": "https://arxiv.org/abs/2612.51148v1",
+          "published": "2026-12-31T18:50:58Z",
+          "authors": [
+            "Shouvik Sur",
+            "Sayan Mitra",
+            "Chandan Setty"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255738818",
+            "citations": 0,
+            "institutions": [
+              "United States Department of Energy",
+              "Ames National Laboratory",
+              "Iowa State University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Dimostrazione a tutti gli ordini di loop del Topological Graviton Equivalence Theorem e cancellazioni ultraviolette nei gravitoni di Chern-Simons.",
+            "one_line_summary_it": "Sviluppo di reti neurali convoluzionali per estrapolare stati quantistici a molti corpi e proprietà fisiche in sistemi di dimensioni superiori a quelle attuali.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.51140v1",
+          "title": "Chiral magnons in altermagnetic Co-doped FeSb$_2$",
+          "url": "https://arxiv.org/abs/2612.51140v1",
+          "published": "2026-12-31T18:49:54Z",
+          "authors": [
+            "Alex Moorhouse",
+            "Enrico Di Lucente",
+            "Michele Simoncelli"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255703235",
+            "citations": 0,
+            "institutions": [
+              "Columbia University"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 75,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Sviluppato un framework da primi principi per calcolare lo spettro magnonico risolto per chiralità in materiali altermagnetici disordinati come il FeSb2 drogato con Co.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.51056v1",
+          "title": "Flexible PVDF-BaSn$_{0.05}$Ti$_{0.95}$O$_{3}$ composites for integrated energy Storage, harvesting, and sensing",
+          "url": "https://arxiv.org/abs/2612.51056v1",
+          "published": "2026-12-31T18:16:30Z",
+          "authors": [
+            "Subhasis Sarangi",
+            "Saurabh Kumar Mishra",
+            "Archana Hota",
+            "Amritendu Roy",
+            "P. M. Sarun"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255600895",
+            "citations": 0,
+            "institutions": [
+              "Institute of Minerals and Materials Technology",
+              "Indian Institute of Technology Bhubaneswar"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 68,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Sviluppati compositi flessibili in PVDF-BST con elevate prestazioni multifunzionali per l'accumulo di energia, il piezoelectric harvesting e i sensori.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -740,47 +877,47 @@
       "traffic_light": {
         "code": "RAMP_UP",
         "label": "In Preparazione / Ramp-Up",
-        "momentum_delta_pct": 2300,
+        "momentum_delta_pct": 5,
         "trigger_rule": "Segnali esplorativi e preprint con codice presenti, in attesa di validazione indipendente."
       },
       "stats": {
         "scanned_recent": 6,
-        "validated_recent": 6,
-        "discarded_noise": 0,
-        "baseline_monthly_avg": 1.0
+        "validated_recent": 5,
+        "discarded_noise": 1,
+        "baseline_monthly_avg": 506.46
       },
       "retrospective_24m": [
         {
           "quarter": "Q2 2025",
-          "validated_milestones": 0
+          "validated_milestones": 2193
         },
         {
           "quarter": "Q3 2025",
-          "validated_milestones": 0
+          "validated_milestones": 2492
         },
         {
           "quarter": "Q4 2025",
-          "validated_milestones": 0
+          "validated_milestones": 2642
         },
         {
           "quarter": "Q1 2026",
-          "validated_milestones": 0
+          "validated_milestones": 2590
         },
         {
           "quarter": "Q2 2026",
-          "validated_milestones": 0
+          "validated_milestones": 1793
         },
         {
           "quarter": "Q3 2026",
-          "validated_milestones": 0
+          "validated_milestones": 953
         },
         {
           "quarter": "Q4 2026",
-          "validated_milestones": 0
+          "validated_milestones": 244
         },
         {
           "quarter": "Q1 2027",
-          "validated_milestones": 0
+          "validated_milestones": 4
         }
       ],
       "highlights": [
@@ -797,71 +934,25 @@
             "Xinze Zhou"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255642165",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Reading+CT+Like+a+Radiologist%3A+Agentic+Discovery+of+Interpretable+CT+Findings&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University of Illinois Urbana-Champaign",
+              "Johns Hopkins University",
+              "University of California, San Francisco",
+              "Aalto University",
+              "Children's Hospital of Philadelphia"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 88,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "SignQUEST utilizza agenti basati su LLM per scoprire e quantificare nuove caratteristiche di imaging interpretabili in scansioni TC addominali, migliorando significativamente le prestazioni diagnostiche.",
+            "one_line_summary_it": "SignQUEST introduce agenti LLM per scoprire formule quantificabili e interpretabili su scansioni TC 3D, migliorando significativamente le prestazioni diagnostiche.",
             "has_formal_proof_or_repo": true,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.51173v1",
-          "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
-          "url": "https://arxiv.org/abs/2612.51173v1",
-          "published": "2026-12-31T18:55:33Z",
-          "authors": [
-            "Zibing Wang",
-            "Mojtaba Safari",
-            "Shansong Wang",
-            "Mingzhe Hu",
-            "Xiaofeng Yang"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Low-count+Whole-body+PET+Denoising+with+a+Residual-scaled+Diffusion+Bridge+%28ReSPET%29&per-page=1&mailto=r.pagano392%40gmail.com"
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 82,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Presentato ReSPET, un modello di diffusione basato su bridge per il denoising di PET whole-body a bassissimo conteggio, superiore ai metodi tradizionali.",
-            "has_formal_proof_or_repo": false,
-            "rejection_reason": ""
-          }
-        },
-        {
-          "id": "2612.50875v1",
-          "title": "Centerline-Based Discriminative Band Sequence Encoding for Chromosome Classification and Polarity Prediction",
-          "url": "https://arxiv.org/abs/2612.50875v1",
-          "published": "2026-12-31T16:51:10Z",
-          "authors": [
-            "Wei-Hang Wu",
-            "Xian-Shi Zhang",
-            "Yi Lai",
-            "Kai-Fu Yang",
-            "Hui-Hui Ren"
-          ],
-          "openalex": {
-            "found": false,
-            "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Centerline-Based+Discriminative+Band+Sequence+Encoding+for+Chromosome+Classification+and+Polarity+Prediction&per-page=1&mailto=r.pagano392%40gmail.com"
-          },
-          "evaluation": {
-            "is_relevant_breakthrough": true,
-            "impact_score": 78,
-            "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Proposto un framework multi-task per la classificazione cromosomica e la predizione della polarità basato su codifica di bande lungo la centerline.",
-            "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
         },
@@ -878,39 +969,87 @@
             "Matteo Ligorio"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255611712",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=DeepSeg+Human-Curated+PDAC+%28DHCP%29%3A+A+Human-Curated+Benchmark+Dataset+for+Image+Segmentation+Tasks&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University of Nebraska at Omaha",
+              "The University of Texas Southwestern Medical Center"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 85,
             "verification_level": "PREPRINT_WITH_CODE",
-            "one_line_summary_it": "Presentazione di DHCP, un ampio dataset annotato da esperti per la segmentazione semantica nella patologia digitale del carcinoma pancreatico.",
+            "one_line_summary_it": "Presentazione di DHCP, il primo grande dataset annotato da esperti per la segmentazione semantica nella patologia digitale del PDAC.",
             "has_formal_proof_or_repo": true,
             "rejection_reason": ""
           }
         },
         {
-          "id": "2612.50884v1",
-          "title": "Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis",
-          "url": "https://arxiv.org/abs/2612.50884v1",
-          "published": "2026-12-31T16:54:19Z",
+          "id": "2612.50875v1",
+          "title": "Centerline-Based Discriminative Band Sequence Encoding for Chromosome Classification and Polarity Prediction",
+          "url": "https://arxiv.org/abs/2612.50875v1",
+          "published": "2026-12-31T16:51:10Z",
           "authors": [
-            "Paraskevas Pegios"
+            "Wei-Hang Wu",
+            "Xian-Shi Zhang",
+            "Yi Lai",
+            "Kai-Fu Yang",
+            "Hui-Hui Ren"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255681003",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Towards+Explainable+and+Generative+AI+for+Fetal+Ultrasound+Image+Analysis&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "University of Electronic Science and Technology of China",
+              "Sichuan Cancer Hospital",
+              "Sichuan University",
+              "West China Second University Hospital of Sichuan University",
+              "Ministry of Education of the People's Republic of China"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
+          },
+          "evaluation": {
+            "is_relevant_breakthrough": true,
+            "impact_score": 82,
+            "verification_level": "PREPRINT_ONLY",
+            "one_line_summary_it": "Proposta di un framework multi-task basato su centerline per la classificazione e predizione di polarità dei cromosomi con elevata accuratezza clinica.",
+            "has_formal_proof_or_repo": false,
+            "rejection_reason": ""
+          }
+        },
+        {
+          "id": "2612.51173v1",
+          "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+          "url": "https://arxiv.org/abs/2612.51173v1",
+          "published": "2026-12-31T18:55:33Z",
+          "authors": [
+            "Zibing Wang",
+            "Mojtaba Safari",
+            "Shansong Wang",
+            "Mingzhe Hu",
+            "Xiaofeng Yang"
+          ],
+          "openalex": {
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255660436",
+            "citations": 0,
+            "institutions": [
+              "University of Chicago"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
             "impact_score": 75,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Sviluppo di modelli generativi di diffusione e intelligenza artificiale spiegabile per l'analisi degli ultrasuoni fetali, il rilevamento di anomalie e la previsione del parto pretermine.",
+            "one_line_summary_it": "Il modello ReSPET basato su diffusion bridge migliora significativamente il denoising di PET total-body a bassissimo conteggio rispetto ai metodi esistenti.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
@@ -926,16 +1065,20 @@
             "Pankaj Kumar Sa"
           ],
           "openalex": {
-            "found": false,
+            "found": true,
+            "openalex_id": "https://openalex.org/W7255781887",
             "citations": 0,
-            "institutions": [],
-            "error": "429 Client Error: Too Many Requests for url: https://api.openalex.org/works?search=Beyond+Dataset+Boundaries%3A+Attention-Guided+Brain+Tumor+Analysis+with+Nature-Inspired+Fuzzy+Optimization+and+Anatomical+Feature+Fusion&per-page=1&mailto=r.pagano392%40gmail.com"
+            "institutions": [
+              "National Institute of Technology Rourkela"
+            ],
+            "work_type": "preprint",
+            "is_oa": true
           },
           "evaluation": {
             "is_relevant_breakthrough": true,
-            "impact_score": 75,
+            "impact_score": 72,
             "verification_level": "PREPRINT_ONLY",
-            "one_line_summary_it": "Un nuovo framework a due stadi per l'analisi dei tumori cerebrali tramite MRI sfrutta l'ottimizzazione fuzzy e fusioni anatomiche, raggiungendo il 97.82% di accuratezza.",
+            "one_line_summary_it": "Proposto un framework a due stadi basato su ottimizzazione fuzzy e anatomica per l'analisi dei tumori cerebrali in MRI, che raggiunge il 97.82% di accuratezza.",
             "has_formal_proof_or_repo": false,
             "rejection_reason": ""
           }
